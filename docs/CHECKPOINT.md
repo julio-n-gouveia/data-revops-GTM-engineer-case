@@ -82,3 +82,12 @@ IA recuperou o enunciado, explicou o case, ajudou a planejar e estruturar os arq
 
 ## Data Quality 03.1 iniciado
 - Em modo Teacher, investigar identidade das oportunidades antes de outras fontes. Notebook 03_1 e workflow próprio: regras DQ-OP-01 a 05, queries explícitas, saídas, registro de qualidade e cenário de agregação. Sem correção na Bronze ou decisão de status. Execução pendente de validação.
+
+## Data Quality 03.1 — identidade executada e validada
+- Run 47711432873: sucesso, código d3fe5ea79766145c498b6543fffd245c9a309877, publicação 62f1f138905624ce422813dcaa338fcbc5267aec. Caderno docs/quality_identity/README.md, notebook notebooks/executed/03_1_quality_identity.executed.ipynb, registro DQ_OPPORTUNITY_REGISTER.csv. 25 saídas de execução verificadas; Bronze e XLSX preservados.
+- DQ-OP-01: 160 IDs, zero IDs ausentes ou multi-conta, zero IDs com conta ausente. Regra interna aprovada, não certifica acurácia externa.
+- DQ-OP-02: 7 pares ID+categoria repetidos, 14 linhas, 7 excedentes, nenhuma duplicata exata; todos os pares divergem em Integration Model, alguns também em estágio/datas/motivo de perda. Bridge futura candidata; não excluir linhas raw.
+- DQ-OP-03: cinco IDs Closed Won + Closed Lost, dez linhas. Sem histórico não se pode determinar estado final; política a definir, classificação definitiva bloqueada para esses IDs.
+- DQ-OP-04: divergências não vazias por ID: estágio 5, Term Start 8, Term End 1, Integration Model 8, Evaluation End Date 11, Loss Reason 10. Investigar atributos por grão; não somar problemas sobrepostos.
+- DQ-OP-05: 34 IDs multi-linha com valor numérico constante, 0 divergentes, 0 não convertíveis/ausentes. Soma bruta 101525276,00; cenário por ID 57423170,00. Cenário diagnóstico não é receita, valor ganho ou política comercial certificada. Não realizar tratamento até quality gate.
+- Próxima investigação Teacher: qualidade de Call Data (identidade, linhas sem conta/ID, duplicatas, datas, elegibilidade 6/12 meses); demais regras de datas/canais/completude e gate ainda pendentes. Não avançar para Silver.
