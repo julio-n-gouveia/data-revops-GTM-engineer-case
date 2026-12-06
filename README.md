@@ -1,5 +1,14 @@
 # YipitData | Revenue Operations & GTM Engineering Case
 
+## ⭐ Estude o notebook com código e resultados
+
+**[Data Profiling — caderno completo: perguntas, código Python, SQL, outputs, gráficos e interpretação](docs/profiling/README.md)**
+
+[Notebook Jupyter executado](notebooks/executed/02_data_profiling.executed.ipynb) · [Código-fonte reproduzível](notebooks/02_data_profiling.ipynb)
+
+O código-fonte tem células limpas; a versão executada e o caderno de leitura preservam os resultados do Actions. Não confundir as duas versões.
+
+
 Projeto de estudo e resolução do take-home exercise de Data Partnerships.
 
 ## Objetivo

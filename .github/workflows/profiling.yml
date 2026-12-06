@@ -8,11 +8,14 @@ on:
       - 'notebooks/EDA.ipynb'
       - 'data/source/**'
       - 'requirements.txt'
+      - 'scripts/render_notebook_evidence.py'
 permissions:
   contents: read
 jobs:
   profiling:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
@@ -31,6 +34,9 @@ jobs:
       - name: Execute profiling
         run: |
           jupyter nbconvert --to notebook --execute notebooks/02_data_profiling.ipynb --output 02_data_profiling.executed.ipynb --output-dir "$PWD/outputs" --ExecutePreprocessor.timeout=300
+      - name: Render code and output evidence
+        run: |
+          python scripts/render_notebook_evidence.py outputs/02_data_profiling.executed.ipynb docs/profiling
       - name: Evidence
         run: |
           cat outputs/PROFILING_FINDINGS.md
@@ -42,4 +48,20 @@ jobs:
           path: |
             outputs/02_data_profiling.executed.ipynb
             outputs/PROFILING_FINDINGS.md
+            docs/profiling/
           if-no-files-found: error
+      - name: Publish verified notebook and readable execution
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "$GITHUB_SHA"
+          mkdir -p notebooks/executed
+          cp outputs/02_data_profiling.executed.ipynb notebooks/executed/
+          cp outputs/PROFILING_FINDINGS.md docs/PROFILING_FINDINGS.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add notebooks/executed/02_data_profiling.executed.ipynb docs/profiling docs/PROFILING_FINDINGS.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish executed profiling evidence [skip ci]"
+            git push origin HEAD:main
+          fi
