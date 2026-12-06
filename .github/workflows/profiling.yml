@@ -1,0 +1,45 @@
+name: Data Profiling
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/profiling.yml'
+      - 'notebooks/02_data_profiling.ipynb'
+      - 'notebooks/EDA.ipynb'
+      - 'data/source/**'
+      - 'requirements.txt'
+permissions:
+  contents: read
+jobs:
+  profiling:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install
+        run: |
+          python -m pip install -r requirements.txt
+          python -m ipykernel install --user --name python3
+      - name: Reproduce Bronze
+        run: |
+          mkdir -p outputs
+          jupyter nbconvert --to notebook --execute notebooks/EDA.ipynb --output EDA.executed.ipynb --output-dir "$PWD/outputs" --ExecutePreprocessor.timeout=300
+      - name: Execute profiling
+        run: |
+          jupyter nbconvert --to notebook --execute notebooks/02_data_profiling.ipynb --output 02_data_profiling.executed.ipynb --output-dir "$PWD/outputs" --ExecutePreprocessor.timeout=300
+      - name: Evidence
+        run: |
+          cat outputs/PROFILING_FINDINGS.md
+          cat outputs/PROFILING_FINDINGS.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: profiling-execution
+          retention-days: 14
+          path: |
+            outputs/02_data_profiling.executed.ipynb
+            outputs/PROFILING_FINDINGS.md
+          if-no-files-found: error

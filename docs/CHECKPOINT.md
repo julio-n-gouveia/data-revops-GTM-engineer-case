@@ -60,3 +60,6 @@ IA recuperou o enunciado, explicou o case, ajudou a planejar e estruturar os arq
 - Dimensões brutas incluindo cabeçalhos: Opportunity Data 254x17; Call Data 868x4; Channel Activity 36x4; Summary Template 16x10; Tracker Template 1x14. Todas reconciliadas entre Pandas/CSV/DuckDB. SHA-256 do XLSX conferido. Ainda não houve verificação célula a célula, profiling ou correções semânticas.
 - Bronze usa catálogo bronze e schema bronze; tabelas raw com campos VARCHAR e cabeçalho preservado como linha. Banco e notebook executado no artefato, não versionados automaticamente.
 - Próxima etapa Teacher: Data Profiling (inventário de cabeçalhos, grão, tipos, nulos, cardinalidades, cobertura temporal); não iniciar Silver até quality gate.
+
+## Data Profiling — início
+- Julio solicitou código executado e resultados visíveis no notebook, com interpretação explícita de cada distribuição e implicações analíticas; distinguir evidência, hipótese e decisão. Criado notebook 02 separado, workflow remoto reproduz Bronze e executa os seis blocos, sem corrigir ou modelar dados. Validação pendente dos logs/artefatos.
