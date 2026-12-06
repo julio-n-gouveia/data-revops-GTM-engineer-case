@@ -44,3 +44,7 @@ IA recuperou o enunciado, explicou o case, ajudou a planejar e estruturar os arq
 - Repositório confirmado: https://github.com/julio-n-gouveia/data-revops-GTM-engineer-case. Visibilidade pública verificada. Estrutura genérica, notebook de ingestão, dependências, roadmap genérico e pastas de dados/modelos publicados em main. Commit remoto verificado: `33d7f178b5df5f4e70e7936ad2736f6102d7f98b`. LICENSE existente preservada.
 - O notebook remoto foi generalizado para identificar um único XLSX autorizado na pasta data/source. Não foi executado. O .gitignore protege arquivos originais, dados derivados e documentos privados.
 - Atualização: publicação dos originais e documentação específica neste commit; confirmação remota será registrada no checkpoint do Drive. Próxima etapa: ingestão Bronze. Nenhuma métrica calculada.
+
+## Publicação validada — 2026-12-06
+- Julio autorizou a publicação mesmo com a visibilidade pública. PDF e XLSX publicados no commit `7fef6f60b84fc436ba096e646940871ba2921c5c`; árvore remota conferida, blobs e tamanhos idênticos aos originais. Cópias privadas de transferência preservadas no Drive pessoal, pasta YipitData Case.
+- Checklist de preparação concluído até publicação. Próximo passo: executar somente a ingestão Bronze no notebook em modo Teacher. Nenhuma EDA ou transformação realizada.

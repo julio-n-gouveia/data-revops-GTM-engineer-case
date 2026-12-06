@@ -5,7 +5,7 @@
 - [x] Interpretar enunciado e registrar modelo conceitual preliminar.
 - [x] Preparar estrutura local, notebook de ingestão e checkpoint.
 - [x] Publicar estrutura inicial no GitHub e verificar commit.
-- [ ] Verificar publicação dos originais e documentação específica.
+- [x] Verificar publicação dos originais e documentação específica.
 - [ ] Executar ingestão Bronze e reconciliar dimensões e cabeçalhos.
 - [ ] Data profiling: tipos, nulos, cardinalidades, distribuições, datas e chaves.
 - [ ] Data quality: IDs multi-conta, duplicidades, categorias, status, valores, chamadas e cobertura temporal.
