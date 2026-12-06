@@ -79,3 +79,6 @@ IA recuperou o enunciado, explicou o case, ajudou a planejar e estruturar os arq
 - Run 47708900481 concluído com sucesso; código c9eca08d4f3ab8b9f36ef80dd04bdaa9a435b751 e publicação 319e20640f90607da0cee2ffc210c4f5c9536cdc. Versão de leitura docs/profiling/README.md confirmada: código Python, consultas SQL explícitas, 98 saídas e 19 imagens; notebook executado preservado e README inicial aponta para ambos.
 - Histograma Outreach Volume (35 registros canal-trimestre, classes de 50): frequências 27, 3, 0, 0, 0, 0, 0, 0, 2, 1, 1, 1; média 86,1714, mediana 13, min 0, max 560. Cascata por linhas: 253 - 192 Closed Lost - 18 Data Evaluation = 43 Closed Won. Não representa transição real nem win rate.
 - Alteração de apresentação apenas, sem tratamento de dados; Data Quality continua como próxima etapa. Workflow publica automaticamente os artefatos verificados na main, sem sobrescrever alterações concorrentes.
+
+## Data Quality 03.1 iniciado
+- Em modo Teacher, investigar identidade das oportunidades antes de outras fontes. Notebook 03_1 e workflow próprio: regras DQ-OP-01 a 05, queries explícitas, saídas, registro de qualidade e cenário de agregação. Sem correção na Bronze ou decisão de status. Execução pendente de validação.

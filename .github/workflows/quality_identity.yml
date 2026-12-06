@@ -1,0 +1,63 @@
+name: Data Quality - Opportunity Identity
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/quality_identity.yml'
+      - 'notebooks/03_1_quality_identity.ipynb'
+      - 'scripts/render_quality_identity.py'
+permissions:
+  contents: read
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install engine
+        run: |
+          python -m pip install -r requirements.txt
+          python -m ipykernel install --user --name python3
+      - name: Reproduce Bronze
+        run: |
+          mkdir -p outputs
+          jupyter nbconvert --to notebook --execute notebooks/EDA.ipynb --output EDA.executed.ipynb --output-dir "$PWD/outputs" --ExecutePreprocessor.timeout=300
+      - name: Execute identity quality tests
+        run: |
+          jupyter nbconvert --to notebook --execute notebooks/03_1_quality_identity.ipynb --output 03_1_quality_identity.executed.ipynb --output-dir "$PWD/outputs" --ExecutePreprocessor.timeout=300
+      - name: Render evidence
+        run: |
+          python scripts/render_quality_identity.py outputs/03_1_quality_identity.executed.ipynb docs/quality_identity
+          cat outputs/DQ_OPPORTUNITY_FINDINGS.md
+          cat outputs/DQ_OPPORTUNITY_FINDINGS.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: quality-identity-execution
+          retention-days: 14
+          path: |
+            outputs/03_1_quality_identity.executed.ipynb
+            outputs/DQ_OPPORTUNITY_FINDINGS.md
+            outputs/DQ_OPPORTUNITY_REGISTER.csv
+            docs/quality_identity/
+          if-no-files-found: error
+      - name: Publish verified evidence
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "$GITHUB_SHA"
+          mkdir -p notebooks/executed
+          cp outputs/03_1_quality_identity.executed.ipynb notebooks/executed/
+          cp outputs/DQ_OPPORTUNITY_FINDINGS.md outputs/DQ_OPPORTUNITY_REGISTER.csv docs/quality_identity/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add notebooks/executed/03_1_quality_identity.executed.ipynb docs/quality_identity
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish opportunity identity quality evidence [skip ci]"
+            git push origin HEAD:main
+          fi

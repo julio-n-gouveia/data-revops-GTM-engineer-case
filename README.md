@@ -42,3 +42,6 @@ The original exercise and workbook are third-party materials. Their inclusion do
 
 ## GitHub execution
 The Bronze workflow runs the notebook with Python and DuckDB on a GitHub-hosted runner. Open Actions → Bronze ingestion and DuckDB → Run workflow (or push a change to a tracked input). Download the `bronze-execution` artifact for the executed notebook, raw CSVs, reconciliation manifests and DuckDB database. No generated datasets are automatically committed. The runner is temporary; artifacts expire after 14 days. To work interactively, open the repository in Codespaces and install requirements.txt.
+
+## Data Quality
+[03.1 — Identidade das oportunidades: caderno de testes e resultados](docs/quality_identity/README.md) · [Notebook executado](notebooks/executed/03_1_quality_identity.executed.ipynb)
