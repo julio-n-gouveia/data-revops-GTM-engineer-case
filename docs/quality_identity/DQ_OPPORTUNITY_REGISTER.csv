@@ -1,0 +1,6 @@
+rule,dimension,classification,affected_ids,affected_rows,denominator_rows,affected_use,disposition
+DQ-OP-01,identity,passed,0.0,0.0,253,opportunity/account identity,preserve ID; investigate missing or collisions if present
+DQ-OP-02,uniqueness,demonstrated repeated composite key,4.0,14.0,253,category reporting,preserve raw; investigate differing attributes; bridge candidate
+DQ-OP-03,consistency,demonstrated ambiguity,5.0,10.0,253,win rate / counts by stage / value by stage,block definitive classification until documented resolution policy
+DQ-OP-04,attribute consistency,mixed; see attribute-level results,,,253,attribution,evaluate each field independently; tests overlap
+DQ-OP-05,aggregation grain,hypothesis supported by constant values,34.0,,253,annual deal value / pipeline,confirm agreement-level value and category allocation; scenario only
