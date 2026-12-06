@@ -17,6 +17,8 @@ distinct_ids: 160, multirow_ids: 34, multicategory_ids: 32, cross_account_ids: 0
 
 **Meetings Held:** n=35, média=8.86, mediana=7.00, assimetria=1.05 (cauda à direita); a média supera a mediana. A faixa central Q1–Q3 vai de 5.00 a 11.00; 2 candidatos pelo IQR e 0 valores não vazios não convertíveis. Isso orienta o exame dos extremos e da representatividade da média. Não prova normalidade, erro ou desempenho comercial; neste grão repetições podem influenciar a distribuição.
 
+**Leitura:** a mediana de 13 está na região dos valores baixos; a média de 86.17 desloca-se para a direita. Os poucos valores altos influenciam a média. A unidade é canal-trimestre, não oportunidade; verificar as diferenças estruturais entre canais antes de interpretar extremos como erros.
+
 **opportunities.Opportunity Stage:** 3 categorias preenchidas; maior frequência: Closed Lost (192 linhas, 75.9% de todas as linhas); 0 categorias com até duas ocorrências. A concentração indica composição e suporte amostral, não eficiência. A raridade pode limitar comparação futura.
 
 **opportunities.Data Category:** 19 categorias preenchidas; maior frequência: Enterprise Cloud Spend Data (49 linhas, 19.4% de todas as linhas); 5 categorias com até duas ocorrências. A concentração indica composição e suporte amostral, não eficiência. A raridade pode limitar comparação futura.
@@ -44,6 +46,8 @@ distinct_ids: 160, multirow_ids: 34, multicategory_ids: 32, cross_account_ids: 0
 **channels.Source Channel:** 7 categorias preenchidas; maior frequência: Cold Outbound (5 linhas, 14.3% de todas as linhas); 0 categorias com até duas ocorrências. A concentração indica composição e suporte amostral, não eficiência. A raridade pode limitar comparação futura.
 
 **channels.Quarter:** 5 categorias preenchidas; maior frequência: 2025 Q4 (7 linhas, 20.0% de todas as linhas); 0 categorias com até duas ocorrências. A concentração indica composição e suporte amostral, não eficiência. A raridade pode limitar comparação futura.
+
+**Leitura:** das 253 linhas, 192 são Closed Lost, 18 estão em Data Evaluation e 43 são Closed Won. A cascata reconcilia categorias mutuamente exclusivas por linha; não é histórico de avanço. Há IDs repetidos e conflitos de estágio; não calcular conversão por este gráfico.
 
 **opportunities.Term Start:** 2025-10-28 a 2027-02-01; 2 falhas de parsing não vazias; 2 meses sem registros válidos no intervalo. Lacuna não prova falta de cobertura da operação; a data representa contract start date.
 
