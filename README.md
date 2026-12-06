@@ -30,3 +30,6 @@ Business understanding and preliminary conceptual model documented. No profiling
 
 ## Source materials
 The original exercise and workbook are third-party materials. Their inclusion does not grant any additional rights or extend the repository's existing license to those materials. Derived data and future deliverables are excluded from commits by default pending review.
+
+## GitHub execution
+The Bronze workflow runs the notebook with Python and DuckDB on a GitHub-hosted runner. Open Actions → Bronze ingestion and DuckDB → Run workflow (or push a change to a tracked input). Download the `bronze-execution` artifact for the executed notebook, raw CSVs, reconciliation manifests and DuckDB database. No generated datasets are automatically committed. The runner is temporary; artifacts expire after 14 days. To work interactively, open the repository in Codespaces and install requirements.txt.

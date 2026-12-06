@@ -48,3 +48,7 @@ IA recuperou o enunciado, explicou o case, ajudou a planejar e estruturar os arq
 ## Publicação validada — 2026-12-06
 - Julio autorizou a publicação mesmo com a visibilidade pública. PDF e XLSX publicados no commit `7fef6f60b84fc436ba096e646940871ba2921c5c`; árvore remota conferida, blobs e tamanhos idênticos aos originais. Cópias privadas de transferência preservadas no Drive pessoal, pasta YipitData Case.
 - Checklist de preparação concluído até publicação. Próximo passo: executar somente a ingestão Bronze no notebook em modo Teacher. Nenhuma EDA ou transformação realizada.
+
+## Motor de execução no GitHub
+- Decisão do Julio: executar o motor analítico dentro do GitHub. GitHub Actions executa Python/Jupyter/DuckDB em runner temporário; notebook Bronze cria banco bronze.duckdb, carrega as cinco abas sem tratamento e reconcilia dimensões. Artefatos por 14 dias; sem commit automático de dados derivados. Codespaces é opção interativa.
+- Status: workflow preparado; execução remota ainda precisa ser verificada. Não marcar ingestão remota concluída até evidência dos logs e dos testes. Não avançar para profiling.
