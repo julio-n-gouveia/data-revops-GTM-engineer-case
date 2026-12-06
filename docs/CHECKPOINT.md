@@ -74,3 +74,8 @@ IA recuperou o enunciado, explicou o case, ajudou a planejar e estruturar os arq
 ## Padrão de apresentação solicitado por Julio
 - Preferir histogramas reais com linhas de média e mediana e valores anotados; evitar comparação isolada por barras. Para status, usar cascata de composição com total e subtotais, não representar desfechos como etapas sequenciais sem histórico.
 - Evidência de execução obrigatória: perguntas, comandos Python, SQL explícito, resposta real e interpretação na mesma ordem. Versão de leitura GitHub em docs/profiling/README.md gerada automaticamente do notebook executado, com imagens separadas; README principal aponta para ela. Preservar código-fonte e notebook executado. Reexecução de apresentação pendente de validação; não avançar para Quality.
+
+## Apresentação do profiling validada
+- Run 47708900481 concluído com sucesso; código c9eca08d4f3ab8b9f36ef80dd04bdaa9a435b751 e publicação 319e20640f90607da0cee2ffc210c4f5c9536cdc. Versão de leitura docs/profiling/README.md confirmada: código Python, consultas SQL explícitas, 98 saídas e 19 imagens; notebook executado preservado e README inicial aponta para ambos.
+- Histograma Outreach Volume (35 registros canal-trimestre, classes de 50): frequências 27, 3, 0, 0, 0, 0, 0, 0, 2, 1, 1, 1; média 86,1714, mediana 13, min 0, max 560. Cascata por linhas: 253 - 192 Closed Lost - 18 Data Evaluation = 43 Closed Won. Não representa transição real nem win rate.
+- Alteração de apresentação apenas, sem tratamento de dados; Data Quality continua como próxima etapa. Workflow publica automaticamente os artefatos verificados na main, sem sobrescrever alterações concorrentes.
