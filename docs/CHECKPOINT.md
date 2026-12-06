@@ -54,3 +54,9 @@ IA recuperou o enunciado, explicou o case, ajudou a planejar e estruturar os arq
 - Status: workflow preparado; execução remota ainda precisa ser verificada. Não marcar ingestão remota concluída até evidência dos logs e dos testes. Não avançar para profiling.
 
 - Run #1 (47702199097): dependências instaladas, incluindo DuckDB 1.5.6; notebook falhou por colisão catálogo/schema bronze (BinderException). Ajuste: qualificar o catálogo e schema como bronze.bronze. Nova execução necessária; não marcar etapa concluída sem confirmação.
+
+## Bronze validada — 2026-12-06
+- Run #2 (47702325062), commit 17c1ef15b216123e90cf223e393c40a8805cc7d0: concluído com sucesso. Logs comprovam execução completa do notebook, reconciliação de linhas e colunas e upload do artefato 16009483026 (42650 bytes; expira em 20/12/2026). Link: https://github.com/julio-n-gouveia/data-revops-GTM-engineer-case/actions/runs/47702325062/artifacts/16009483026
+- Dimensões brutas incluindo cabeçalhos: Opportunity Data 254x17; Call Data 868x4; Channel Activity 36x4; Summary Template 16x10; Tracker Template 1x14. Todas reconciliadas entre Pandas/CSV/DuckDB. SHA-256 do XLSX conferido. Ainda não houve verificação célula a célula, profiling ou correções semânticas.
+- Bronze usa catálogo bronze e schema bronze; tabelas raw com campos VARCHAR e cabeçalho preservado como linha. Banco e notebook executado no artefato, não versionados automaticamente.
+- Próxima etapa Teacher: Data Profiling (inventário de cabeçalhos, grão, tipos, nulos, cardinalidades, cobertura temporal); não iniciar Silver até quality gate.

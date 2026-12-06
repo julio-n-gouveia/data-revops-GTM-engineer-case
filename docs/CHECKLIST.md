@@ -6,7 +6,7 @@
 - [x] Preparar estrutura local, notebook de ingestão e checkpoint.
 - [x] Publicar estrutura inicial no GitHub e verificar commit.
 - [x] Verificar publicação dos originais e documentação específica.
-- [ ] Executar ingestão Bronze e reconciliar dimensões e cabeçalhos.
+- [x] Executar ingestão Bronze e reconciliar dimensões; cabeçalhos preservados como linhas (interpretação no profiling).
 - [ ] Data profiling: tipos, nulos, cardinalidades, distribuições, datas e chaves.
 - [ ] Data quality: IDs multi-conta, duplicidades, categorias, status, valores, chamadas e cobertura temporal.
 - [ ] Documentar correções/flags e produzir Silver; reconciliar registros e valores.
