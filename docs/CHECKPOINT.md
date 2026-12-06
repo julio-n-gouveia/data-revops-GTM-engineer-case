@@ -52,3 +52,5 @@ IA recuperou o enunciado, explicou o case, ajudou a planejar e estruturar os arq
 ## Motor de execução no GitHub
 - Decisão do Julio: executar o motor analítico dentro do GitHub. GitHub Actions executa Python/Jupyter/DuckDB em runner temporário; notebook Bronze cria banco bronze.duckdb, carrega as cinco abas sem tratamento e reconcilia dimensões. Artefatos por 14 dias; sem commit automático de dados derivados. Codespaces é opção interativa.
 - Status: workflow preparado; execução remota ainda precisa ser verificada. Não marcar ingestão remota concluída até evidência dos logs e dos testes. Não avançar para profiling.
+
+- Run #1 (47702199097): dependências instaladas, incluindo DuckDB 1.5.6; notebook falhou por colisão catálogo/schema bronze (BinderException). Ajuste: qualificar o catálogo e schema como bronze.bronze. Nova execução necessária; não marcar etapa concluída sem confirmação.
