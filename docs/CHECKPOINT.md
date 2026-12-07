@@ -94,3 +94,11 @@ IA recuperou o enunciado, explicou o case, ajudou a planejar e estruturar os arq
 
 ## Data Quality 03.2 — investigação forense iniciada
 - Julio aprovou investigar chaves, sobreposição e conflitos de oportunidades antes de Call Data, em modo Teacher. Notebook e workflow 03.2 testam chave tripla, matriz de flags, evidências individuais e sensibilidade de classificação; sem aplicar Silver. Validação pendente.
+
+## Data Quality 03.2 — forense executada e validada
+- Run 47728804832 concluído com sucesso; código 1707899b5cffba712eaa67ae7d32cc63edb21a10, publicação f63ca346519ead45aebdc4b998228745ca0f7d39. Caderno docs/quality_forensic/README.md, notebook notebooks/executed/03_2_quality_forensic.executed.ipynb, flags e cenários CSV. 34 saídas verificadas; fonte e Bronze preservadas.
+- Chave tripla ID+categoria+integração: 253 combinações em 253 linhas, zero vazios/repetições; candidato de grão técnico observado, não PK comercial certificada. 7 pares repetidos concentram-se em 4 IDs.
+- Sobreposição: 47 ocorrências de 7 flags em 18 IDs (68 linhas), 16 IDs com >=2 flags. 142 IDs sem as flags analisadas; não implica ausência de outros problemas. 8 IDs compartilham divergências de Evaluation End Date e Loss Reason. Flags não são todas erros.
+- 5 conflitos de estágio: 2 IDs mesma categoria e modelos diferentes, 3 IDs categorias diferentes e mesmo modelo. 0 conflitos na tripla. Todos em Signed Partner, todos Won com Term End e sem Loss Reason; todos Lost com Loss Reason, 2 com Term End. Evidência apoia hipótese de alternativas de entrega/categoria, não prova estado final nem história; não atribuir automaticamente Won.
+- Sensibilidade por ID (premissa valor anual único): 36 Won, 101 Lost, 18 Evaluation, 5 Ambiguous; valor associado aos 5 = 974667. Win rate diagnóstico 36/137 = 26,28% entre fechados sem conflito; extremos 36/142 = 25,35% e 41/142 = 28,87%; valor anual Won varia 15989661 a 16964328. Não são KPIs certificados nem receita realizada.
+- Decisões candidatas: preservar grão triplo e linhagem, bridge distinta ID+categoria para associação, valor no grão ID com premissa documentada; status Ambiguous com flag e cenários até regra final. Revisar no gate, não aplicar Silver agora. Próxima investigação Teacher: Call Data. O gate ainda não foi concluído.
