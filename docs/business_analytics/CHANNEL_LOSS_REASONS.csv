@@ -1,0 +1,47 @@
+source_channel,loss_reason,lost_ids
+Advisor,Unresponsive - Stopped responding to outreach,3
+Advisor,Bad Fit/Timing - Not a need/Deprioritized,2
+Advisor,Bad Fit/Timing - Engagement model concerns,1
+Advisor,Product - Doesn't answer key question(s),1
+Advisor,Product - Short-term focused,1
+Cold Outbound,Bad Fit/Timing - Not a need/Deprioritized,13
+Cold Outbound,Error / Duplicate,8
+Cold Outbound,Price/Budget - Budget constraints,8
+Cold Outbound,Bad Fit/Timing - Data not part of process,7
+Cold Outbound,Price/Budget - Insufficient value for cost,6
+Cold Outbound,Unresponsive - Meeting didn't happen,3
+Cold Outbound,Unresponsive - Stopped responding to outreach,3
+Cold Outbound,Product - Doesn't answer key question(s),2
+Cold Outbound,Bad Fit/Timing - Compliance issue,1
+Cold Outbound,Bad Fit/Timing - Engagement model concerns,1
+Cold Outbound,Product - Insufficient overlap,1
+Cold Outbound,Product - Short-term focused,1
+Cold Outbound,Shutting down,1
+Conference,Bad Fit/Timing - Not a need/Deprioritized,9
+Conference,Error / Duplicate,4
+Conference,Bad Fit/Timing - Data not part of process,2
+Conference,Price/Budget - Budget constraints,2
+Conference,Bad Fit/Timing - Compliance issue,1
+Conference,Bad Fit/Timing - Engagement model concerns,1
+Conference,Product - Accuracy,1
+Conference,Product - Insufficient overlap,1
+Conference,Unresponsive - Meeting didn't happen,1
+Conference,Unresponsive - Stopped responding to outreach,1
+Expert Network,Bad Fit/Timing - Engagement model concerns,1
+Expert Network,Error / Duplicate,1
+Referral Partner,Bad Fit/Timing - Not a need/Deprioritized,5
+Referral Partner,Unresponsive - Stopped responding to outreach,3
+Referral Partner,Price/Budget - Budget constraints,2
+Referral Partner,Price/Budget - Insufficient value for cost,2
+Referral Partner,Product - Product Shutdown,1
+Referral Partner,Product - Short-term focused,1
+Referral Partner,Unresponsive - Meeting didn't happen,1
+Warm Intro (Internal),Price/Budget - Insufficient value for cost,2
+Warm Intro (Internal),Bad Fit/Timing - Data not part of process,1
+Warm Intro (Internal),Bad Fit/Timing - Not a need/Deprioritized,1
+Warm Intro (Internal),Price/Budget - Budget constraints,1
+Warm Intro (Internal),Product - Insufficient overlap,1
+Warm Intro (Internal),Unresponsive - Meeting didn't happen,1
+Warm Intro (Internal),Unresponsive - Stopped responding to outreach,1
+Warm Intro (Investor Network),Price/Budget - Budget constraints,1
+Warm Intro (Investor Network),Unresponsive - Stopped responding to outreach,1
