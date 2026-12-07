@@ -184,3 +184,5 @@ IA recuperou o enunciado, explicou o case, ajudou a planejar e estruturar os arq
 
 ## Modelagem dimensional 06.1 — dimensões iniciadas
 - Criar oito dimensões em Gold parcial, validar cobertura FK, chaves, schemas e idempotência. Role-playing dimension como conceito complementar. Sem fatos, bridge materializada, marts ou KPIs finais. Execução pendente.
+
+- Primeira execução 47883595844 interrompida em consulta de conferência do calendário por alias reservado days. Renomeado total_days; sem publicação de dados da primeira tentativa.
