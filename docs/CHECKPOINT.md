@@ -105,3 +105,10 @@ IA recuperou o enunciado, explicou o case, ajudou a planejar e estruturar os arq
 
 ## Data Quality 03.3 — Call Data iniciado
 - Testar identidade, padrões conjuntos de ausência, duplicatas, atribuição, datas e elegibilidade por janela. Corte diagnóstico pela maior data válida e cenário de prazo de entrega. Nenhuma Silver; validação pendente.
+
+## Data Quality 03.3 — Call Data executado e validado
+- Run 47763649551: sucesso; código 5bbb69571ede08b7652befcfc17696c787535e5a, publicação 5f58fa91e5361b918341726ae1a7507cedb4dd9e. Caderno docs/quality_calls/README.md, notebook notebooks/executed/03_3_quality_calls.executed.ipynb, flags e janelas CSV. 31 saídas verificadas; Bronze e XLSX preservados.
+- 867 linhas, 500 IDs preenchidos/distintos, zero repetição não vazia; 367 linhas possuem apenas Date, com ID/Account/Owner ausentes simultaneamente. 230 linhas em duplicatas exatas, 132 excedentes, todas sem ID; nenhuma duplicata exata entre as 500 identificadas. Data isolada não permite reconstruir identidade. Correspondências textuais por data: 12 sem candidato, 213 com um, 142 com múltiplos. Não inferir vínculo.
+- 4 datas não convertíveis, todas 09/31/2026: uma com ID 294 (linha Excel 295), três sem ID. 863 datas válidas, 499 com ID e 364 sem ID. Nenhuma data com ambiguidade de mês/dia conforme o teste. 500 linhas associáveis a 83 contas; 499 elegíveis pela política candidata ID único+conta+data válida, também com owner.
+- Corte candidato maior data válida 2026-11-30; janela (corte-N meses,corte] em dias. 6 meses: 242 elegíveis/79 contas, 420 linhas com data válida (178 sem conta); 12 meses: 499/83 contas, 863 linhas válidas (364 sem conta). Cenário prazo 2026-12-07: 233/79 e 489/83. Não são KPIs finais. Confirmar corte no gate; não confundir ausência observável com inexistência de interação.
+- Disposição candidata: preservar raw e flags, separar 367 registros sem identidade/conta e 1 identificado com data impossível para revisão, sem imputação; agregar chamadas elegíveis por conta antes de enriquecer tracker. Não descartar raw. Próximo bloco Teacher: qualidade temporal de Opportunity Data; canais/completude/gate pendentes.
