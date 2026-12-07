@@ -134,3 +134,6 @@ IA recuperou o enunciado, explicou o case, ajudou a planejar e estruturar os arq
 - IQR global: limite superior 80,25; 7 extremos: 5 Cold Outbound (420–560 touches por trimestre), 2 Conference (85 e 96). Cold Outbound mediana 480, Conference 52, demais canais medianas 6–25; diferenças estruturais de escala, não erro comprovado. Preservar extremos. Apenas 5 observações por canal, sem inferência robusta.
 - Todos os 7 canais correspondem entre fontes, zero IDs com canal divergente. Join bruto por canal gera 1265 linhas; agregar fatos independentemente. Todos os canais têm denominador agregado positivo, mas linha 0/0 deve produzir N/A. Sem datas de aquisição/fechamento, coortes não conciliáveis; sem custos, não calcular ROI/CAC; Q4 2026 potencialmente parcial. Meetings/touches é razão descritiva, não conversão por lead.
 - Próximo bloco Teacher: completude condicional das oportunidades e Quality Gate. Sem tratamento aplicado. Não decidir escala/teste/parada nesta fase.
+
+## Data Quality 03.6 — completude condicional iniciada
+- Testes de aplicabilidade por estágio, owners por função, domínios fechados, campos-chave e identidade residual (formato e pares candidatos), sem correção. Validação pendente.
