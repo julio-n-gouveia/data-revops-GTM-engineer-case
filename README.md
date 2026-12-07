@@ -75,3 +75,6 @@ The Bronze workflow runs the notebook with Python and DuckDB on a GitHub-hosted 
 
 ## Gold / Data Marts
 [07 — Construção e reconciliação](docs/marts/README.md) · [Notebook executado](notebooks/executed/07_data_marts.executed.ipynb) · [Parquet](data/marts/)
+
+## Business Analytics
+[09 — Channel decision evidence](docs/business_analytics/README.md)
