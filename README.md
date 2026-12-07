@@ -68,3 +68,5 @@ The Bronze workflow runs the notebook with Python and DuckDB on a GitHub-hosted 
 [06 — Desenho lógico e Bus Matrix](docs/dimensional_model/README.md) (proposta; sem Gold materializada).
 
 [06.1 — Dimensões e chaves](docs/dimensional_model/dimensions/README.md) · [Notebook executado](notebooks/executed/06_1_dimensions.executed.ipynb)
+
+[06.2 — Fatos e bridge](docs/dimensional_model/facts/README.md) · [Notebook executado](notebooks/executed/06_2_facts.executed.ipynb)
