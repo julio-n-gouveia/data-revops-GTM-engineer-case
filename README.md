@@ -55,3 +55,5 @@ The Bronze workflow runs the notebook with Python and DuckDB on a GitHub-hosted 
 [03.5 — Qualidade de Channel Activity: caderno de testes e resultados](docs/quality_channels/README.md) · [Notebook executado](notebooks/executed/03_5_quality_channels.executed.ipynb)
 
 [03.6 — Completude condicional e identidade residual: caderno de testes e resultados](docs/quality_conditional/README.md) · [Notebook executado](notebooks/executed/03_6_quality_conditional.executed.ipynb)
+
+[03.7 — Quality Gate: políticas, evidências e elegibilidade por KPI](docs/quality_gate/README.md) · [Notebook executado](notebooks/executed/03_7_quality_gate.executed.ipynb)
