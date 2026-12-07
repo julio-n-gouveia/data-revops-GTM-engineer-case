@@ -1,0 +1,5 @@
+cutoff_basis,start_exclusive,end_inclusive,months,raw_rows_with_valid_date,strict_eligible_calls,strict_eligible_accounts,account_date_rows_without_id_requirement,excluded_missing_account
+Max observed valid date,2026-05-30,2026-11-30,6,420,242,79,242,178
+Max observed valid date,2025-11-30,2026-11-30,12,863,499,83,499,364
+Submission date scenario,2026-06-07,2026-12-07,6,399,233,79,233,166
+Submission date scenario,2025-12-07,2026-12-07,12,850,489,83,489,361
