@@ -1,80 +1,79 @@
 # YipitData | Revenue Operations & GTM Engineering Case
 
-## ⭐ Estude o notebook com código e resultados
+**English edition — analytical case study by Julio Cesar Navegantes Gouveia**
 
-**[Data Profiling — caderno completo: perguntas, código Python, SQL, outputs, gráficos e interpretação](docs/profiling/README.md)**
+This branch presents the complete case through English documentation. The original execution records, notebooks, datasets and validation artifacts remain unchanged for reproducibility; some historical comments and outputs are in Portuguese.
 
-[Notebook Jupyter executado](notebooks/executed/02_data_profiling.executed.ipynb) · [Código-fonte reproduzível](notebooks/02_data_profiling.ipynb)
+## Executive summary
 
-O código-fonte tem células limpas; a versão executada e o caderno de leitura preservam os resultados do Actions. Não confundir as duas versões.
+The exercise consolidates data partnerships opportunities, call records and channel activity into an account tracker, channel/team/category performance summaries, evidence-based channel recommendations and an asynchronous introduction workflow. The required submission consists of an Excel workbook and a PDF; this repository is supplementary technical evidence.
 
+| Result | Observed value |
+|---|---:|
+| Distinct accounts | 83 |
+| Distinct opportunity IDs | 160 |
+| Classified wins / losses | 36 / 101 |
+| Evaluations / ambiguous opportunities | 18 / 5 |
+| Classified win rate | 26.28% |
+| Estimated annual won agreement value | 15,989,661 |
+| Outreach touches / meetings | 3,016 / 310 |
+| Eligible calls, 6 / 12 months | 242 / 499 |
 
-Projeto de estudo e resolução do take-home exercise de Data Partnerships.
+Estimated agreement values are not realized revenue; currency is unspecified. The data do not support causal ROI, CAC, acquisition-cohort conversion, sales-cycle length or current contract retention.
 
-## Objetivo
-Consolidar oportunidades, chamadas e atividades por canal; produzir tracker por conta, três summaries formula-driven e recomendação Scale/Test/Stop; desenhar a cadência operacional assíncrona de aquisição de parceiros.
+## Architecture
 
-## Arquitetura
-Source workbook → Bronze (raw CSV) → profiling and quality checks → Silver (validated transformations) → dimensional model and Gold (DuckDB/SQL) → business analysis and operational design.
+```mermaid
+flowchart LR
+    A[Source workbook] --> B[Bronze]
+    B --> C[Profiling and quality gates]
+    C --> D[Silver]
+    D --> E[Dimensional Gold]
+    E --> F[Five data marts]
+    F --> G[Formula-driven Excel]
+    F --> H[Channel decisions]
+    H --> I[Operating cadence]
+```
 
-Use Python/Jupyter for investigation and validation, SQL for modeling, and formula-driven spreadsheets for the required deliverables.
+Python, Pandas, SQL, DuckDB, Parquet, Jupyter, GitHub Actions and Excel. Data investigation and transformation were executed on GitHub-hosted runners. The spreadsheet was assembled and evaluated separately against independently reconciled reference results.
 
-- `data/source/`: workbook original.
-- `docs/`: enunciado original, checkpoint, checklist e manifesto.
-- `notebooks/EDA.ipynb`: ingestão Bronze, ainda não executada.
-- `models/`: SQL versionado por camada.
-- `scripts/`, `src/`, `tests/`: código reutilizável e verificações.
-- `deliverables/`: entregas pendentes.
+## English reading guide
 
-## Setup
+| Stage | English explanation | Original execution evidence |
+|---|---|---|
+| Business understanding and ingestion | [Technical guide](docs/english/TECHNICAL_GUIDE.md#1-source-and-business-requirements) | [Bronze notebook](notebooks/EDA.ipynb) |
+| Profiling and quality | [Technical guide](docs/english/TECHNICAL_GUIDE.md#2-profiling-and-data-quality) | [Profiling notebook](notebooks/executed/02_data_profiling.executed.ipynb), [quality gate](docs/quality_gate/README.md) |
+| Silver | [Technical guide](docs/english/TECHNICAL_GUIDE.md#3-silver) | [Silver notebook](notebooks/executed/04_silver.executed.ipynb), [exit audit](docs/silver_exit_gate/README.md) |
+| Dimensional model | [Technical guide](docs/english/TECHNICAL_GUIDE.md#4-dimensional-model) | [Dimensions](notebooks/executed/06_1_dimensions.executed.ipynb), [facts](notebooks/executed/06_2_facts.executed.ipynb), [integrated audit](notebooks/executed/06_3_model_validation.executed.ipynb) |
+| Data marts | [Technical guide](docs/english/TECHNICAL_GUIDE.md#5-data-marts-and-workbook) | [Executed notebook](notebooks/executed/07_data_marts.executed.ipynb), [SQL](docs/marts/MARTS_BUILD.sql) |
+| Channel recommendations | [Recommendation](docs/business_analytics/CHANNEL_RECOMMENDATION.md) | [Executed notebook](notebooks/executed/09_channel_decision.executed.ipynb), [decision evidence](docs/business_analytics/CHANNEL_DECISION_EVIDENCE.csv) |
+| Operating cadence | [Rollout email](docs/operating_cadence/ROLLOUT_EMAIL.md), [design rationale](docs/operating_cadence/DESIGN_RATIONALE.md) | Design proposal, not a deployed process |
+
+## Validation status
+
+| Layer | Checks passed |
+|---|---:|
+| Silver construction | 80 / 80 |
+| Silver exit gate | 172 / 172 |
+| Dimensions | 115 / 115 |
+| Facts and category bridge | 102 / 102 |
+| Integrated dimensional audit | 693 / 693 |
+| Data marts | 1,481 / 1,481 |
+| Spreadsheet result cells reconciled | 2,401 / 2,401 |
+
+The spreadsheet contains 9,897 formula cells and no stored formula errors. Native Microsoft Excel and Google Sheets recalculation have not been independently tested. Passing tests validate specified transformations and contracts, not external CRM accuracy.
+
+## Reproducibility
+
 ```bash
 python -m venv .venv
+# Activate the virtual environment for your operating system.
 pip install -r requirements.txt
 jupyter lab
 ```
-Activate the virtual environment for your operating system before installing dependencies. Open `notebooks/EDA.ipynb`. Preserve the original workbook; CSV does not preserve formulas, formatting or all Excel cell types.
 
-## Status
-Business understanding and preliminary conceptual model documented. No profiling, cleaning, metrics or recommendations have been validated. Read `docs/CHECKPOINT.md` and `docs/CHECKLIST.md` before continuing.
+Clean notebooks are in `notebooks/`; executed notebooks are in `notebooks/executed/`. The original workflows and branch guards are retained as historical execution infrastructure; use the original development branch for authorized reruns. Published Parquet and manifests are in `data/silver/`, `data/gold/`, and `data/marts/`.
 
-## Source materials
-The original exercise and workbook are third-party materials. Their inclusion does not grant any additional rights or extend the repository's existing license to those materials. Derived data and future deliverables are excluded from commits by default pending review.
+## Source materials and governance
 
-## GitHub execution
-The Bronze workflow runs the notebook with Python and DuckDB on a GitHub-hosted runner. Open Actions → Bronze ingestion and DuckDB → Run workflow (or push a change to a tracked input). Download the `bronze-execution` artifact for the executed notebook, raw CSVs, reconciliation manifests and DuckDB database. No generated datasets are automatically committed. The runner is temporary; artifacts expire after 14 days. To work interactively, open the repository in Codespaces and install requirements.txt.
-
-## Data Quality
-[03.1 — Identidade das oportunidades: caderno de testes e resultados](docs/quality_identity/README.md) · [Notebook executado](notebooks/executed/03_1_quality_identity.executed.ipynb)
-
-[03.2 — Investigação forense das oportunidades: caderno de testes e resultados](docs/quality_forensic/README.md) · [Notebook executado](notebooks/executed/03_2_quality_forensic.executed.ipynb)
-
-[03.3 — Qualidade de Call Data: caderno de testes e resultados](docs/quality_calls/README.md) · [Notebook executado](notebooks/executed/03_3_quality_calls.executed.ipynb)
-
-[03.4 — Qualidade temporal das oportunidades: caderno de testes e resultados](docs/quality_temporal/README.md) · [Notebook executado](notebooks/executed/03_4_quality_temporal.executed.ipynb)
-
-[03.5 — Qualidade de Channel Activity: caderno de testes e resultados](docs/quality_channels/README.md) · [Notebook executado](notebooks/executed/03_5_quality_channels.executed.ipynb)
-
-[03.6 — Completude condicional e identidade residual: caderno de testes e resultados](docs/quality_conditional/README.md) · [Notebook executado](notebooks/executed/03_6_quality_conditional.executed.ipynb)
-
-[03.7 — Quality Gate: políticas, evidências e elegibilidade por KPI](docs/quality_gate/README.md) · [Notebook executado](notebooks/executed/03_7_quality_gate.executed.ipynb)
-
-## Silver
-[04 — Construção e validação técnica](docs/silver/README.md) · [Notebook executado](notebooks/executed/04_silver.executed.ipynb) · [Parquet e manifest](data/silver/) · [Testes](docs/silver/SILVER_VALIDATION.csv)
-
-## Quality Gate de saída
-[05 — Auditoria independente da Silver](docs/silver_exit_gate/README.md) · [Notebook executado](notebooks/executed/05_silver_exit_gate.executed.ipynb) · [Handoff](docs/silver_exit_gate/SILVER_HANDOFF.md)
-
-## Modelagem dimensional
-[06 — Desenho lógico e Bus Matrix](docs/dimensional_model/README.md) (proposta; sem Gold materializada).
-
-[06.1 — Dimensões e chaves](docs/dimensional_model/dimensions/README.md) · [Notebook executado](notebooks/executed/06_1_dimensions.executed.ipynb)
-
-[06.2 — Fatos e bridge](docs/dimensional_model/facts/README.md) · [Notebook executado](notebooks/executed/06_2_facts.executed.ipynb)
-
-[06.3 — Validação integrada](docs/dimensional_model/validation/README.md) · [Notebook executado](notebooks/executed/06_3_model_validation.executed.ipynb)
-
-## Gold / Data Marts
-[07 — Construção e reconciliação](docs/marts/README.md) · [Notebook executado](notebooks/executed/07_data_marts.executed.ipynb) · [Parquet](data/marts/)
-
-## Business Analytics
-[09 — Channel decision evidence](docs/business_analytics/README.md)
+This branch is based on commit `cd043a416a27cbd0d6ee8c85ce1b2faa5114b2f1` of the original case. It is an English documentation edition, not a new execution. Original third-party exercise materials are not covered by the repository license. Company authorization for public repository visibility was not confirmed. Do not redistribute supplied materials without authorization. No final submission binaries are newly published here.
