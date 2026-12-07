@@ -1,0 +1,36 @@
+source_row,Source Channel,Quarter,outreach_missing,outreach_invalid,outreach_negative,outreach_fraction,outreach_zero,meetings_missing,meetings_invalid,meetings_negative,meetings_fraction,meetings_zero,meeting_without_outreach,meetings_gt_outreach,outreach_without_meetings,outreach_iqr_candidate,invalid_quarter_format,duplicate_key,missing_key
+2,Cold Outbound,2025 Q4,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False
+3,Cold Outbound,2026 Q1,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False
+4,Cold Outbound,2026 Q2,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False
+5,Cold Outbound,2026 Q3,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False
+6,Cold Outbound,2026 Q4,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False
+7,Conference,2025 Q4,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+8,Conference,2026 Q1,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False
+9,Conference,2026 Q2,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+10,Conference,2026 Q3,False,False,False,False,False,False,False,False,False,False,False,False,False,True,False,False,False
+11,Conference,2026 Q4,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+12,Referral Partner,2025 Q4,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+13,Referral Partner,2026 Q1,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+14,Referral Partner,2026 Q2,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+15,Referral Partner,2026 Q3,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+16,Referral Partner,2026 Q4,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+17,Advisor,2025 Q4,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+18,Advisor,2026 Q1,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+19,Advisor,2026 Q2,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+20,Advisor,2026 Q3,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+21,Advisor,2026 Q4,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+22,Warm Intro (Internal),2025 Q4,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+23,Warm Intro (Internal),2026 Q1,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+24,Warm Intro (Internal),2026 Q2,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+25,Warm Intro (Internal),2026 Q3,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+26,Warm Intro (Internal),2026 Q4,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+27,Warm Intro (Investor Network),2025 Q4,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+28,Warm Intro (Investor Network),2026 Q1,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+29,Warm Intro (Investor Network),2026 Q2,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+30,Warm Intro (Investor Network),2026 Q3,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+31,Warm Intro (Investor Network),2026 Q4,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+32,Expert Network,2025 Q4,False,False,False,False,True,False,False,False,False,True,False,False,False,False,False,False,False
+33,Expert Network,2026 Q1,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+34,Expert Network,2026 Q2,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+35,Expert Network,2026 Q3,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False
+36,Expert Network,2026 Q4,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False

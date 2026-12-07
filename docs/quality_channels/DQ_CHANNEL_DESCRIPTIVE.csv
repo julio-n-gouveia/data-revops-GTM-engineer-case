@@ -1,0 +1,8 @@
+Source Channel,rows,outreach_min,outreach_median,outreach_max,outreach_sum,meetings_sum,iqr_candidates
+Advisor,5,8,11.0,12,52,26,0
+Cold Outbound,5,420,480.0,560,2410,92,5
+Conference,5,24,52.0,96,305,71,2
+Expert Network,5,0,6.0,8,26,14,0
+Referral Partner,5,9,13.0,15,64,39,0
+Warm Intro (Internal),5,18,25.0,27,118,46,0
+Warm Intro (Investor Network),5,6,9.0,9,41,22,0
