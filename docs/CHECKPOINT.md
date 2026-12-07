@@ -126,3 +126,11 @@ IA recuperou o enunciado, explicou o case, ajudou a planejar e estruturar os arq
 
 ## Data Quality 03.5 — Channel Activity iniciado
 - Testar unicidade, cobertura, domínio, zeros, extremos por canal, integridade referencial e comparabilidade temporal. Não recomendar escala nem tratar dados; validação pendente.
+
+## Data Quality 03.5 — Channel Activity executado e validado
+- Run 47804365832: sucesso; código 197e0565f210d29a5c783119d26dfec8ef190dfa, publicação f5441e7fa2bda874bcb8d8f222f9d2133fe5fc98. Caderno docs/quality_channels/README.md, notebook notebooks/executed/03_5_quality_channels.executed.ipynb, flags e descritivos CSV; 31 saídas verificadas. Bronze e XLSX preservados.
+- 35 chaves distintas canal-trimestre, zero repetidas/vazias, 7 canais × 5 trimestres (2025 Q4 a 2026 Q4), grade completa e formato válido. Cobertura real do trimestre não certificada.
+- Zero falhas de domínio (ausências, não numéricos, negativos ou fracionários). Uma linha outreach=meetings=0; nenhuma reunião sem outreach, reunião > outreach ou outreach positivo sem reunião. Zero legítimo candidato, não nulo.
+- IQR global: limite superior 80,25; 7 extremos: 5 Cold Outbound (420–560 touches por trimestre), 2 Conference (85 e 96). Cold Outbound mediana 480, Conference 52, demais canais medianas 6–25; diferenças estruturais de escala, não erro comprovado. Preservar extremos. Apenas 5 observações por canal, sem inferência robusta.
+- Todos os 7 canais correspondem entre fontes, zero IDs com canal divergente. Join bruto por canal gera 1265 linhas; agregar fatos independentemente. Todos os canais têm denominador agregado positivo, mas linha 0/0 deve produzir N/A. Sem datas de aquisição/fechamento, coortes não conciliáveis; sem custos, não calcular ROI/CAC; Q4 2026 potencialmente parcial. Meetings/touches é razão descritiva, não conversão por lead.
+- Próximo bloco Teacher: completude condicional das oportunidades e Quality Gate. Sem tratamento aplicado. Não decidir escala/teste/parada nesta fase.
