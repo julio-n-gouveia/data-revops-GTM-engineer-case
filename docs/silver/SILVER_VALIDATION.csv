@@ -1,0 +1,81 @@
+test,actual,expected,passed
+opportunity raw Account,True,True,True
+opportunity raw Est. Annual Deal Value,True,True,True
+opportunity raw Consolidated Owner,True,True,True
+opportunity raw Partnerships Owner,True,True,True
+opportunity raw Data Strategy Owner,True,True,True
+opportunity raw Opportunity ID,True,True,True
+opportunity raw Opportunity Stage,True,True,True
+opportunity raw Data Category,True,True,True
+opportunity raw Term Start,True,True,True
+opportunity raw Term End,True,True,True
+opportunity raw Team Name,True,True,True
+opportunity raw Partner Status,True,True,True
+opportunity raw Integration Model,True,True,True
+opportunity raw Evaluation End Date,True,True,True
+opportunity raw Opportunity Type,True,True,True
+opportunity raw Loss Reason,True,True,True
+opportunity raw Source Channel,True,True,True
+calls raw Unique ID,True,True,True
+calls raw Account,True,True,True
+calls raw Owner,True,True,True
+calls raw Date,True,True,True
+channel raw Source Channel,True,True,True
+channel raw Quarter,True,True,True
+channel raw Outreach Volume,True,True,True
+channel raw Meetings Held,True,True,True
+opportunity_detail row count,253,253,True
+opportunity row count,160,160,True
+opportunity_category row count,246,246,True
+call_data row count,867,867,True
+call_exceptions row count,368,368,True
+channel_activity row count,35,35,True
+unique opportunity ID,160,160,True
+unique detail triple,253,253,True
+unique category pair,246,246,True
+unique channel quarter,35,35,True
+accounts,83,83,True
+detail references opportunity,0,0,True
+category references opportunity,0,0,True
+detail lineage matches opportunity,0,0,True
+category lineage,253,253,True
+annual value detail raw grain,101525276.000000,101525276,True
+annual value one per ID,57423170.000000,57423170,True
+ambiguous IDs,5,5,True
+ambiguous value,974667.000000,974667,True
+status population,"{'Ambiguous': 5, 'Closed Lost': 101, 'Closed Won': 36, 'Data Evaluation': 18}","{'Ambiguous': 5, 'Closed Lost': 101, 'Closed Won': 36, 'Data Evaluation': 18}",True
+anomalous ID kept,1,1,True
+role-missing IDs,21,21,True
+invalid date cells,3,3,True
+inverted contract pairs,3,3,True
+invalid order duration null,0,0,True
+non-won contractual date absent,0,0,True
+observed Won valid durations,39,39,True
+eligible calls,499,499,True
+eligible call IDs distinct,499,499,True
+call exception coverage,0,0,True
+invalid calls,4,4,True
+6 months,242,242,True
+12 months,499,499,True
+6m subset 12m,0,0,True
+outreach total,3016,3016,True
+meetings total,310,310,True
+outreach extremes,7,7,True
+zero denom,1,1,True
+all opportunity channels in activity,0,0,True
+eligible call accounts in opportunities,0,0,True
+opportunity_detail parquet roundtrip,0,0,True
+opportunity parquet roundtrip,0,0,True
+opportunity_category parquet roundtrip,0,0,True
+call_data parquet roundtrip,0,0,True
+call_exceptions parquet roundtrip,0,0,True
+channel_activity parquet roundtrip,0,0,True
+opportunity_detail repeated parquet hash,fdc21e42bf5fbb810d97d7af4da0643ea91e6922e602a30b704cea8743467fc4,fdc21e42bf5fbb810d97d7af4da0643ea91e6922e602a30b704cea8743467fc4,True
+opportunity repeated parquet hash,835e9ba368ccd8306ad5d0e99e1a742c116381b6637f70cff07c8c091502567c,835e9ba368ccd8306ad5d0e99e1a742c116381b6637f70cff07c8c091502567c,True
+opportunity_category repeated parquet hash,aaf819cce952dea72a21e3fba892594afc7aeb03fc8cf0b3531289975fe0410f,aaf819cce952dea72a21e3fba892594afc7aeb03fc8cf0b3531289975fe0410f,True
+call_data repeated parquet hash,eb67acce24bf4af8e9476113fd8357236b4b53cf1962deec028adaf349cb38f6,eb67acce24bf4af8e9476113fd8357236b4b53cf1962deec028adaf349cb38f6,True
+call_exceptions repeated parquet hash,0496d398c3fb7bce6efa43cd73d6b290dbeb8dca2d78437c6d0205885b327287,0496d398c3fb7bce6efa43cd73d6b290dbeb8dca2d78437c6d0205885b327287,True
+channel_activity repeated parquet hash,c794e94968bead0844f992d4bdef0710a93f92d893a038ac7b6299078de203d7,c794e94968bead0844f992d4bdef0710a93f92d893a038ac7b6299078de203d7,True
+manifest repeated hash,b0462795db5a87feb11b54d580d98c0ea632456c09e295518cee1914c457b25f,b0462795db5a87feb11b54d580d98c0ea632456c09e295518cee1914c457b25f,True
+Bronze hashes unchanged,True,True,True
+source SHA256 unchanged,42d4124869885eb2cafee69b2ef0340d1de4a627b4ea90078da6a0130cb2cede,42d4124869885eb2cafee69b2ef0340d1de4a627b4ea90078da6a0130cb2cede,True
