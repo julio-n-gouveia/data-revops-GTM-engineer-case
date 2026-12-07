@@ -91,3 +91,6 @@ IA recuperou o enunciado, explicou o case, ajudou a planejar e estruturar os arq
 - DQ-OP-04: divergências não vazias por ID: estágio 5, Term Start 8, Term End 1, Integration Model 8, Evaluation End Date 11, Loss Reason 10. Investigar atributos por grão; não somar problemas sobrepostos.
 - DQ-OP-05: 34 IDs multi-linha com valor numérico constante, 0 divergentes, 0 não convertíveis/ausentes. Soma bruta 101525276,00; cenário por ID 57423170,00. Cenário diagnóstico não é receita, valor ganho ou política comercial certificada. Não realizar tratamento até quality gate.
 - Próxima investigação Teacher: qualidade de Call Data (identidade, linhas sem conta/ID, duplicatas, datas, elegibilidade 6/12 meses); demais regras de datas/canais/completude e gate ainda pendentes. Não avançar para Silver.
+
+## Data Quality 03.2 — investigação forense iniciada
+- Julio aprovou investigar chaves, sobreposição e conflitos de oportunidades antes de Call Data, em modo Teacher. Notebook e workflow 03.2 testam chave tripla, matriz de flags, evidências individuais e sensibilidade de classificação; sem aplicar Silver. Validação pendente.
