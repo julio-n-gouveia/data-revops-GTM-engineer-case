@@ -171,3 +171,10 @@ IA recuperou o enunciado, explicou o case, ajudou a planejar e estruturar os arq
 
 ## Quality Gate de saída 05 — iniciado
 - Auditoria independente dos Parquet publicados, leitura do XLSX em memória, reconciliação por regra, joins agregados, não aditividade, matriz de elegibilidade e handoff. Não reconstruir Bronze/Silver; execução pendente.
+
+## Quality Gate de saída 05 — concluído e validado
+- Run 47810758324: sucesso; código 9fc61330f90db714eb818b2228eb94a0408b33d7; publicação 17e7b247944c9e44247578a5d9c739bb733ef8f2. Caderno docs/silver_exit_gate/README.md (28 saídas), notebook notebooks/executed/05_silver_exit_gate.executed.ipynb; EXIT_VALIDATION.csv, EXIT_RULE_REGISTER.csv, EXIT_KPI_MATRIX.csv, EXIT_GATE_FINDINGS.md e SILVER_HANDOFF.md.
+- 172/172 novas verificações aprovadas; 80 testes históricos conferidos, não reexecutados. Seis Parquet, hashes, schemas, contagens e manifesto reconciliados; comparação direta dos 25 campos raw das três fontes com XLSX, toda a população. Bronze não reconstruída; Silver e XLSX inalterados.
+- 19 regras com evidência: 10 controladas e 9 com restrições residuais; 2 usos elegíveis, 15 condicionais, 4 bloqueados. Gate de saída aprovado com restrições para modelagem dimensional, não publicação de KPIs finais; acurácia externa não certificada, Gold e fórmulas ainda pendentes.
+- Drill-across por canal e agregação de chamadas por conta testados; totais sem fan-out. Soma por categoria: 246 IDs contabilizados por associação vs 160 distintos; 97404675 valor integral atribuído vs 57423170 total direto; 1374 chamadas somadas por categoria vs 499 distintas no período. Não aditividade explicitada. Não imputar, não ratear sem premissa e não somar segmentos sobrepostos.
+- Handoff formal em docs/silver_exit_gate/SILVER_HANDOFF.md. Próximo bloco Teacher: modelagem dimensional Kimball (processos, grãos, dimensões conformadas e fatos, bridge e medidas; desenhar antes de construir). Criar branch de modelagem a partir do checkpoint conferido quando autorizado; manter baseline main estável. Sincronização Drive não verificada. Nenhuma Gold/planilha final nesta etapa.
