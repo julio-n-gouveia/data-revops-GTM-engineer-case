@@ -1,0 +1,17 @@
+fact,foreign_key,dimension,rows,orphans,nulls,optional
+fact_opportunity,account_key,dim_account,160,0,0,False
+fact_opportunity,channel_key,dim_channel,160,0,0,False
+fact_opportunity,team_key,dim_team,160,0,0,False
+fact_opportunity,status_key,dim_status,160,0,0,False
+fact_opportunity,reporting_owner_key,dim_owner,160,0,0,False
+fact_opportunity,partnerships_owner_key,dim_owner,160,0,0,False
+fact_opportunity,strategy_owner_key,dim_owner,160,0,0,False
+fact_opportunity,contract_start_date_key,dim_date,160,0,124,True
+fact_opportunity,contract_end_date_key,dim_date,160,0,124,True
+fact_call,account_key,dim_account,499,0,0,False
+fact_call,call_owner_key,dim_owner,499,0,0,False
+fact_call,call_date_key,dim_date,499,0,0,False
+fact_channel_activity,channel_key,dim_channel,35,0,0,False
+fact_channel_activity,quarter_key,dim_quarter,35,0,0,False
+bridge_opportunity_category,opportunity_id,fact_opportunity,246,0,0,False
+bridge_opportunity_category,category_key,dim_category,246,0,0,False

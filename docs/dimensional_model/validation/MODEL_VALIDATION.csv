@@ -1,0 +1,694 @@
+group,test,actual,expected,passed
+provenance,source hash,42d4124869885eb2cafee69b2ef0340d1de4a627b4ea90078da6a0130cb2cede,42d4124869885eb2cafee69b2ef0340d1de4a627b4ea90078da6a0130cb2cede,True
+provenance,fact manifest bound to dimension manifest,True,True,True
+provenance,dimensions count,8,8,True
+provenance,facts and bridge count,4,4,True
+provenance,silver count,6,6,True
+provenance,gold inventory,"{'dim_channel', 'bridge_opportunity_category', 'dim_quarter', 'fact_channel_activity', 'dim_team', 'dim_owner', 'dim_status', 'fact_opportunity', 'dim_account', 'dim_date', 'dim_category', 'fact_call'}","{'dim_channel', 'bridge_opportunity_category', 'dim_quarter', 'fact_channel_activity', 'dim_team', 'dim_owner', 'dim_status', 'fact_opportunity', 'dim_account', 'dim_date', 'dim_category', 'fact_call'}",True
+provenance,call_data hash,eb67acce24bf4af8e9476113fd8357236b4b53cf1962deec028adaf349cb38f6,eb67acce24bf4af8e9476113fd8357236b4b53cf1962deec028adaf349cb38f6,True
+provenance,call_data count,867,867,True
+provenance,call_data schema,"{'source_row': 'BIGINT', 'unique_id_raw': 'VARCHAR', 'account_raw': 'VARCHAR', 'owner_raw': 'VARCHAR', 'date_raw': 'VARCHAR', 'source_sheet': 'VARCHAR', 'source_sha256': 'VARCHAR', 'unique_id': 'VARCHAR', 'account': 'VARCHAR', 'owner': 'VARCHAR', 'call_date': 'DATE', 'dq_invalid_date': 'BOOLEAN', 'dq_missing_identity': 'BOOLEAN', 'dq_unique_nonblank_id': 'BOOLEAN', 'dq_matched_account': 'BOOLEAN', 'eligible_account_call': 'BOOLEAN', 'eligible_owner_call': 'BOOLEAN', 'in_last_6_months': 'BOOLEAN', 'in_last_12_months': 'BOOLEAN', 'window_cutoff': 'DATE', 'dq_call_missing_id': 'BOOLEAN', 'dq_call_missing_account': 'BOOLEAN', 'dq_call_missing_owner': 'BOOLEAN', 'dq_call_missing_date': 'BOOLEAN', 'dq_call_invalid_date': 'BOOLEAN', 'dq_call_ambiguous_date_format': 'BOOLEAN', 'dq_call_exact_duplicate_group': 'BOOLEAN', 'dq_call_matched_account': 'BOOLEAN', 'dq_call_unique_nonblank_id': 'BOOLEAN', 'dq_call_eligible_account_call_candidate': 'BOOLEAN', 'dq_call_eligible_owner_candidate': 'BOOLEAN', 'exception_reason': 'VARCHAR'}","{'account': 'VARCHAR', 'account_raw': 'VARCHAR', 'call_date': 'DATE', 'date_raw': 'VARCHAR', 'dq_call_ambiguous_date_format': 'BOOLEAN', 'dq_call_eligible_account_call_candidate': 'BOOLEAN', 'dq_call_eligible_owner_candidate': 'BOOLEAN', 'dq_call_exact_duplicate_group': 'BOOLEAN', 'dq_call_invalid_date': 'BOOLEAN', 'dq_call_matched_account': 'BOOLEAN', 'dq_call_missing_account': 'BOOLEAN', 'dq_call_missing_date': 'BOOLEAN', 'dq_call_missing_id': 'BOOLEAN', 'dq_call_missing_owner': 'BOOLEAN', 'dq_call_unique_nonblank_id': 'BOOLEAN', 'dq_invalid_date': 'BOOLEAN', 'dq_matched_account': 'BOOLEAN', 'dq_missing_identity': 'BOOLEAN', 'dq_unique_nonblank_id': 'BOOLEAN', 'eligible_account_call': 'BOOLEAN', 'eligible_owner_call': 'BOOLEAN', 'exception_reason': 'VARCHAR', 'in_last_12_months': 'BOOLEAN', 'in_last_6_months': 'BOOLEAN', 'owner': 'VARCHAR', 'owner_raw': 'VARCHAR', 'source_row': 'BIGINT', 'source_sha256': 'VARCHAR', 'source_sheet': 'VARCHAR', 'unique_id': 'VARCHAR', 'unique_id_raw': 'VARCHAR', 'window_cutoff': 'DATE'}",True
+provenance,call_exceptions hash,0496d398c3fb7bce6efa43cd73d6b290dbeb8dca2d78437c6d0205885b327287,0496d398c3fb7bce6efa43cd73d6b290dbeb8dca2d78437c6d0205885b327287,True
+provenance,call_exceptions count,368,368,True
+provenance,call_exceptions schema,"{'source_row': 'BIGINT', 'unique_id_raw': 'VARCHAR', 'account_raw': 'VARCHAR', 'owner_raw': 'VARCHAR', 'date_raw': 'VARCHAR', 'source_sheet': 'VARCHAR', 'source_sha256': 'VARCHAR', 'unique_id': 'VARCHAR', 'account': 'VARCHAR', 'owner': 'VARCHAR', 'call_date': 'DATE', 'dq_invalid_date': 'BOOLEAN', 'dq_missing_identity': 'BOOLEAN', 'dq_unique_nonblank_id': 'BOOLEAN', 'dq_matched_account': 'BOOLEAN', 'eligible_account_call': 'BOOLEAN', 'eligible_owner_call': 'BOOLEAN', 'in_last_6_months': 'BOOLEAN', 'in_last_12_months': 'BOOLEAN', 'window_cutoff': 'DATE', 'dq_call_missing_id': 'BOOLEAN', 'dq_call_missing_account': 'BOOLEAN', 'dq_call_missing_owner': 'BOOLEAN', 'dq_call_missing_date': 'BOOLEAN', 'dq_call_invalid_date': 'BOOLEAN', 'dq_call_ambiguous_date_format': 'BOOLEAN', 'dq_call_exact_duplicate_group': 'BOOLEAN', 'dq_call_matched_account': 'BOOLEAN', 'dq_call_unique_nonblank_id': 'BOOLEAN', 'dq_call_eligible_account_call_candidate': 'BOOLEAN', 'dq_call_eligible_owner_candidate': 'BOOLEAN', 'exception_reason': 'VARCHAR'}","{'account': 'VARCHAR', 'account_raw': 'VARCHAR', 'call_date': 'DATE', 'date_raw': 'VARCHAR', 'dq_call_ambiguous_date_format': 'BOOLEAN', 'dq_call_eligible_account_call_candidate': 'BOOLEAN', 'dq_call_eligible_owner_candidate': 'BOOLEAN', 'dq_call_exact_duplicate_group': 'BOOLEAN', 'dq_call_invalid_date': 'BOOLEAN', 'dq_call_matched_account': 'BOOLEAN', 'dq_call_missing_account': 'BOOLEAN', 'dq_call_missing_date': 'BOOLEAN', 'dq_call_missing_id': 'BOOLEAN', 'dq_call_missing_owner': 'BOOLEAN', 'dq_call_unique_nonblank_id': 'BOOLEAN', 'dq_invalid_date': 'BOOLEAN', 'dq_matched_account': 'BOOLEAN', 'dq_missing_identity': 'BOOLEAN', 'dq_unique_nonblank_id': 'BOOLEAN', 'eligible_account_call': 'BOOLEAN', 'eligible_owner_call': 'BOOLEAN', 'exception_reason': 'VARCHAR', 'in_last_12_months': 'BOOLEAN', 'in_last_6_months': 'BOOLEAN', 'owner': 'VARCHAR', 'owner_raw': 'VARCHAR', 'source_row': 'BIGINT', 'source_sha256': 'VARCHAR', 'source_sheet': 'VARCHAR', 'unique_id': 'VARCHAR', 'unique_id_raw': 'VARCHAR', 'window_cutoff': 'DATE'}",True
+provenance,channel_activity hash,c794e94968bead0844f992d4bdef0710a93f92d893a038ac7b6299078de203d7,c794e94968bead0844f992d4bdef0710a93f92d893a038ac7b6299078de203d7,True
+provenance,channel_activity count,35,35,True
+provenance,channel_activity schema,"{'source_row': 'BIGINT', 'source_channel_raw': 'VARCHAR', 'quarter_raw': 'VARCHAR', 'outreach_volume_raw': 'VARCHAR', 'meetings_held_raw': 'VARCHAR', 'source_sheet': 'VARCHAR', 'source_sha256': 'VARCHAR', 'source_channel': 'VARCHAR', 'quarter': 'VARCHAR', 'quarter_start': 'DATE', 'outreach_volume': 'BIGINT', 'meetings_held': 'BIGINT', 'dq_channel_outreach_missing': 'BOOLEAN', 'dq_channel_outreach_invalid': 'BOOLEAN', 'dq_channel_outreach_negative': 'BOOLEAN', 'dq_channel_outreach_fraction': 'BOOLEAN', 'dq_channel_outreach_zero': 'BOOLEAN', 'dq_channel_meetings_missing': 'BOOLEAN', 'dq_channel_meetings_invalid': 'BOOLEAN', 'dq_channel_meetings_negative': 'BOOLEAN', 'dq_channel_meetings_fraction': 'BOOLEAN', 'dq_channel_meetings_zero': 'BOOLEAN', 'dq_channel_meeting_without_outreach': 'BOOLEAN', 'dq_channel_meetings_gt_outreach': 'BOOLEAN', 'dq_channel_outreach_without_meetings': 'BOOLEAN', 'dq_channel_outreach_iqr_candidate': 'BOOLEAN', 'dq_channel_invalid_quarter_format': 'BOOLEAN', 'dq_channel_duplicate_key': 'BOOLEAN', 'dq_channel_missing_key': 'BOOLEAN', 'outreach_denominator_positive': 'BOOLEAN'}","{'dq_channel_duplicate_key': 'BOOLEAN', 'dq_channel_invalid_quarter_format': 'BOOLEAN', 'dq_channel_meeting_without_outreach': 'BOOLEAN', 'dq_channel_meetings_fraction': 'BOOLEAN', 'dq_channel_meetings_gt_outreach': 'BOOLEAN', 'dq_channel_meetings_invalid': 'BOOLEAN', 'dq_channel_meetings_missing': 'BOOLEAN', 'dq_channel_meetings_negative': 'BOOLEAN', 'dq_channel_meetings_zero': 'BOOLEAN', 'dq_channel_missing_key': 'BOOLEAN', 'dq_channel_outreach_fraction': 'BOOLEAN', 'dq_channel_outreach_invalid': 'BOOLEAN', 'dq_channel_outreach_iqr_candidate': 'BOOLEAN', 'dq_channel_outreach_missing': 'BOOLEAN', 'dq_channel_outreach_negative': 'BOOLEAN', 'dq_channel_outreach_without_meetings': 'BOOLEAN', 'dq_channel_outreach_zero': 'BOOLEAN', 'meetings_held': 'BIGINT', 'meetings_held_raw': 'VARCHAR', 'outreach_denominator_positive': 'BOOLEAN', 'outreach_volume': 'BIGINT', 'outreach_volume_raw': 'VARCHAR', 'quarter': 'VARCHAR', 'quarter_raw': 'VARCHAR', 'quarter_start': 'DATE', 'source_channel': 'VARCHAR', 'source_channel_raw': 'VARCHAR', 'source_row': 'BIGINT', 'source_sha256': 'VARCHAR', 'source_sheet': 'VARCHAR'}",True
+provenance,opportunity hash,835e9ba368ccd8306ad5d0e99e1a742c116381b6637f70cff07c8c091502567c,835e9ba368ccd8306ad5d0e99e1a742c116381b6637f70cff07c8c091502567c,True
+provenance,opportunity count,160,160,True
+provenance,opportunity schema,"{'opportunity_id': 'VARCHAR', 'account': 'VARCHAR', 'team_name': 'VARCHAR', 'source_channel': 'VARCHAR', 'consolidated_owner': 'VARCHAR', 'partnerships_owner': 'VARCHAR', 'data_strategy_owner': 'VARCHAR', 'partner_status': 'VARCHAR', 'opportunity_type': 'VARCHAR', 'analytic_status': 'VARCHAR', 'annual_deal_value': 'DECIMAL(38,6)', 'detail_rows': 'BIGINT', 'source_rows_json': 'VARCHAR', 'source_sha256': 'VARCHAR', 'observed_stages_json': 'VARCHAR', 'categories_json': 'VARCHAR', 'integration_models_json': 'VARCHAR', 'loss_reasons_observed_json': 'VARCHAR', 'term_start_raw_values_json': 'VARCHAR', 'term_end_raw_values_json': 'VARCHAR', 'evaluation_end_raw_values_json': 'VARCHAR', 'loss_reason': 'VARCHAR', 'dq_stage_conflict': 'BOOLEAN', 'dq_id_format_alert': 'BOOLEAN', 'dq_owner_missing': 'BOOLEAN', 'contract_start': 'DATE', 'contract_end': 'DATE', 'contract_duration_days': 'BIGINT'}","{'account': 'VARCHAR', 'analytic_status': 'VARCHAR', 'annual_deal_value': 'DECIMAL(38,6)', 'categories_json': 'VARCHAR', 'consolidated_owner': 'VARCHAR', 'contract_duration_days': 'BIGINT', 'contract_end': 'DATE', 'contract_start': 'DATE', 'data_strategy_owner': 'VARCHAR', 'detail_rows': 'BIGINT', 'dq_id_format_alert': 'BOOLEAN', 'dq_owner_missing': 'BOOLEAN', 'dq_stage_conflict': 'BOOLEAN', 'evaluation_end_raw_values_json': 'VARCHAR', 'integration_models_json': 'VARCHAR', 'loss_reason': 'VARCHAR', 'loss_reasons_observed_json': 'VARCHAR', 'observed_stages_json': 'VARCHAR', 'opportunity_id': 'VARCHAR', 'opportunity_type': 'VARCHAR', 'partner_status': 'VARCHAR', 'partnerships_owner': 'VARCHAR', 'source_channel': 'VARCHAR', 'source_rows_json': 'VARCHAR', 'source_sha256': 'VARCHAR', 'team_name': 'VARCHAR', 'term_end_raw_values_json': 'VARCHAR', 'term_start_raw_values_json': 'VARCHAR'}",True
+provenance,opportunity_category hash,aaf819cce952dea72a21e3fba892594afc7aeb03fc8cf0b3531289975fe0410f,aaf819cce952dea72a21e3fba892594afc7aeb03fc8cf0b3531289975fe0410f,True
+provenance,opportunity_category count,246,246,True
+provenance,opportunity_category schema,"{'opportunity_id': 'VARCHAR', 'data_category': 'VARCHAR', 'detail_rows': 'BIGINT', 'source_rows_json': 'VARCHAR', 'source_sha256': 'VARCHAR'}","{'data_category': 'VARCHAR', 'detail_rows': 'BIGINT', 'opportunity_id': 'VARCHAR', 'source_rows_json': 'VARCHAR', 'source_sha256': 'VARCHAR'}",True
+provenance,opportunity_detail hash,fdc21e42bf5fbb810d97d7af4da0643ea91e6922e602a30b704cea8743467fc4,fdc21e42bf5fbb810d97d7af4da0643ea91e6922e602a30b704cea8743467fc4,True
+provenance,opportunity_detail count,253,253,True
+provenance,opportunity_detail schema,"{'source_row': 'BIGINT', 'account_raw': 'VARCHAR', 'est_annual_deal_value_raw': 'VARCHAR', 'consolidated_owner_raw': 'VARCHAR', 'partnerships_owner_raw': 'VARCHAR', 'data_strategy_owner_raw': 'VARCHAR', 'opportunity_id_raw': 'VARCHAR', 'opportunity_stage_raw': 'VARCHAR', 'data_category_raw': 'VARCHAR', 'term_start_raw': 'VARCHAR', 'term_end_raw': 'VARCHAR', 'team_name_raw': 'VARCHAR', 'partner_status_raw': 'VARCHAR', 'integration_model_raw': 'VARCHAR', 'evaluation_end_date_raw': 'VARCHAR', 'opportunity_type_raw': 'VARCHAR', 'loss_reason_raw': 'VARCHAR', 'source_channel_raw': 'VARCHAR', 'source_sheet': 'VARCHAR', 'source_sha256': 'VARCHAR', 'opportunity_id': 'VARCHAR', 'account': 'VARCHAR', 'opportunity_stage': 'VARCHAR', 'data_category': 'VARCHAR', 'integration_model': 'VARCHAR', 'team_name': 'VARCHAR', 'source_channel': 'VARCHAR', 'consolidated_owner': 'VARCHAR', 'partnerships_owner': 'VARCHAR', 'data_strategy_owner': 'VARCHAR', 'partner_status': 'VARCHAR', 'opportunity_type': 'VARCHAR', 'loss_reason': 'VARCHAR', 'annual_deal_value': 'DECIMAL(38,6)', 'term_start_parsed': 'DATE', 'dq_term_start_invalid': 'BOOLEAN', 'dq_term_start_ambiguous_format': 'BOOLEAN', 'term_end_parsed': 'DATE', 'dq_term_end_invalid': 'BOOLEAN', 'dq_term_end_ambiguous_format': 'BOOLEAN', 'evaluation_end_date_parsed': 'DATE', 'dq_evaluation_end_date_invalid': 'BOOLEAN', 'dq_evaluation_end_date_ambiguous_format': 'BOOLEAN', 'contract_start': 'DATE', 'contract_end': 'DATE', 'contract_duration_days': 'BIGINT', 'dq_temporal_start_missing': 'BOOLEAN', 'dq_temporal_start_invalid': 'BOOLEAN', 'dq_temporal_start_ambiguous_format': 'BOOLEAN', 'dq_temporal_end_missing': 'BOOLEAN', 'dq_temporal_end_invalid': 'BOOLEAN', 'dq_temporal_end_ambiguous_format': 'BOOLEAN', 'dq_temporal_evaluation_missing': 'BOOLEAN', 'dq_temporal_evaluation_invalid': 'BOOLEAN', 'dq_temporal_evaluation_ambiguous_format': 'BOOLEAN', 'dq_temporal_end_before_start': 'BOOLEAN', 'dq_temporal_end_equals_start': 'BOOLEAN', 'dq_temporal_eval_after_start': 'BOOLEAN', 'dq_temporal_eval_after_end': 'BOOLEAN', 'dq_temporal_won_missing_start': 'BOOLEAN', 'dq_temporal_won_missing_end': 'BOOLEAN', 'dq_temporal_won_invalid_start': 'BOOLEAN', 'dq_temporal_won_invalid_end': 'BOOLEAN', 'dq_temporal_nonwon_contract_fields': 'BOOLEAN', 'dq_temporal_won_pair_unusable': 'BOOLEAN', 'dq_temporal_won_start_future': 'BOOLEAN', 'dq_temporal_won_end_before_cutoff': 'BOOLEAN', 'dq_temporal_evaluation_past_cutoff': 'BOOLEAN', 'dq_conditional_lost_missing_reason': 'BOOLEAN', 'dq_conditional_nonlost_has_reason': 'BOOLEAN', 'dq_conditional_won_missing_contract': 'BOOLEAN', 'dq_conditional_evaluation_missing_end': 'BOOLEAN', 'dq_conditional_reporting_owner_missing': 'BOOLEAN', 'dq_conditional_partnerships_owner_missing': 'BOOLEAN', 'dq_conditional_strategy_owner_missing': 'BOOLEAN', 'dq_conditional_unexpected_opportunity_stage': 'BOOLEAN', 'dq_conditional_unexpected_partner_status': 'BOOLEAN', 'dq_conditional_unexpected_opportunity_type': 'BOOLEAN', 'dq_conditional_annual_value_invalid': 'BOOLEAN', 'dq_conditional_annual_value_zero': 'BOOLEAN', 'dq_conditional_id_format_length_alert': 'BOOLEAN', 'dq_id_stage_conflict': 'BOOLEAN', 'dq_id_term_start_conflict': 'BOOLEAN', 'dq_id_term_end_conflict': 'BOOLEAN', 'dq_id_multi_integration': 'BOOLEAN', 'dq_id_evaluation_end_conflict': 'BOOLEAN', 'dq_id_loss_reason_conflict': 'BOOLEAN', 'dq_id_repeated_pair': 'BOOLEAN', 'dq_id_flag_count': 'BIGINT'}","{'account': 'VARCHAR', 'account_raw': 'VARCHAR', 'annual_deal_value': 'DECIMAL(38,6)', 'consolidated_owner': 'VARCHAR', 'consolidated_owner_raw': 'VARCHAR', 'contract_duration_days': 'BIGINT', 'contract_end': 'DATE', 'contract_start': 'DATE', 'data_category': 'VARCHAR', 'data_category_raw': 'VARCHAR', 'data_strategy_owner': 'VARCHAR', 'data_strategy_owner_raw': 'VARCHAR', 'dq_conditional_annual_value_invalid': 'BOOLEAN', 'dq_conditional_annual_value_zero': 'BOOLEAN', 'dq_conditional_evaluation_missing_end': 'BOOLEAN', 'dq_conditional_id_format_length_alert': 'BOOLEAN', 'dq_conditional_lost_missing_reason': 'BOOLEAN', 'dq_conditional_nonlost_has_reason': 'BOOLEAN', 'dq_conditional_partnerships_owner_missing': 'BOOLEAN', 'dq_conditional_reporting_owner_missing': 'BOOLEAN', 'dq_conditional_strategy_owner_missing': 'BOOLEAN', 'dq_conditional_unexpected_opportunity_stage': 'BOOLEAN', 'dq_conditional_unexpected_opportunity_type': 'BOOLEAN', 'dq_conditional_unexpected_partner_status': 'BOOLEAN', 'dq_conditional_won_missing_contract': 'BOOLEAN', 'dq_evaluation_end_date_ambiguous_format': 'BOOLEAN', 'dq_evaluation_end_date_invalid': 'BOOLEAN', 'dq_id_evaluation_end_conflict': 'BOOLEAN', 'dq_id_flag_count': 'BIGINT', 'dq_id_loss_reason_conflict': 'BOOLEAN', 'dq_id_multi_integration': 'BOOLEAN', 'dq_id_repeated_pair': 'BOOLEAN', 'dq_id_stage_conflict': 'BOOLEAN', 'dq_id_term_end_conflict': 'BOOLEAN', 'dq_id_term_start_conflict': 'BOOLEAN', 'dq_temporal_end_ambiguous_format': 'BOOLEAN', 'dq_temporal_end_before_start': 'BOOLEAN', 'dq_temporal_end_equals_start': 'BOOLEAN', 'dq_temporal_end_invalid': 'BOOLEAN', 'dq_temporal_end_missing': 'BOOLEAN', 'dq_temporal_eval_after_end': 'BOOLEAN', 'dq_temporal_eval_after_start': 'BOOLEAN', 'dq_temporal_evaluation_ambiguous_format': 'BOOLEAN', 'dq_temporal_evaluation_invalid': 'BOOLEAN', 'dq_temporal_evaluation_missing': 'BOOLEAN', 'dq_temporal_evaluation_past_cutoff': 'BOOLEAN', 'dq_temporal_nonwon_contract_fields': 'BOOLEAN', 'dq_temporal_start_ambiguous_format': 'BOOLEAN', 'dq_temporal_start_invalid': 'BOOLEAN', 'dq_temporal_start_missing': 'BOOLEAN', 'dq_temporal_won_end_before_cutoff': 'BOOLEAN', 'dq_temporal_won_invalid_end': 'BOOLEAN', 'dq_temporal_won_invalid_start': 'BOOLEAN', 'dq_temporal_won_missing_end': 'BOOLEAN', 'dq_temporal_won_missing_start': 'BOOLEAN', 'dq_temporal_won_pair_unusable': 'BOOLEAN', 'dq_temporal_won_start_future': 'BOOLEAN', 'dq_term_end_ambiguous_format': 'BOOLEAN', 'dq_term_end_invalid': 'BOOLEAN', 'dq_term_start_ambiguous_format': 'BOOLEAN', 'dq_term_start_invalid': 'BOOLEAN', 'est_annual_deal_value_raw': 'VARCHAR', 'evaluation_end_date_parsed': 'DATE', 'evaluation_end_date_raw': 'VARCHAR', 'integration_model': 'VARCHAR', 'integration_model_raw': 'VARCHAR', 'loss_reason': 'VARCHAR', 'loss_reason_raw': 'VARCHAR', 'opportunity_id': 'VARCHAR', 'opportunity_id_raw': 'VARCHAR', 'opportunity_stage': 'VARCHAR', 'opportunity_stage_raw': 'VARCHAR', 'opportunity_type': 'VARCHAR', 'opportunity_type_raw': 'VARCHAR', 'partner_status': 'VARCHAR', 'partner_status_raw': 'VARCHAR', 'partnerships_owner': 'VARCHAR', 'partnerships_owner_raw': 'VARCHAR', 'source_channel': 'VARCHAR', 'source_channel_raw': 'VARCHAR', 'source_row': 'BIGINT', 'source_sha256': 'VARCHAR', 'source_sheet': 'VARCHAR', 'team_name': 'VARCHAR', 'team_name_raw': 'VARCHAR', 'term_end_parsed': 'DATE', 'term_end_raw': 'VARCHAR', 'term_start_parsed': 'DATE', 'term_start_raw': 'VARCHAR'}",True
+provenance,gold.dim_account hash,d400dc9c4226107bc19b845ace436654d06481fcb517fb672ee4f460a41d1dce,d400dc9c4226107bc19b845ace436654d06481fcb517fb672ee4f460a41d1dce,True
+provenance,gold.dim_account count,83,83,True
+provenance,gold.dim_account schema,"{'account_key': 'INTEGER', 'account_name': 'VARCHAR'}","{'account_key': 'INTEGER', 'account_name': 'VARCHAR'}",True
+provenance,gold.dim_category hash,426d210f503c3aa9c8fc84a8ed2878882934891ad8b5057ad84ff871d928a7cd,426d210f503c3aa9c8fc84a8ed2878882934891ad8b5057ad84ff871d928a7cd,True
+provenance,gold.dim_category count,19,19,True
+provenance,gold.dim_category schema,"{'category_key': 'INTEGER', 'category_name': 'VARCHAR'}","{'category_key': 'INTEGER', 'category_name': 'VARCHAR'}",True
+provenance,gold.dim_channel hash,499bbf0f84adda5174a530c2ed826d987b87e12dd6648f2441ff5aef3a27da01,499bbf0f84adda5174a530c2ed826d987b87e12dd6648f2441ff5aef3a27da01,True
+provenance,gold.dim_channel count,7,7,True
+provenance,gold.dim_channel schema,"{'channel_key': 'INTEGER', 'channel_name': 'VARCHAR'}","{'channel_key': 'INTEGER', 'channel_name': 'VARCHAR'}",True
+provenance,gold.dim_date hash,e575715cc8badb8e1a99a02514cce5e5d5880d619672426a80395b2fb8e6086f,e575715cc8badb8e1a99a02514cce5e5d5880d619672426a80395b2fb8e6086f,True
+provenance,gold.dim_date count,1095,1095,True
+provenance,gold.dim_date schema,"{'date_key': 'INTEGER', 'calendar_date': 'DATE', 'calendar_year': 'INTEGER', 'calendar_quarter': 'INTEGER', 'month_number': 'INTEGER', 'day_of_month': 'INTEGER', 'iso_week': 'INTEGER', 'iso_week_year': 'INTEGER', 'iso_weekday': 'INTEGER'}","{'calendar_date': 'DATE', 'calendar_quarter': 'INTEGER', 'calendar_year': 'INTEGER', 'date_key': 'INTEGER', 'day_of_month': 'INTEGER', 'iso_week': 'INTEGER', 'iso_week_year': 'INTEGER', 'iso_weekday': 'INTEGER', 'month_number': 'INTEGER'}",True
+provenance,gold.dim_owner hash,1a7318deba8386fdd4a80463b958c9ae5f3f859a5286a19d09a7d3e53cd6ffbe,1a7318deba8386fdd4a80463b958c9ae5f3f859a5286a19d09a7d3e53cd6ffbe,True
+provenance,gold.dim_owner count,30,30,True
+provenance,gold.dim_owner schema,"{'owner_key': 'INTEGER', 'owner_label': 'VARCHAR', 'is_unknown': 'BOOLEAN'}","{'is_unknown': 'BOOLEAN', 'owner_key': 'INTEGER', 'owner_label': 'VARCHAR'}",True
+provenance,gold.dim_quarter hash,a5395e480aff6f51a2b288e140f39c54c04f90ed0c06d768ec4f87af41ae45b3,a5395e480aff6f51a2b288e140f39c54c04f90ed0c06d768ec4f87af41ae45b3,True
+provenance,gold.dim_quarter count,5,5,True
+provenance,gold.dim_quarter schema,"{'quarter_key': 'INTEGER', 'quarter_label': 'VARCHAR', 'calendar_year': 'INTEGER', 'quarter_number': 'INTEGER', 'quarter_start': 'DATE', 'quarter_end': 'DATE', 'coverage_certified': 'BOOLEAN'}","{'calendar_year': 'INTEGER', 'coverage_certified': 'BOOLEAN', 'quarter_end': 'DATE', 'quarter_key': 'INTEGER', 'quarter_label': 'VARCHAR', 'quarter_number': 'INTEGER', 'quarter_start': 'DATE'}",True
+provenance,gold.dim_status hash,300d9aca5ecf68b60c041f324afa998eb401cae89f691cd8a8cdca76b46ccfe6,300d9aca5ecf68b60c041f324afa998eb401cae89f691cd8a8cdca76b46ccfe6,True
+provenance,gold.dim_status count,4,4,True
+provenance,gold.dim_status schema,"{'status_key': 'INTEGER', 'status_name': 'VARCHAR'}","{'status_key': 'INTEGER', 'status_name': 'VARCHAR'}",True
+provenance,gold.dim_team hash,3b873d328fd6f7dfe57afe083d771448ae119717313386334109a273f8a4719e,3b873d328fd6f7dfe57afe083d771448ae119717313386334109a273f8a4719e,True
+provenance,gold.dim_team count,5,5,True
+provenance,gold.dim_team schema,"{'team_key': 'INTEGER', 'team_name': 'VARCHAR'}","{'team_key': 'INTEGER', 'team_name': 'VARCHAR'}",True
+provenance,gold.bridge_opportunity_category hash,2b866244afdb0908d5fc5f08f4bdf92a9711509d253455a3c90cfc1d98c4fa98,2b866244afdb0908d5fc5f08f4bdf92a9711509d253455a3c90cfc1d98c4fa98,True
+provenance,gold.bridge_opportunity_category count,246,246,True
+provenance,gold.bridge_opportunity_category schema,"{'opportunity_id': 'VARCHAR', 'category_key': 'INTEGER', 'detail_rows': 'BIGINT', 'source_rows_json': 'VARCHAR', 'source_sha256': 'VARCHAR'}","{'category_key': 'INTEGER', 'detail_rows': 'BIGINT', 'opportunity_id': 'VARCHAR', 'source_rows_json': 'VARCHAR', 'source_sha256': 'VARCHAR'}",True
+provenance,gold.fact_call hash,bab65c6e45eba30a6f908ead24967e2ae0ff3c236ca36fd71d07b50c2b2297bc,bab65c6e45eba30a6f908ead24967e2ae0ff3c236ca36fd71d07b50c2b2297bc,True
+provenance,gold.fact_call count,499,499,True
+provenance,gold.fact_call schema,"{'call_id': 'VARCHAR', 'account_key': 'INTEGER', 'call_owner_key': 'INTEGER', 'call_date_key': 'INTEGER', 'call_count': 'INTEGER', 'in_last_6_months': 'BOOLEAN', 'in_last_12_months': 'BOOLEAN', 'window_cutoff': 'DATE', 'source_row': 'BIGINT', 'source_sha256': 'VARCHAR'}","{'account_key': 'INTEGER', 'call_count': 'INTEGER', 'call_date_key': 'INTEGER', 'call_id': 'VARCHAR', 'call_owner_key': 'INTEGER', 'in_last_12_months': 'BOOLEAN', 'in_last_6_months': 'BOOLEAN', 'source_row': 'BIGINT', 'source_sha256': 'VARCHAR', 'window_cutoff': 'DATE'}",True
+provenance,gold.fact_channel_activity hash,9e1589f97068bf970f74b9a6dece70b4609a0977f4d89c74449e0980076f9d30,9e1589f97068bf970f74b9a6dece70b4609a0977f4d89c74449e0980076f9d30,True
+provenance,gold.fact_channel_activity count,35,35,True
+provenance,gold.fact_channel_activity schema,"{'channel_key': 'INTEGER', 'quarter_key': 'INTEGER', 'outreach_volume': 'BIGINT', 'meetings_held': 'BIGINT', 'outreach_denominator_positive': 'BOOLEAN', 'dq_outreach_iqr_candidate': 'BOOLEAN', 'source_row': 'BIGINT', 'source_sha256': 'VARCHAR'}","{'channel_key': 'INTEGER', 'dq_outreach_iqr_candidate': 'BOOLEAN', 'meetings_held': 'BIGINT', 'outreach_denominator_positive': 'BOOLEAN', 'outreach_volume': 'BIGINT', 'quarter_key': 'INTEGER', 'source_row': 'BIGINT', 'source_sha256': 'VARCHAR'}",True
+provenance,gold.fact_opportunity hash,4afddcc51dd3bed612123dd73735fe2a1f1cfcf5e3a9745f9949d12781d92fcb,4afddcc51dd3bed612123dd73735fe2a1f1cfcf5e3a9745f9949d12781d92fcb,True
+provenance,gold.fact_opportunity count,160,160,True
+provenance,gold.fact_opportunity schema,"{'opportunity_id': 'VARCHAR', 'account_key': 'INTEGER', 'channel_key': 'INTEGER', 'team_key': 'INTEGER', 'status_key': 'INTEGER', 'reporting_owner_key': 'INTEGER', 'partnerships_owner_key': 'INTEGER', 'strategy_owner_key': 'INTEGER', 'contract_start_date_key': 'INTEGER', 'contract_end_date_key': 'INTEGER', 'annual_deal_value': 'DECIMAL(38,6)', 'opportunity_count': 'INTEGER', 'contract_duration_days': 'BIGINT', 'opportunity_type': 'VARCHAR', 'partner_status': 'VARCHAR', 'loss_reason': 'VARCHAR', 'observed_stages_json': 'VARCHAR', 'categories_json': 'VARCHAR', 'integration_models_json': 'VARCHAR', 'loss_reasons_observed_json': 'VARCHAR', 'term_start_raw_values_json': 'VARCHAR', 'term_end_raw_values_json': 'VARCHAR', 'evaluation_end_raw_values_json': 'VARCHAR', 'detail_rows': 'BIGINT', 'source_rows_json': 'VARCHAR', 'source_sha256': 'VARCHAR', 'dq_stage_conflict': 'BOOLEAN', 'dq_id_format_alert': 'BOOLEAN', 'dq_owner_missing': 'BOOLEAN'}","{'account_key': 'INTEGER', 'annual_deal_value': 'DECIMAL(38,6)', 'categories_json': 'VARCHAR', 'channel_key': 'INTEGER', 'contract_duration_days': 'BIGINT', 'contract_end_date_key': 'INTEGER', 'contract_start_date_key': 'INTEGER', 'detail_rows': 'BIGINT', 'dq_id_format_alert': 'BOOLEAN', 'dq_owner_missing': 'BOOLEAN', 'dq_stage_conflict': 'BOOLEAN', 'evaluation_end_raw_values_json': 'VARCHAR', 'integration_models_json': 'VARCHAR', 'loss_reason': 'VARCHAR', 'loss_reasons_observed_json': 'VARCHAR', 'observed_stages_json': 'VARCHAR', 'opportunity_count': 'INTEGER', 'opportunity_id': 'VARCHAR', 'opportunity_type': 'VARCHAR', 'partner_status': 'VARCHAR', 'partnerships_owner_key': 'INTEGER', 'reporting_owner_key': 'INTEGER', 'source_rows_json': 'VARCHAR', 'source_sha256': 'VARCHAR', 'status_key': 'INTEGER', 'strategy_owner_key': 'INTEGER', 'team_key': 'INTEGER', 'term_end_raw_values_json': 'VARCHAR', 'term_start_raw_values_json': 'VARCHAR'}",True
+provenance,dimensions/DIMENSION_VALIDATION.csv historical passed,115,115,True
+provenance,dimensions/DIMENSION_VALIDATION.csv historical total,115,115,True
+provenance,facts/FACTS_VALIDATION.csv historical passed,102,102,True
+provenance,facts/FACTS_VALIDATION.csv historical total,102,102,True
+keys,dim_account PK,0,0,True
+keys,dim_category PK,0,0,True
+keys,dim_channel PK,0,0,True
+keys,dim_date PK,0,0,True
+keys,dim_owner PK,0,0,True
+keys,dim_quarter PK,0,0,True
+keys,dim_status PK,0,0,True
+keys,dim_team PK,0,0,True
+keys,fact_opportunity PK,0,0,True
+keys,fact_call PK,0,0,True
+keys,fact_channel_activity PK,0,0,True
+keys,bridge_opportunity_category PK,0,0,True
+domains,dim_account exact domain,0,0,True
+domains,dim_category exact domain,0,0,True
+domains,dim_channel exact domain,0,0,True
+domains,dim_status exact domain,0,0,True
+domains,dim_team exact domain,0,0,True
+domains,dim_quarter exact domain,0,0,True
+domains,dim_owner exact domain,0,0,True
+domains,unknown owner member,1,1,True
+domains,known owners valid,0,0,True
+domains,continuous date calendar,0,0,True
+domains,date keys encode dates,0,0,True
+domains,quarter coverage not certified,0,0,True
+FK,fact_opportunity.account_key orphans,0,0,True
+FK,fact_opportunity.account_key joined rows,160,160,True
+FK,fact_opportunity.account_key nulls,0,0,True
+FK,fact_opportunity.channel_key orphans,0,0,True
+FK,fact_opportunity.channel_key joined rows,160,160,True
+FK,fact_opportunity.channel_key nulls,0,0,True
+FK,fact_opportunity.team_key orphans,0,0,True
+FK,fact_opportunity.team_key joined rows,160,160,True
+FK,fact_opportunity.team_key nulls,0,0,True
+FK,fact_opportunity.status_key orphans,0,0,True
+FK,fact_opportunity.status_key joined rows,160,160,True
+FK,fact_opportunity.status_key nulls,0,0,True
+FK,fact_opportunity.reporting_owner_key orphans,0,0,True
+FK,fact_opportunity.reporting_owner_key joined rows,160,160,True
+FK,fact_opportunity.reporting_owner_key nulls,0,0,True
+FK,fact_opportunity.partnerships_owner_key orphans,0,0,True
+FK,fact_opportunity.partnerships_owner_key joined rows,160,160,True
+FK,fact_opportunity.partnerships_owner_key nulls,0,0,True
+FK,fact_opportunity.strategy_owner_key orphans,0,0,True
+FK,fact_opportunity.strategy_owner_key joined rows,160,160,True
+FK,fact_opportunity.strategy_owner_key nulls,0,0,True
+FK,fact_opportunity.contract_start_date_key orphans,0,0,True
+FK,fact_opportunity.contract_start_date_key joined rows,160,160,True
+FK,fact_opportunity.contract_start_date_key nulls,124,124,True
+FK,fact_opportunity.contract_end_date_key orphans,0,0,True
+FK,fact_opportunity.contract_end_date_key joined rows,160,160,True
+FK,fact_opportunity.contract_end_date_key nulls,124,124,True
+FK,fact_call.account_key orphans,0,0,True
+FK,fact_call.account_key joined rows,499,499,True
+FK,fact_call.account_key nulls,0,0,True
+FK,fact_call.call_owner_key orphans,0,0,True
+FK,fact_call.call_owner_key joined rows,499,499,True
+FK,fact_call.call_owner_key nulls,0,0,True
+FK,fact_call.call_date_key orphans,0,0,True
+FK,fact_call.call_date_key joined rows,499,499,True
+FK,fact_call.call_date_key nulls,0,0,True
+FK,fact_channel_activity.channel_key orphans,0,0,True
+FK,fact_channel_activity.channel_key joined rows,35,35,True
+FK,fact_channel_activity.channel_key nulls,0,0,True
+FK,fact_channel_activity.quarter_key orphans,0,0,True
+FK,fact_channel_activity.quarter_key joined rows,35,35,True
+FK,fact_channel_activity.quarter_key nulls,0,0,True
+FK,bridge_opportunity_category.opportunity_id orphans,0,0,True
+FK,bridge_opportunity_category.opportunity_id joined rows,246,246,True
+FK,bridge_opportunity_category.opportunity_id nulls,0,0,True
+FK,bridge_opportunity_category.category_key orphans,0,0,True
+FK,bridge_opportunity_category.category_key joined rows,246,246,True
+FK,bridge_opportunity_category.category_key nulls,0,0,True
+fidelity,opportunity complete reverse,0,0,True
+fidelity,call complete reverse,0,0,True
+fidelity,channel complete reverse,0,0,True
+fidelity,bridge complete reverse,0,0,True
+fidelity,every opportunity has category,0,0,True
+fidelity,opportunity measure equals one,0,0,True
+fidelity,call measure equals one,0,0,True
+fidelity,annual value Decimal,"DECIMAL(38,6)","DECIMAL(38,6)",True
+fidelity,call eligibility partition,867,867,True
+aggregation,total direct,"(160, Decimal('57423170.000000'))","(160, Decimal('57423170'))",True
+aggregation,account_key exclusive partition,"(160, Decimal('57423170.000000'))","(160, Decimal('57423170.000000'))",True
+aggregation,team_key exclusive partition,"(160, Decimal('57423170.000000'))","(160, Decimal('57423170.000000'))",True
+aggregation,channel_key exclusive partition,"(160, Decimal('57423170.000000'))","(160, Decimal('57423170.000000'))",True
+aggregation,status_key exclusive partition,"(160, Decimal('57423170.000000'))","(160, Decimal('57423170.000000'))",True
+aggregation,channel drill across,"(7, 160, 57423170, 3016, 310)","(7, 160, 57423170, 3016, 310)",True
+aggregation,6m calls,242,242,True
+aggregation,12m calls,499,499,True
+aggregation,window subset,0,0,True
+aggregation,zero denominator N/A,1,1,True
+metamorphic,silver equivalence [1],"(17, Decimal('8121517.000000'))","(17, Decimal('8121517.000000'))",True
+metamorphic,silver equivalence [2],"(3, Decimal('1100601.000000'))","(3, Decimal('1100601.000000'))",True
+metamorphic,silver equivalence [3],"(2, Decimal('526000.000000'))","(2, Decimal('526000.000000'))",True
+metamorphic,silver equivalence [4],"(32, Decimal('14227212.000000'))","(32, Decimal('14227212.000000'))",True
+metamorphic,silver equivalence [5],"(47, Decimal('13269014.000000'))","(47, Decimal('13269014.000000'))",True
+metamorphic,silver equivalence [6],"(27, Decimal('13367892.000000'))","(27, Decimal('13367892.000000'))",True
+metamorphic,silver equivalence [7],"(1, Decimal('15000.000000'))","(1, Decimal('15000.000000'))",True
+metamorphic,silver equivalence [8],"(2, Decimal('105000.000000'))","(2, Decimal('105000.000000'))",True
+metamorphic,silver equivalence [9],"(2, Decimal('526000.000000'))","(2, Decimal('526000.000000'))",True
+metamorphic,silver equivalence [10],"(6, Decimal('2349000.000000'))","(6, Decimal('2349000.000000'))",True
+metamorphic,silver equivalence [11],"(32, Decimal('12609442.000000'))","(32, Decimal('12609442.000000'))",True
+metamorphic,silver equivalence [12],"(23, Decimal('10791184.000000'))","(23, Decimal('10791184.000000'))",True
+metamorphic,silver equivalence [13],"(4, Decimal('1218000.000000'))","(4, Decimal('1218000.000000'))",True
+metamorphic,silver equivalence [14],"(4, Decimal('1099200.000000'))","(4, Decimal('1099200.000000'))",True
+metamorphic,silver equivalence [15],"(3, Decimal('1511000.000000'))","(3, Decimal('1511000.000000'))",True
+metamorphic,silver equivalence [16],"(3, Decimal('505416.000000'))","(3, Decimal('505416.000000'))",True
+metamorphic,silver equivalence [17],"(2, Decimal('526000.000000'))","(2, Decimal('526000.000000'))",True
+metamorphic,silver equivalence [18],"(9, Decimal('2641220.000000'))","(9, Decimal('2641220.000000'))",True
+metamorphic,silver equivalence [19],"(27, Decimal('12895977.000000'))","(27, Decimal('12895977.000000'))",True
+metamorphic,"silver equivalence [1, 2]","(19, Decimal('8647517.000000'))","(19, Decimal('8647517.000000'))",True
+metamorphic,"silver equivalence [1, 3]","(18, Decimal('8221517.000000'))","(18, Decimal('8221517.000000'))",True
+metamorphic,"silver equivalence [1, 4]","(39, Decimal('17575957.000000'))","(39, Decimal('17575957.000000'))",True
+metamorphic,"silver equivalence [1, 5]","(57, Decimal('17888360.000000'))","(57, Decimal('17888360.000000'))",True
+metamorphic,"silver equivalence [1, 6]","(35, Decimal('17166238.000000'))","(35, Decimal('17166238.000000'))",True
+metamorphic,"silver equivalence [1, 7]","(18, Decimal('8136517.000000'))","(18, Decimal('8136517.000000'))",True
+metamorphic,"silver equivalence [1, 8]","(19, Decimal('8226517.000000'))","(19, Decimal('8226517.000000'))",True
+metamorphic,"silver equivalence [1, 9]","(19, Decimal('8647517.000000'))","(19, Decimal('8647517.000000'))",True
+metamorphic,"silver equivalence [1, 10]","(23, Decimal('10470517.000000'))","(23, Decimal('10470517.000000'))",True
+metamorphic,"silver equivalence [1, 11]","(49, Decimal('20730959.000000'))","(49, Decimal('20730959.000000'))",True
+metamorphic,"silver equivalence [1, 12]","(31, Decimal('13418701.000000'))","(31, Decimal('13418701.000000'))",True
+metamorphic,"silver equivalence [1, 13]","(20, Decimal('8626517.000000'))","(20, Decimal('8626517.000000'))",True
+metamorphic,"silver equivalence [1, 14]","(20, Decimal('8507717.000000'))","(20, Decimal('8507717.000000'))",True
+metamorphic,"silver equivalence [1, 15]","(20, Decimal('9632517.000000'))","(20, Decimal('9632517.000000'))",True
+metamorphic,"silver equivalence [1, 16]","(20, Decimal('8626933.000000'))","(20, Decimal('8626933.000000'))",True
+metamorphic,"silver equivalence [1, 17]","(18, Decimal('8221517.000000'))","(18, Decimal('8221517.000000'))",True
+metamorphic,"silver equivalence [1, 18]","(26, Decimal('10762737.000000'))","(26, Decimal('10762737.000000'))",True
+metamorphic,"silver equivalence [1, 19]","(38, Decimal('17967893.000000'))","(38, Decimal('17967893.000000'))",True
+metamorphic,"silver equivalence [2, 3]","(4, Decimal('1526601.000000'))","(4, Decimal('1526601.000000'))",True
+metamorphic,"silver equivalence [2, 4]","(33, Decimal('14653212.000000'))","(33, Decimal('14653212.000000'))",True
+metamorphic,"silver equivalence [2, 5]","(50, Decimal('14369615.000000'))","(50, Decimal('14369615.000000'))",True
+metamorphic,"silver equivalence [2, 6]","(29, Decimal('14368493.000000'))","(29, Decimal('14368493.000000'))",True
+metamorphic,"silver equivalence [2, 7]","(4, Decimal('1115601.000000'))","(4, Decimal('1115601.000000'))",True
+metamorphic,"silver equivalence [2, 8]","(5, Decimal('1205601.000000'))","(5, Decimal('1205601.000000'))",True
+metamorphic,"silver equivalence [2, 9]","(4, Decimal('1526601.000000'))","(4, Decimal('1526601.000000'))",True
+metamorphic,"silver equivalence [2, 10]","(8, Decimal('3349601.000000'))","(8, Decimal('3349601.000000'))",True
+metamorphic,"silver equivalence [2, 11]","(35, Decimal('13710043.000000'))","(35, Decimal('13710043.000000'))",True
+metamorphic,"silver equivalence [2, 12]","(24, Decimal('11365785.000000'))","(24, Decimal('11365785.000000'))",True
+metamorphic,"silver equivalence [2, 13]","(7, Decimal('2318601.000000'))","(7, Decimal('2318601.000000'))",True
+metamorphic,"silver equivalence [2, 14]","(7, Decimal('2199801.000000'))","(7, Decimal('2199801.000000'))",True
+metamorphic,"silver equivalence [2, 15]","(6, Decimal('2611601.000000'))","(6, Decimal('2611601.000000'))",True
+metamorphic,"silver equivalence [2, 16]","(6, Decimal('1606017.000000'))","(6, Decimal('1606017.000000'))",True
+metamorphic,"silver equivalence [2, 17]","(5, Decimal('1626601.000000'))","(5, Decimal('1626601.000000'))",True
+metamorphic,"silver equivalence [2, 18]","(11, Decimal('3641821.000000'))","(11, Decimal('3641821.000000'))",True
+metamorphic,"silver equivalence [2, 19]","(29, Decimal('13421977.000000'))","(29, Decimal('13421977.000000'))",True
+metamorphic,"silver equivalence [3, 4]","(33, Decimal('14653212.000000'))","(33, Decimal('14653212.000000'))",True
+metamorphic,"silver equivalence [3, 5]","(49, Decimal('13795014.000000'))","(49, Decimal('13795014.000000'))",True
+metamorphic,"silver equivalence [3, 6]","(28, Decimal('13793892.000000'))","(28, Decimal('13793892.000000'))",True
+metamorphic,"silver equivalence [3, 7]","(3, Decimal('541000.000000'))","(3, Decimal('541000.000000'))",True
+metamorphic,"silver equivalence [3, 8]","(4, Decimal('631000.000000'))","(4, Decimal('631000.000000'))",True
+metamorphic,"silver equivalence [3, 9]","(3, Decimal('952000.000000'))","(3, Decimal('952000.000000'))",True
+metamorphic,"silver equivalence [3, 10]","(7, Decimal('2775000.000000'))","(7, Decimal('2775000.000000'))",True
+metamorphic,"silver equivalence [3, 11]","(34, Decimal('13135442.000000'))","(34, Decimal('13135442.000000'))",True
+metamorphic,"silver equivalence [3, 12]","(24, Decimal('11217184.000000'))","(24, Decimal('11217184.000000'))",True
+metamorphic,"silver equivalence [3, 13]","(6, Decimal('1744000.000000'))","(6, Decimal('1744000.000000'))",True
+metamorphic,"silver equivalence [3, 14]","(6, Decimal('1625200.000000'))","(6, Decimal('1625200.000000'))",True
+metamorphic,"silver equivalence [3, 15]","(5, Decimal('2037000.000000'))","(5, Decimal('2037000.000000'))",True
+metamorphic,"silver equivalence [3, 16]","(5, Decimal('1031416.000000'))","(5, Decimal('1031416.000000'))",True
+metamorphic,"silver equivalence [3, 17]","(3, Decimal('626000.000000'))","(3, Decimal('626000.000000'))",True
+metamorphic,"silver equivalence [3, 18]","(10, Decimal('3067220.000000'))","(10, Decimal('3067220.000000'))",True
+metamorphic,"silver equivalence [3, 19]","(28, Decimal('12995977.000000'))","(28, Decimal('12995977.000000'))",True
+metamorphic,"silver equivalence [4, 5]","(69, Decimal('22977843.000000'))","(69, Decimal('22977843.000000'))",True
+metamorphic,"silver equivalence [4, 6]","(45, Decimal('22004925.000000'))","(45, Decimal('22004925.000000'))",True
+metamorphic,"silver equivalence [4, 7]","(33, Decimal('14242212.000000'))","(33, Decimal('14242212.000000'))",True
+metamorphic,"silver equivalence [4, 8]","(34, Decimal('14332212.000000'))","(34, Decimal('14332212.000000'))",True
+metamorphic,"silver equivalence [4, 9]","(33, Decimal('14653212.000000'))","(33, Decimal('14653212.000000'))",True
+metamorphic,"silver equivalence [4, 10]","(36, Decimal('16321212.000000'))","(36, Decimal('16321212.000000'))",True
+metamorphic,"silver equivalence [4, 11]","(63, Decimal('26102109.000000'))","(63, Decimal('26102109.000000'))",True
+metamorphic,"silver equivalence [4, 12]","(42, Decimal('18582184.000000'))","(42, Decimal('18582184.000000'))",True
+metamorphic,"silver equivalence [4, 13]","(36, Decimal('15445212.000000'))","(36, Decimal('15445212.000000'))",True
+metamorphic,"silver equivalence [4, 14]","(36, Decimal('15326412.000000'))","(36, Decimal('15326412.000000'))",True
+metamorphic,"silver equivalence [4, 15]","(34, Decimal('15040212.000000'))","(34, Decimal('15040212.000000'))",True
+metamorphic,"silver equivalence [4, 16]","(35, Decimal('14732628.000000'))","(35, Decimal('14732628.000000'))",True
+metamorphic,"silver equivalence [4, 17]","(34, Decimal('14753212.000000'))","(34, Decimal('14753212.000000'))",True
+metamorphic,"silver equivalence [4, 18]","(39, Decimal('16055432.000000'))","(39, Decimal('16055432.000000'))",True
+metamorphic,"silver equivalence [4, 19]","(50, Decimal('21929043.000000'))","(50, Decimal('21929043.000000'))",True
+metamorphic,"silver equivalence [5, 6]","(66, Decimal('22851068.000000'))","(66, Decimal('22851068.000000'))",True
+metamorphic,"silver equivalence [5, 7]","(48, Decimal('13284014.000000'))","(48, Decimal('13284014.000000'))",True
+metamorphic,"silver equivalence [5, 8]","(49, Decimal('13374014.000000'))","(49, Decimal('13374014.000000'))",True
+metamorphic,"silver equivalence [5, 9]","(49, Decimal('13795014.000000'))","(49, Decimal('13795014.000000'))",True
+metamorphic,"silver equivalence [5, 10]","(53, Decimal('15618014.000000'))","(53, Decimal('15618014.000000'))",True
+metamorphic,"silver equivalence [5, 11]","(78, Decimal('25143911.000000'))","(78, Decimal('25143911.000000'))",True
+metamorphic,"silver equivalence [5, 12]","(62, Decimal('18920986.000000'))","(62, Decimal('18920986.000000'))",True
+metamorphic,"silver equivalence [5, 13]","(50, Decimal('13774014.000000'))","(50, Decimal('13774014.000000'))",True
+metamorphic,"silver equivalence [5, 14]","(50, Decimal('13655214.000000'))","(50, Decimal('13655214.000000'))",True
+metamorphic,"silver equivalence [5, 15]","(49, Decimal('14082014.000000'))","(49, Decimal('14082014.000000'))",True
+metamorphic,"silver equivalence [5, 16]","(50, Decimal('13774430.000000'))","(50, Decimal('13774430.000000'))",True
+metamorphic,"silver equivalence [5, 17]","(49, Decimal('13795014.000000'))","(49, Decimal('13795014.000000'))",True
+metamorphic,"silver equivalence [5, 18]","(56, Decimal('15910234.000000'))","(56, Decimal('15910234.000000'))",True
+metamorphic,"silver equivalence [5, 19]","(71, Decimal('24770446.000000'))","(71, Decimal('24770446.000000'))",True
+metamorphic,"silver equivalence [6, 7]","(28, Decimal('13382892.000000'))","(28, Decimal('13382892.000000'))",True
+metamorphic,"silver equivalence [6, 8]","(29, Decimal('13472892.000000'))","(29, Decimal('13472892.000000'))",True
+metamorphic,"silver equivalence [6, 9]","(28, Decimal('13793892.000000'))","(28, Decimal('13793892.000000'))",True
+metamorphic,"silver equivalence [6, 10]","(32, Decimal('15616892.000000'))","(32, Decimal('15616892.000000'))",True
+metamorphic,"silver equivalence [6, 11]","(59, Decimal('25977334.000000'))","(59, Decimal('25977334.000000'))",True
+metamorphic,"silver equivalence [6, 12]","(40, Decimal('19427076.000000'))","(40, Decimal('19427076.000000'))",True
+metamorphic,"silver equivalence [6, 13]","(31, Decimal('14585892.000000'))","(31, Decimal('14585892.000000'))",True
+metamorphic,"silver equivalence [6, 14]","(31, Decimal('14467092.000000'))","(31, Decimal('14467092.000000'))",True
+metamorphic,"silver equivalence [6, 15]","(30, Decimal('14878892.000000'))","(30, Decimal('14878892.000000'))",True
+metamorphic,"silver equivalence [6, 16]","(30, Decimal('13873308.000000'))","(30, Decimal('13873308.000000'))",True
+metamorphic,"silver equivalence [6, 17]","(29, Decimal('13893892.000000'))","(29, Decimal('13893892.000000'))",True
+metamorphic,"silver equivalence [6, 18]","(35, Decimal('15909112.000000'))","(35, Decimal('15909112.000000'))",True
+metamorphic,"silver equivalence [6, 19]","(47, Decimal('22818869.000000'))","(47, Decimal('22818869.000000'))",True
+metamorphic,"silver equivalence [7, 8]","(3, Decimal('120000.000000'))","(3, Decimal('120000.000000'))",True
+metamorphic,"silver equivalence [7, 9]","(3, Decimal('541000.000000'))","(3, Decimal('541000.000000'))",True
+metamorphic,"silver equivalence [7, 10]","(7, Decimal('2364000.000000'))","(7, Decimal('2364000.000000'))",True
+metamorphic,"silver equivalence [7, 11]","(33, Decimal('12624442.000000'))","(33, Decimal('12624442.000000'))",True
+metamorphic,"silver equivalence [7, 12]","(24, Decimal('10806184.000000'))","(24, Decimal('10806184.000000'))",True
+metamorphic,"silver equivalence [7, 13]","(5, Decimal('1233000.000000'))","(5, Decimal('1233000.000000'))",True
+metamorphic,"silver equivalence [7, 14]","(5, Decimal('1114200.000000'))","(5, Decimal('1114200.000000'))",True
+metamorphic,"silver equivalence [7, 15]","(4, Decimal('1526000.000000'))","(4, Decimal('1526000.000000'))",True
+metamorphic,"silver equivalence [7, 16]","(4, Decimal('520416.000000'))","(4, Decimal('520416.000000'))",True
+metamorphic,"silver equivalence [7, 17]","(3, Decimal('541000.000000'))","(3, Decimal('541000.000000'))",True
+metamorphic,"silver equivalence [7, 18]","(10, Decimal('2656220.000000'))","(10, Decimal('2656220.000000'))",True
+metamorphic,"silver equivalence [7, 19]","(28, Decimal('12910977.000000'))","(28, Decimal('12910977.000000'))",True
+metamorphic,"silver equivalence [8, 9]","(4, Decimal('631000.000000'))","(4, Decimal('631000.000000'))",True
+metamorphic,"silver equivalence [8, 10]","(8, Decimal('2454000.000000'))","(8, Decimal('2454000.000000'))",True
+metamorphic,"silver equivalence [8, 11]","(34, Decimal('12714442.000000'))","(34, Decimal('12714442.000000'))",True
+metamorphic,"silver equivalence [8, 12]","(25, Decimal('10896184.000000'))","(25, Decimal('10896184.000000'))",True
+metamorphic,"silver equivalence [8, 13]","(6, Decimal('1323000.000000'))","(6, Decimal('1323000.000000'))",True
+metamorphic,"silver equivalence [8, 14]","(6, Decimal('1204200.000000'))","(6, Decimal('1204200.000000'))",True
+metamorphic,"silver equivalence [8, 15]","(5, Decimal('1616000.000000'))","(5, Decimal('1616000.000000'))",True
+metamorphic,"silver equivalence [8, 16]","(5, Decimal('610416.000000'))","(5, Decimal('610416.000000'))",True
+metamorphic,"silver equivalence [8, 17]","(4, Decimal('631000.000000'))","(4, Decimal('631000.000000'))",True
+metamorphic,"silver equivalence [8, 18]","(11, Decimal('2746220.000000'))","(11, Decimal('2746220.000000'))",True
+metamorphic,"silver equivalence [8, 19]","(29, Decimal('13000977.000000'))","(29, Decimal('13000977.000000'))",True
+metamorphic,"silver equivalence [9, 10]","(7, Decimal('2775000.000000'))","(7, Decimal('2775000.000000'))",True
+metamorphic,"silver equivalence [9, 11]","(34, Decimal('13135442.000000'))","(34, Decimal('13135442.000000'))",True
+metamorphic,"silver equivalence [9, 12]","(24, Decimal('11217184.000000'))","(24, Decimal('11217184.000000'))",True
+metamorphic,"silver equivalence [9, 13]","(6, Decimal('1744000.000000'))","(6, Decimal('1744000.000000'))",True
+metamorphic,"silver equivalence [9, 14]","(6, Decimal('1625200.000000'))","(6, Decimal('1625200.000000'))",True
+metamorphic,"silver equivalence [9, 15]","(5, Decimal('2037000.000000'))","(5, Decimal('2037000.000000'))",True
+metamorphic,"silver equivalence [9, 16]","(5, Decimal('1031416.000000'))","(5, Decimal('1031416.000000'))",True
+metamorphic,"silver equivalence [9, 17]","(4, Decimal('1052000.000000'))","(4, Decimal('1052000.000000'))",True
+metamorphic,"silver equivalence [9, 18]","(10, Decimal('3067220.000000'))","(10, Decimal('3067220.000000'))",True
+metamorphic,"silver equivalence [9, 19]","(29, Decimal('13421977.000000'))","(29, Decimal('13421977.000000'))",True
+metamorphic,"silver equivalence [10, 11]","(38, Decimal('14958442.000000'))","(38, Decimal('14958442.000000'))",True
+metamorphic,"silver equivalence [10, 12]","(28, Decimal('13040184.000000'))","(28, Decimal('13040184.000000'))",True
+metamorphic,"silver equivalence [10, 13]","(10, Decimal('3567000.000000'))","(10, Decimal('3567000.000000'))",True
+metamorphic,"silver equivalence [10, 14]","(10, Decimal('3448200.000000'))","(10, Decimal('3448200.000000'))",True
+metamorphic,"silver equivalence [10, 15]","(8, Decimal('3147000.000000'))","(8, Decimal('3147000.000000'))",True
+metamorphic,"silver equivalence [10, 16]","(9, Decimal('2854416.000000'))","(9, Decimal('2854416.000000'))",True
+metamorphic,"silver equivalence [10, 17]","(8, Decimal('2875000.000000'))","(8, Decimal('2875000.000000'))",True
+metamorphic,"silver equivalence [10, 18]","(14, Decimal('4890220.000000'))","(14, Decimal('4890220.000000'))",True
+metamorphic,"silver equivalence [10, 19]","(32, Decimal('14531977.000000'))","(32, Decimal('14531977.000000'))",True
+metamorphic,"silver equivalence [11, 12]","(54, Decimal('22666081.000000'))","(54, Decimal('22666081.000000'))",True
+metamorphic,"silver equivalence [11, 13]","(35, Decimal('13727442.000000'))","(35, Decimal('13727442.000000'))",True
+metamorphic,"silver equivalence [11, 14]","(36, Decimal('13708642.000000'))","(36, Decimal('13708642.000000'))",True
+metamorphic,"silver equivalence [11, 15]","(34, Decimal('14020442.000000'))","(34, Decimal('14020442.000000'))",True
+metamorphic,"silver equivalence [11, 16]","(35, Decimal('13114858.000000'))","(35, Decimal('13114858.000000'))",True
+metamorphic,"silver equivalence [11, 17]","(33, Decimal('13035442.000000'))","(33, Decimal('13035442.000000'))",True
+metamorphic,"silver equivalence [11, 18]","(41, Decimal('15250662.000000'))","(41, Decimal('15250662.000000'))",True
+metamorphic,"silver equivalence [11, 19]","(57, Decimal('24670874.000000'))","(57, Decimal('24670874.000000'))",True
+metamorphic,"silver equivalence [12, 13]","(26, Decimal('11296184.000000'))","(26, Decimal('11296184.000000'))",True
+metamorphic,"silver equivalence [12, 14]","(26, Decimal('11177384.000000'))","(26, Decimal('11177384.000000'))",True
+metamorphic,"silver equivalence [12, 15]","(25, Decimal('11604184.000000'))","(25, Decimal('11604184.000000'))",True
+metamorphic,"silver equivalence [12, 16]","(26, Decimal('11296600.000000'))","(26, Decimal('11296600.000000'))",True
+metamorphic,"silver equivalence [12, 17]","(25, Decimal('11317184.000000'))","(25, Decimal('11317184.000000'))",True
+metamorphic,"silver equivalence [12, 18]","(31, Decimal('13332404.000000'))","(31, Decimal('13332404.000000'))",True
+metamorphic,"silver equivalence [12, 19]","(45, Decimal('20508616.000000'))","(45, Decimal('20508616.000000'))",True
+metamorphic,"silver equivalence [13, 14]","(7, Decimal('1604200.000000'))","(7, Decimal('1604200.000000'))",True
+metamorphic,"silver equivalence [13, 15]","(6, Decimal('2629000.000000'))","(6, Decimal('2629000.000000'))",True
+metamorphic,"silver equivalence [13, 16]","(7, Decimal('1723416.000000'))","(7, Decimal('1723416.000000'))",True
+metamorphic,"silver equivalence [13, 17]","(5, Decimal('1644000.000000'))","(5, Decimal('1644000.000000'))",True
+metamorphic,"silver equivalence [13, 18]","(13, Decimal('3859220.000000'))","(13, Decimal('3859220.000000'))",True
+metamorphic,"silver equivalence [13, 19]","(30, Decimal('14013977.000000'))","(30, Decimal('14013977.000000'))",True
+metamorphic,"silver equivalence [14, 15]","(7, Decimal('2610200.000000'))","(7, Decimal('2610200.000000'))",True
+metamorphic,"silver equivalence [14, 16]","(7, Decimal('1604616.000000'))","(7, Decimal('1604616.000000'))",True
+metamorphic,"silver equivalence [14, 17]","(6, Decimal('1625200.000000'))","(6, Decimal('1625200.000000'))",True
+metamorphic,"silver equivalence [14, 18]","(13, Decimal('3740420.000000'))","(13, Decimal('3740420.000000'))",True
+metamorphic,"silver equivalence [14, 19]","(31, Decimal('13995177.000000'))","(31, Decimal('13995177.000000'))",True
+metamorphic,"silver equivalence [15, 16]","(6, Decimal('2016416.000000'))","(6, Decimal('2016416.000000'))",True
+metamorphic,"silver equivalence [15, 17]","(4, Decimal('1937000.000000'))","(4, Decimal('1937000.000000'))",True
+metamorphic,"silver equivalence [15, 18]","(12, Decimal('4152220.000000'))","(12, Decimal('4152220.000000'))",True
+metamorphic,"silver equivalence [15, 19]","(28, Decimal('13593977.000000'))","(28, Decimal('13593977.000000'))",True
+metamorphic,"silver equivalence [16, 17]","(5, Decimal('1031416.000000'))","(5, Decimal('1031416.000000'))",True
+metamorphic,"silver equivalence [16, 18]","(12, Decimal('3146636.000000'))","(12, Decimal('3146636.000000'))",True
+metamorphic,"silver equivalence [16, 19]","(30, Decimal('13401393.000000'))","(30, Decimal('13401393.000000'))",True
+metamorphic,"silver equivalence [17, 18]","(11, Decimal('3167220.000000'))","(11, Decimal('3167220.000000'))",True
+metamorphic,"silver equivalence [17, 19]","(27, Decimal('12895977.000000'))","(27, Decimal('12895977.000000'))",True
+metamorphic,"silver equivalence [18, 19]","(36, Decimal('15537197.000000'))","(36, Decimal('15537197.000000'))",True
+metamorphic,"silver equivalence [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]","(160, Decimal('57423170.000000'))","(160, Decimal('57423170.000000'))",True
+metamorphic,"order and repeat invariant (1, 2)","(19, Decimal('8647517.000000'))","(19, Decimal('8647517.000000'))",True
+metamorphic,"union bounds (1, 2)",True,True,True
+metamorphic,"order and repeat invariant (1, 3)","(18, Decimal('8221517.000000'))","(18, Decimal('8221517.000000'))",True
+metamorphic,"union bounds (1, 3)",True,True,True
+metamorphic,"order and repeat invariant (1, 4)","(39, Decimal('17575957.000000'))","(39, Decimal('17575957.000000'))",True
+metamorphic,"union bounds (1, 4)",True,True,True
+metamorphic,"order and repeat invariant (1, 5)","(57, Decimal('17888360.000000'))","(57, Decimal('17888360.000000'))",True
+metamorphic,"union bounds (1, 5)",True,True,True
+metamorphic,"order and repeat invariant (1, 6)","(35, Decimal('17166238.000000'))","(35, Decimal('17166238.000000'))",True
+metamorphic,"union bounds (1, 6)",True,True,True
+metamorphic,"order and repeat invariant (1, 7)","(18, Decimal('8136517.000000'))","(18, Decimal('8136517.000000'))",True
+metamorphic,"union bounds (1, 7)",True,True,True
+metamorphic,"order and repeat invariant (1, 8)","(19, Decimal('8226517.000000'))","(19, Decimal('8226517.000000'))",True
+metamorphic,"union bounds (1, 8)",True,True,True
+metamorphic,"order and repeat invariant (1, 9)","(19, Decimal('8647517.000000'))","(19, Decimal('8647517.000000'))",True
+metamorphic,"union bounds (1, 9)",True,True,True
+metamorphic,"order and repeat invariant (1, 10)","(23, Decimal('10470517.000000'))","(23, Decimal('10470517.000000'))",True
+metamorphic,"union bounds (1, 10)",True,True,True
+metamorphic,"order and repeat invariant (1, 11)","(49, Decimal('20730959.000000'))","(49, Decimal('20730959.000000'))",True
+metamorphic,"union bounds (1, 11)",True,True,True
+metamorphic,"order and repeat invariant (1, 12)","(31, Decimal('13418701.000000'))","(31, Decimal('13418701.000000'))",True
+metamorphic,"union bounds (1, 12)",True,True,True
+metamorphic,"order and repeat invariant (1, 13)","(20, Decimal('8626517.000000'))","(20, Decimal('8626517.000000'))",True
+metamorphic,"union bounds (1, 13)",True,True,True
+metamorphic,"order and repeat invariant (1, 14)","(20, Decimal('8507717.000000'))","(20, Decimal('8507717.000000'))",True
+metamorphic,"union bounds (1, 14)",True,True,True
+metamorphic,"order and repeat invariant (1, 15)","(20, Decimal('9632517.000000'))","(20, Decimal('9632517.000000'))",True
+metamorphic,"union bounds (1, 15)",True,True,True
+metamorphic,"order and repeat invariant (1, 16)","(20, Decimal('8626933.000000'))","(20, Decimal('8626933.000000'))",True
+metamorphic,"union bounds (1, 16)",True,True,True
+metamorphic,"order and repeat invariant (1, 17)","(18, Decimal('8221517.000000'))","(18, Decimal('8221517.000000'))",True
+metamorphic,"union bounds (1, 17)",True,True,True
+metamorphic,"order and repeat invariant (1, 18)","(26, Decimal('10762737.000000'))","(26, Decimal('10762737.000000'))",True
+metamorphic,"union bounds (1, 18)",True,True,True
+metamorphic,"order and repeat invariant (1, 19)","(38, Decimal('17967893.000000'))","(38, Decimal('17967893.000000'))",True
+metamorphic,"union bounds (1, 19)",True,True,True
+metamorphic,"order and repeat invariant (2, 3)","(4, Decimal('1526601.000000'))","(4, Decimal('1526601.000000'))",True
+metamorphic,"union bounds (2, 3)",True,True,True
+metamorphic,"order and repeat invariant (2, 4)","(33, Decimal('14653212.000000'))","(33, Decimal('14653212.000000'))",True
+metamorphic,"union bounds (2, 4)",True,True,True
+metamorphic,"order and repeat invariant (2, 5)","(50, Decimal('14369615.000000'))","(50, Decimal('14369615.000000'))",True
+metamorphic,"union bounds (2, 5)",True,True,True
+metamorphic,"order and repeat invariant (2, 6)","(29, Decimal('14368493.000000'))","(29, Decimal('14368493.000000'))",True
+metamorphic,"union bounds (2, 6)",True,True,True
+metamorphic,"order and repeat invariant (2, 7)","(4, Decimal('1115601.000000'))","(4, Decimal('1115601.000000'))",True
+metamorphic,"union bounds (2, 7)",True,True,True
+metamorphic,"order and repeat invariant (2, 8)","(5, Decimal('1205601.000000'))","(5, Decimal('1205601.000000'))",True
+metamorphic,"union bounds (2, 8)",True,True,True
+metamorphic,"order and repeat invariant (2, 9)","(4, Decimal('1526601.000000'))","(4, Decimal('1526601.000000'))",True
+metamorphic,"union bounds (2, 9)",True,True,True
+metamorphic,"order and repeat invariant (2, 10)","(8, Decimal('3349601.000000'))","(8, Decimal('3349601.000000'))",True
+metamorphic,"union bounds (2, 10)",True,True,True
+metamorphic,"order and repeat invariant (2, 11)","(35, Decimal('13710043.000000'))","(35, Decimal('13710043.000000'))",True
+metamorphic,"union bounds (2, 11)",True,True,True
+metamorphic,"order and repeat invariant (2, 12)","(24, Decimal('11365785.000000'))","(24, Decimal('11365785.000000'))",True
+metamorphic,"union bounds (2, 12)",True,True,True
+metamorphic,"order and repeat invariant (2, 13)","(7, Decimal('2318601.000000'))","(7, Decimal('2318601.000000'))",True
+metamorphic,"union bounds (2, 13)",True,True,True
+metamorphic,"order and repeat invariant (2, 14)","(7, Decimal('2199801.000000'))","(7, Decimal('2199801.000000'))",True
+metamorphic,"union bounds (2, 14)",True,True,True
+metamorphic,"order and repeat invariant (2, 15)","(6, Decimal('2611601.000000'))","(6, Decimal('2611601.000000'))",True
+metamorphic,"union bounds (2, 15)",True,True,True
+metamorphic,"order and repeat invariant (2, 16)","(6, Decimal('1606017.000000'))","(6, Decimal('1606017.000000'))",True
+metamorphic,"union bounds (2, 16)",True,True,True
+metamorphic,"order and repeat invariant (2, 17)","(5, Decimal('1626601.000000'))","(5, Decimal('1626601.000000'))",True
+metamorphic,"union bounds (2, 17)",True,True,True
+metamorphic,"order and repeat invariant (2, 18)","(11, Decimal('3641821.000000'))","(11, Decimal('3641821.000000'))",True
+metamorphic,"union bounds (2, 18)",True,True,True
+metamorphic,"order and repeat invariant (2, 19)","(29, Decimal('13421977.000000'))","(29, Decimal('13421977.000000'))",True
+metamorphic,"union bounds (2, 19)",True,True,True
+metamorphic,"order and repeat invariant (3, 4)","(33, Decimal('14653212.000000'))","(33, Decimal('14653212.000000'))",True
+metamorphic,"union bounds (3, 4)",True,True,True
+metamorphic,"order and repeat invariant (3, 5)","(49, Decimal('13795014.000000'))","(49, Decimal('13795014.000000'))",True
+metamorphic,"union bounds (3, 5)",True,True,True
+metamorphic,"order and repeat invariant (3, 6)","(28, Decimal('13793892.000000'))","(28, Decimal('13793892.000000'))",True
+metamorphic,"union bounds (3, 6)",True,True,True
+metamorphic,"order and repeat invariant (3, 7)","(3, Decimal('541000.000000'))","(3, Decimal('541000.000000'))",True
+metamorphic,"union bounds (3, 7)",True,True,True
+metamorphic,"order and repeat invariant (3, 8)","(4, Decimal('631000.000000'))","(4, Decimal('631000.000000'))",True
+metamorphic,"union bounds (3, 8)",True,True,True
+metamorphic,"order and repeat invariant (3, 9)","(3, Decimal('952000.000000'))","(3, Decimal('952000.000000'))",True
+metamorphic,"union bounds (3, 9)",True,True,True
+metamorphic,"order and repeat invariant (3, 10)","(7, Decimal('2775000.000000'))","(7, Decimal('2775000.000000'))",True
+metamorphic,"union bounds (3, 10)",True,True,True
+metamorphic,"order and repeat invariant (3, 11)","(34, Decimal('13135442.000000'))","(34, Decimal('13135442.000000'))",True
+metamorphic,"union bounds (3, 11)",True,True,True
+metamorphic,"order and repeat invariant (3, 12)","(24, Decimal('11217184.000000'))","(24, Decimal('11217184.000000'))",True
+metamorphic,"union bounds (3, 12)",True,True,True
+metamorphic,"order and repeat invariant (3, 13)","(6, Decimal('1744000.000000'))","(6, Decimal('1744000.000000'))",True
+metamorphic,"union bounds (3, 13)",True,True,True
+metamorphic,"order and repeat invariant (3, 14)","(6, Decimal('1625200.000000'))","(6, Decimal('1625200.000000'))",True
+metamorphic,"union bounds (3, 14)",True,True,True
+metamorphic,"order and repeat invariant (3, 15)","(5, Decimal('2037000.000000'))","(5, Decimal('2037000.000000'))",True
+metamorphic,"union bounds (3, 15)",True,True,True
+metamorphic,"order and repeat invariant (3, 16)","(5, Decimal('1031416.000000'))","(5, Decimal('1031416.000000'))",True
+metamorphic,"union bounds (3, 16)",True,True,True
+metamorphic,"order and repeat invariant (3, 17)","(3, Decimal('626000.000000'))","(3, Decimal('626000.000000'))",True
+metamorphic,"union bounds (3, 17)",True,True,True
+metamorphic,"order and repeat invariant (3, 18)","(10, Decimal('3067220.000000'))","(10, Decimal('3067220.000000'))",True
+metamorphic,"union bounds (3, 18)",True,True,True
+metamorphic,"order and repeat invariant (3, 19)","(28, Decimal('12995977.000000'))","(28, Decimal('12995977.000000'))",True
+metamorphic,"union bounds (3, 19)",True,True,True
+metamorphic,"order and repeat invariant (4, 5)","(69, Decimal('22977843.000000'))","(69, Decimal('22977843.000000'))",True
+metamorphic,"union bounds (4, 5)",True,True,True
+metamorphic,"order and repeat invariant (4, 6)","(45, Decimal('22004925.000000'))","(45, Decimal('22004925.000000'))",True
+metamorphic,"union bounds (4, 6)",True,True,True
+metamorphic,"order and repeat invariant (4, 7)","(33, Decimal('14242212.000000'))","(33, Decimal('14242212.000000'))",True
+metamorphic,"union bounds (4, 7)",True,True,True
+metamorphic,"order and repeat invariant (4, 8)","(34, Decimal('14332212.000000'))","(34, Decimal('14332212.000000'))",True
+metamorphic,"union bounds (4, 8)",True,True,True
+metamorphic,"order and repeat invariant (4, 9)","(33, Decimal('14653212.000000'))","(33, Decimal('14653212.000000'))",True
+metamorphic,"union bounds (4, 9)",True,True,True
+metamorphic,"order and repeat invariant (4, 10)","(36, Decimal('16321212.000000'))","(36, Decimal('16321212.000000'))",True
+metamorphic,"union bounds (4, 10)",True,True,True
+metamorphic,"order and repeat invariant (4, 11)","(63, Decimal('26102109.000000'))","(63, Decimal('26102109.000000'))",True
+metamorphic,"union bounds (4, 11)",True,True,True
+metamorphic,"order and repeat invariant (4, 12)","(42, Decimal('18582184.000000'))","(42, Decimal('18582184.000000'))",True
+metamorphic,"union bounds (4, 12)",True,True,True
+metamorphic,"order and repeat invariant (4, 13)","(36, Decimal('15445212.000000'))","(36, Decimal('15445212.000000'))",True
+metamorphic,"union bounds (4, 13)",True,True,True
+metamorphic,"order and repeat invariant (4, 14)","(36, Decimal('15326412.000000'))","(36, Decimal('15326412.000000'))",True
+metamorphic,"union bounds (4, 14)",True,True,True
+metamorphic,"order and repeat invariant (4, 15)","(34, Decimal('15040212.000000'))","(34, Decimal('15040212.000000'))",True
+metamorphic,"union bounds (4, 15)",True,True,True
+metamorphic,"order and repeat invariant (4, 16)","(35, Decimal('14732628.000000'))","(35, Decimal('14732628.000000'))",True
+metamorphic,"union bounds (4, 16)",True,True,True
+metamorphic,"order and repeat invariant (4, 17)","(34, Decimal('14753212.000000'))","(34, Decimal('14753212.000000'))",True
+metamorphic,"union bounds (4, 17)",True,True,True
+metamorphic,"order and repeat invariant (4, 18)","(39, Decimal('16055432.000000'))","(39, Decimal('16055432.000000'))",True
+metamorphic,"union bounds (4, 18)",True,True,True
+metamorphic,"order and repeat invariant (4, 19)","(50, Decimal('21929043.000000'))","(50, Decimal('21929043.000000'))",True
+metamorphic,"union bounds (4, 19)",True,True,True
+metamorphic,"order and repeat invariant (5, 6)","(66, Decimal('22851068.000000'))","(66, Decimal('22851068.000000'))",True
+metamorphic,"union bounds (5, 6)",True,True,True
+metamorphic,"order and repeat invariant (5, 7)","(48, Decimal('13284014.000000'))","(48, Decimal('13284014.000000'))",True
+metamorphic,"union bounds (5, 7)",True,True,True
+metamorphic,"order and repeat invariant (5, 8)","(49, Decimal('13374014.000000'))","(49, Decimal('13374014.000000'))",True
+metamorphic,"union bounds (5, 8)",True,True,True
+metamorphic,"order and repeat invariant (5, 9)","(49, Decimal('13795014.000000'))","(49, Decimal('13795014.000000'))",True
+metamorphic,"union bounds (5, 9)",True,True,True
+metamorphic,"order and repeat invariant (5, 10)","(53, Decimal('15618014.000000'))","(53, Decimal('15618014.000000'))",True
+metamorphic,"union bounds (5, 10)",True,True,True
+metamorphic,"order and repeat invariant (5, 11)","(78, Decimal('25143911.000000'))","(78, Decimal('25143911.000000'))",True
+metamorphic,"union bounds (5, 11)",True,True,True
+metamorphic,"order and repeat invariant (5, 12)","(62, Decimal('18920986.000000'))","(62, Decimal('18920986.000000'))",True
+metamorphic,"union bounds (5, 12)",True,True,True
+metamorphic,"order and repeat invariant (5, 13)","(50, Decimal('13774014.000000'))","(50, Decimal('13774014.000000'))",True
+metamorphic,"union bounds (5, 13)",True,True,True
+metamorphic,"order and repeat invariant (5, 14)","(50, Decimal('13655214.000000'))","(50, Decimal('13655214.000000'))",True
+metamorphic,"union bounds (5, 14)",True,True,True
+metamorphic,"order and repeat invariant (5, 15)","(49, Decimal('14082014.000000'))","(49, Decimal('14082014.000000'))",True
+metamorphic,"union bounds (5, 15)",True,True,True
+metamorphic,"order and repeat invariant (5, 16)","(50, Decimal('13774430.000000'))","(50, Decimal('13774430.000000'))",True
+metamorphic,"union bounds (5, 16)",True,True,True
+metamorphic,"order and repeat invariant (5, 17)","(49, Decimal('13795014.000000'))","(49, Decimal('13795014.000000'))",True
+metamorphic,"union bounds (5, 17)",True,True,True
+metamorphic,"order and repeat invariant (5, 18)","(56, Decimal('15910234.000000'))","(56, Decimal('15910234.000000'))",True
+metamorphic,"union bounds (5, 18)",True,True,True
+metamorphic,"order and repeat invariant (5, 19)","(71, Decimal('24770446.000000'))","(71, Decimal('24770446.000000'))",True
+metamorphic,"union bounds (5, 19)",True,True,True
+metamorphic,"order and repeat invariant (6, 7)","(28, Decimal('13382892.000000'))","(28, Decimal('13382892.000000'))",True
+metamorphic,"union bounds (6, 7)",True,True,True
+metamorphic,"order and repeat invariant (6, 8)","(29, Decimal('13472892.000000'))","(29, Decimal('13472892.000000'))",True
+metamorphic,"union bounds (6, 8)",True,True,True
+metamorphic,"order and repeat invariant (6, 9)","(28, Decimal('13793892.000000'))","(28, Decimal('13793892.000000'))",True
+metamorphic,"union bounds (6, 9)",True,True,True
+metamorphic,"order and repeat invariant (6, 10)","(32, Decimal('15616892.000000'))","(32, Decimal('15616892.000000'))",True
+metamorphic,"union bounds (6, 10)",True,True,True
+metamorphic,"order and repeat invariant (6, 11)","(59, Decimal('25977334.000000'))","(59, Decimal('25977334.000000'))",True
+metamorphic,"union bounds (6, 11)",True,True,True
+metamorphic,"order and repeat invariant (6, 12)","(40, Decimal('19427076.000000'))","(40, Decimal('19427076.000000'))",True
+metamorphic,"union bounds (6, 12)",True,True,True
+metamorphic,"order and repeat invariant (6, 13)","(31, Decimal('14585892.000000'))","(31, Decimal('14585892.000000'))",True
+metamorphic,"union bounds (6, 13)",True,True,True
+metamorphic,"order and repeat invariant (6, 14)","(31, Decimal('14467092.000000'))","(31, Decimal('14467092.000000'))",True
+metamorphic,"union bounds (6, 14)",True,True,True
+metamorphic,"order and repeat invariant (6, 15)","(30, Decimal('14878892.000000'))","(30, Decimal('14878892.000000'))",True
+metamorphic,"union bounds (6, 15)",True,True,True
+metamorphic,"order and repeat invariant (6, 16)","(30, Decimal('13873308.000000'))","(30, Decimal('13873308.000000'))",True
+metamorphic,"union bounds (6, 16)",True,True,True
+metamorphic,"order and repeat invariant (6, 17)","(29, Decimal('13893892.000000'))","(29, Decimal('13893892.000000'))",True
+metamorphic,"union bounds (6, 17)",True,True,True
+metamorphic,"order and repeat invariant (6, 18)","(35, Decimal('15909112.000000'))","(35, Decimal('15909112.000000'))",True
+metamorphic,"union bounds (6, 18)",True,True,True
+metamorphic,"order and repeat invariant (6, 19)","(47, Decimal('22818869.000000'))","(47, Decimal('22818869.000000'))",True
+metamorphic,"union bounds (6, 19)",True,True,True
+metamorphic,"order and repeat invariant (7, 8)","(3, Decimal('120000.000000'))","(3, Decimal('120000.000000'))",True
+metamorphic,"union bounds (7, 8)",True,True,True
+metamorphic,"order and repeat invariant (7, 9)","(3, Decimal('541000.000000'))","(3, Decimal('541000.000000'))",True
+metamorphic,"union bounds (7, 9)",True,True,True
+metamorphic,"order and repeat invariant (7, 10)","(7, Decimal('2364000.000000'))","(7, Decimal('2364000.000000'))",True
+metamorphic,"union bounds (7, 10)",True,True,True
+metamorphic,"order and repeat invariant (7, 11)","(33, Decimal('12624442.000000'))","(33, Decimal('12624442.000000'))",True
+metamorphic,"union bounds (7, 11)",True,True,True
+metamorphic,"order and repeat invariant (7, 12)","(24, Decimal('10806184.000000'))","(24, Decimal('10806184.000000'))",True
+metamorphic,"union bounds (7, 12)",True,True,True
+metamorphic,"order and repeat invariant (7, 13)","(5, Decimal('1233000.000000'))","(5, Decimal('1233000.000000'))",True
+metamorphic,"union bounds (7, 13)",True,True,True
+metamorphic,"order and repeat invariant (7, 14)","(5, Decimal('1114200.000000'))","(5, Decimal('1114200.000000'))",True
+metamorphic,"union bounds (7, 14)",True,True,True
+metamorphic,"order and repeat invariant (7, 15)","(4, Decimal('1526000.000000'))","(4, Decimal('1526000.000000'))",True
+metamorphic,"union bounds (7, 15)",True,True,True
+metamorphic,"order and repeat invariant (7, 16)","(4, Decimal('520416.000000'))","(4, Decimal('520416.000000'))",True
+metamorphic,"union bounds (7, 16)",True,True,True
+metamorphic,"order and repeat invariant (7, 17)","(3, Decimal('541000.000000'))","(3, Decimal('541000.000000'))",True
+metamorphic,"union bounds (7, 17)",True,True,True
+metamorphic,"order and repeat invariant (7, 18)","(10, Decimal('2656220.000000'))","(10, Decimal('2656220.000000'))",True
+metamorphic,"union bounds (7, 18)",True,True,True
+metamorphic,"order and repeat invariant (7, 19)","(28, Decimal('12910977.000000'))","(28, Decimal('12910977.000000'))",True
+metamorphic,"union bounds (7, 19)",True,True,True
+metamorphic,"order and repeat invariant (8, 9)","(4, Decimal('631000.000000'))","(4, Decimal('631000.000000'))",True
+metamorphic,"union bounds (8, 9)",True,True,True
+metamorphic,"order and repeat invariant (8, 10)","(8, Decimal('2454000.000000'))","(8, Decimal('2454000.000000'))",True
+metamorphic,"union bounds (8, 10)",True,True,True
+metamorphic,"order and repeat invariant (8, 11)","(34, Decimal('12714442.000000'))","(34, Decimal('12714442.000000'))",True
+metamorphic,"union bounds (8, 11)",True,True,True
+metamorphic,"order and repeat invariant (8, 12)","(25, Decimal('10896184.000000'))","(25, Decimal('10896184.000000'))",True
+metamorphic,"union bounds (8, 12)",True,True,True
+metamorphic,"order and repeat invariant (8, 13)","(6, Decimal('1323000.000000'))","(6, Decimal('1323000.000000'))",True
+metamorphic,"union bounds (8, 13)",True,True,True
+metamorphic,"order and repeat invariant (8, 14)","(6, Decimal('1204200.000000'))","(6, Decimal('1204200.000000'))",True
+metamorphic,"union bounds (8, 14)",True,True,True
+metamorphic,"order and repeat invariant (8, 15)","(5, Decimal('1616000.000000'))","(5, Decimal('1616000.000000'))",True
+metamorphic,"union bounds (8, 15)",True,True,True
+metamorphic,"order and repeat invariant (8, 16)","(5, Decimal('610416.000000'))","(5, Decimal('610416.000000'))",True
+metamorphic,"union bounds (8, 16)",True,True,True
+metamorphic,"order and repeat invariant (8, 17)","(4, Decimal('631000.000000'))","(4, Decimal('631000.000000'))",True
+metamorphic,"union bounds (8, 17)",True,True,True
+metamorphic,"order and repeat invariant (8, 18)","(11, Decimal('2746220.000000'))","(11, Decimal('2746220.000000'))",True
+metamorphic,"union bounds (8, 18)",True,True,True
+metamorphic,"order and repeat invariant (8, 19)","(29, Decimal('13000977.000000'))","(29, Decimal('13000977.000000'))",True
+metamorphic,"union bounds (8, 19)",True,True,True
+metamorphic,"order and repeat invariant (9, 10)","(7, Decimal('2775000.000000'))","(7, Decimal('2775000.000000'))",True
+metamorphic,"union bounds (9, 10)",True,True,True
+metamorphic,"order and repeat invariant (9, 11)","(34, Decimal('13135442.000000'))","(34, Decimal('13135442.000000'))",True
+metamorphic,"union bounds (9, 11)",True,True,True
+metamorphic,"order and repeat invariant (9, 12)","(24, Decimal('11217184.000000'))","(24, Decimal('11217184.000000'))",True
+metamorphic,"union bounds (9, 12)",True,True,True
+metamorphic,"order and repeat invariant (9, 13)","(6, Decimal('1744000.000000'))","(6, Decimal('1744000.000000'))",True
+metamorphic,"union bounds (9, 13)",True,True,True
+metamorphic,"order and repeat invariant (9, 14)","(6, Decimal('1625200.000000'))","(6, Decimal('1625200.000000'))",True
+metamorphic,"union bounds (9, 14)",True,True,True
+metamorphic,"order and repeat invariant (9, 15)","(5, Decimal('2037000.000000'))","(5, Decimal('2037000.000000'))",True
+metamorphic,"union bounds (9, 15)",True,True,True
+metamorphic,"order and repeat invariant (9, 16)","(5, Decimal('1031416.000000'))","(5, Decimal('1031416.000000'))",True
+metamorphic,"union bounds (9, 16)",True,True,True
+metamorphic,"order and repeat invariant (9, 17)","(4, Decimal('1052000.000000'))","(4, Decimal('1052000.000000'))",True
+metamorphic,"union bounds (9, 17)",True,True,True
+metamorphic,"order and repeat invariant (9, 18)","(10, Decimal('3067220.000000'))","(10, Decimal('3067220.000000'))",True
+metamorphic,"union bounds (9, 18)",True,True,True
+metamorphic,"order and repeat invariant (9, 19)","(29, Decimal('13421977.000000'))","(29, Decimal('13421977.000000'))",True
+metamorphic,"union bounds (9, 19)",True,True,True
+metamorphic,"order and repeat invariant (10, 11)","(38, Decimal('14958442.000000'))","(38, Decimal('14958442.000000'))",True
+metamorphic,"union bounds (10, 11)",True,True,True
+metamorphic,"order and repeat invariant (10, 12)","(28, Decimal('13040184.000000'))","(28, Decimal('13040184.000000'))",True
+metamorphic,"union bounds (10, 12)",True,True,True
+metamorphic,"order and repeat invariant (10, 13)","(10, Decimal('3567000.000000'))","(10, Decimal('3567000.000000'))",True
+metamorphic,"union bounds (10, 13)",True,True,True
+metamorphic,"order and repeat invariant (10, 14)","(10, Decimal('3448200.000000'))","(10, Decimal('3448200.000000'))",True
+metamorphic,"union bounds (10, 14)",True,True,True
+metamorphic,"order and repeat invariant (10, 15)","(8, Decimal('3147000.000000'))","(8, Decimal('3147000.000000'))",True
+metamorphic,"union bounds (10, 15)",True,True,True
+metamorphic,"order and repeat invariant (10, 16)","(9, Decimal('2854416.000000'))","(9, Decimal('2854416.000000'))",True
+metamorphic,"union bounds (10, 16)",True,True,True
+metamorphic,"order and repeat invariant (10, 17)","(8, Decimal('2875000.000000'))","(8, Decimal('2875000.000000'))",True
+metamorphic,"union bounds (10, 17)",True,True,True
+metamorphic,"order and repeat invariant (10, 18)","(14, Decimal('4890220.000000'))","(14, Decimal('4890220.000000'))",True
+metamorphic,"union bounds (10, 18)",True,True,True
+metamorphic,"order and repeat invariant (10, 19)","(32, Decimal('14531977.000000'))","(32, Decimal('14531977.000000'))",True
+metamorphic,"union bounds (10, 19)",True,True,True
+metamorphic,"order and repeat invariant (11, 12)","(54, Decimal('22666081.000000'))","(54, Decimal('22666081.000000'))",True
+metamorphic,"union bounds (11, 12)",True,True,True
+metamorphic,"order and repeat invariant (11, 13)","(35, Decimal('13727442.000000'))","(35, Decimal('13727442.000000'))",True
+metamorphic,"union bounds (11, 13)",True,True,True
+metamorphic,"order and repeat invariant (11, 14)","(36, Decimal('13708642.000000'))","(36, Decimal('13708642.000000'))",True
+metamorphic,"union bounds (11, 14)",True,True,True
+metamorphic,"order and repeat invariant (11, 15)","(34, Decimal('14020442.000000'))","(34, Decimal('14020442.000000'))",True
+metamorphic,"union bounds (11, 15)",True,True,True
+metamorphic,"order and repeat invariant (11, 16)","(35, Decimal('13114858.000000'))","(35, Decimal('13114858.000000'))",True
+metamorphic,"union bounds (11, 16)",True,True,True
+metamorphic,"order and repeat invariant (11, 17)","(33, Decimal('13035442.000000'))","(33, Decimal('13035442.000000'))",True
+metamorphic,"union bounds (11, 17)",True,True,True
+metamorphic,"order and repeat invariant (11, 18)","(41, Decimal('15250662.000000'))","(41, Decimal('15250662.000000'))",True
+metamorphic,"union bounds (11, 18)",True,True,True
+metamorphic,"order and repeat invariant (11, 19)","(57, Decimal('24670874.000000'))","(57, Decimal('24670874.000000'))",True
+metamorphic,"union bounds (11, 19)",True,True,True
+metamorphic,"order and repeat invariant (12, 13)","(26, Decimal('11296184.000000'))","(26, Decimal('11296184.000000'))",True
+metamorphic,"union bounds (12, 13)",True,True,True
+metamorphic,"order and repeat invariant (12, 14)","(26, Decimal('11177384.000000'))","(26, Decimal('11177384.000000'))",True
+metamorphic,"union bounds (12, 14)",True,True,True
+metamorphic,"order and repeat invariant (12, 15)","(25, Decimal('11604184.000000'))","(25, Decimal('11604184.000000'))",True
+metamorphic,"union bounds (12, 15)",True,True,True
+metamorphic,"order and repeat invariant (12, 16)","(26, Decimal('11296600.000000'))","(26, Decimal('11296600.000000'))",True
+metamorphic,"union bounds (12, 16)",True,True,True
+metamorphic,"order and repeat invariant (12, 17)","(25, Decimal('11317184.000000'))","(25, Decimal('11317184.000000'))",True
+metamorphic,"union bounds (12, 17)",True,True,True
+metamorphic,"order and repeat invariant (12, 18)","(31, Decimal('13332404.000000'))","(31, Decimal('13332404.000000'))",True
+metamorphic,"union bounds (12, 18)",True,True,True
+metamorphic,"order and repeat invariant (12, 19)","(45, Decimal('20508616.000000'))","(45, Decimal('20508616.000000'))",True
+metamorphic,"union bounds (12, 19)",True,True,True
+metamorphic,"order and repeat invariant (13, 14)","(7, Decimal('1604200.000000'))","(7, Decimal('1604200.000000'))",True
+metamorphic,"union bounds (13, 14)",True,True,True
+metamorphic,"order and repeat invariant (13, 15)","(6, Decimal('2629000.000000'))","(6, Decimal('2629000.000000'))",True
+metamorphic,"union bounds (13, 15)",True,True,True
+metamorphic,"order and repeat invariant (13, 16)","(7, Decimal('1723416.000000'))","(7, Decimal('1723416.000000'))",True
+metamorphic,"union bounds (13, 16)",True,True,True
+metamorphic,"order and repeat invariant (13, 17)","(5, Decimal('1644000.000000'))","(5, Decimal('1644000.000000'))",True
+metamorphic,"union bounds (13, 17)",True,True,True
+metamorphic,"order and repeat invariant (13, 18)","(13, Decimal('3859220.000000'))","(13, Decimal('3859220.000000'))",True
+metamorphic,"union bounds (13, 18)",True,True,True
+metamorphic,"order and repeat invariant (13, 19)","(30, Decimal('14013977.000000'))","(30, Decimal('14013977.000000'))",True
+metamorphic,"union bounds (13, 19)",True,True,True
+metamorphic,"order and repeat invariant (14, 15)","(7, Decimal('2610200.000000'))","(7, Decimal('2610200.000000'))",True
+metamorphic,"union bounds (14, 15)",True,True,True
+metamorphic,"order and repeat invariant (14, 16)","(7, Decimal('1604616.000000'))","(7, Decimal('1604616.000000'))",True
+metamorphic,"union bounds (14, 16)",True,True,True
+metamorphic,"order and repeat invariant (14, 17)","(6, Decimal('1625200.000000'))","(6, Decimal('1625200.000000'))",True
+metamorphic,"union bounds (14, 17)",True,True,True
+metamorphic,"order and repeat invariant (14, 18)","(13, Decimal('3740420.000000'))","(13, Decimal('3740420.000000'))",True
+metamorphic,"union bounds (14, 18)",True,True,True
+metamorphic,"order and repeat invariant (14, 19)","(31, Decimal('13995177.000000'))","(31, Decimal('13995177.000000'))",True
+metamorphic,"union bounds (14, 19)",True,True,True
+metamorphic,"order and repeat invariant (15, 16)","(6, Decimal('2016416.000000'))","(6, Decimal('2016416.000000'))",True
+metamorphic,"union bounds (15, 16)",True,True,True
+metamorphic,"order and repeat invariant (15, 17)","(4, Decimal('1937000.000000'))","(4, Decimal('1937000.000000'))",True
+metamorphic,"union bounds (15, 17)",True,True,True
+metamorphic,"order and repeat invariant (15, 18)","(12, Decimal('4152220.000000'))","(12, Decimal('4152220.000000'))",True
+metamorphic,"union bounds (15, 18)",True,True,True
+metamorphic,"order and repeat invariant (15, 19)","(28, Decimal('13593977.000000'))","(28, Decimal('13593977.000000'))",True
+metamorphic,"union bounds (15, 19)",True,True,True
+metamorphic,"order and repeat invariant (16, 17)","(5, Decimal('1031416.000000'))","(5, Decimal('1031416.000000'))",True
+metamorphic,"union bounds (16, 17)",True,True,True
+metamorphic,"order and repeat invariant (16, 18)","(12, Decimal('3146636.000000'))","(12, Decimal('3146636.000000'))",True
+metamorphic,"union bounds (16, 18)",True,True,True
+metamorphic,"order and repeat invariant (16, 19)","(30, Decimal('13401393.000000'))","(30, Decimal('13401393.000000'))",True
+metamorphic,"union bounds (16, 19)",True,True,True
+metamorphic,"order and repeat invariant (17, 18)","(11, Decimal('3167220.000000'))","(11, Decimal('3167220.000000'))",True
+metamorphic,"union bounds (17, 18)",True,True,True
+metamorphic,"order and repeat invariant (17, 19)","(27, Decimal('12895977.000000'))","(27, Decimal('12895977.000000'))",True
+metamorphic,"union bounds (17, 19)",True,True,True
+metamorphic,"order and repeat invariant (18, 19)","(36, Decimal('15537197.000000'))","(36, Decimal('15537197.000000'))",True
+metamorphic,"union bounds (18, 19)",True,True,True
+metamorphic,all categories exact total,"(160, Decimal('57423170.000000'))","(160, Decimal('57423170.000000'))",True
+aggregation,nonadditive segment sum,"(246, 97404675, 1374)","(246, 97404675, 1374)",True
+metamorphic,inclusion exclusion example,14,14,True
+contract,KPI matrix counts,"{'CONDITIONAL': 15, 'BLOCKED': 4, 'ELIGIBLE': 2}","{'CONDITIONAL': 15, 'BLOCKED': 4, 'ELIGIBLE': 2}",True
+provenance,all input bytes unchanged,True,True,True
