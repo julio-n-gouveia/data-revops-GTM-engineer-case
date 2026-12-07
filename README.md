@@ -51,3 +51,5 @@ The Bronze workflow runs the notebook with Python and DuckDB on a GitHub-hosted 
 [03.3 — Qualidade de Call Data: caderno de testes e resultados](docs/quality_calls/README.md) · [Notebook executado](notebooks/executed/03_3_quality_calls.executed.ipynb)
 
 [03.4 — Qualidade temporal das oportunidades: caderno de testes e resultados](docs/quality_temporal/README.md) · [Notebook executado](notebooks/executed/03_4_quality_temporal.executed.ipynb)
+
+[03.5 — Qualidade de Channel Activity: caderno de testes e resultados](docs/quality_channels/README.md) · [Notebook executado](notebooks/executed/03_5_quality_channels.executed.ipynb)
