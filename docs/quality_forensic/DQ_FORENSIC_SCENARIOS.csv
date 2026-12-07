@@ -1,0 +1,4 @@
+scenario,won_ids,lost_ids,ambiguous_ids,evaluation_ids,resolved_closed_ids,diagnostic_win_rate,diagnostic_won_annual_value
+Conflitos separados,36,101,5,18,137,0.26277372262773724,15989661.0
+Todos os conflitos Won,41,101,0,18,142,0.2887323943661972,16964328.0
+Todos os conflitos Lost,36,106,0,18,142,0.2535211267605634,15989661.0
