@@ -63,3 +63,6 @@ The Bronze workflow runs the notebook with Python and DuckDB on a GitHub-hosted 
 
 ## Quality Gate de saída
 [05 — Auditoria independente da Silver](docs/silver_exit_gate/README.md) · [Notebook executado](notebooks/executed/05_silver_exit_gate.executed.ipynb) · [Handoff](docs/silver_exit_gate/SILVER_HANDOFF.md)
+
+## Modelagem dimensional
+[06 — Desenho lógico e Bus Matrix](docs/dimensional_model/README.md) (proposta; sem Gold materializada).
