@@ -57,3 +57,6 @@ The Bronze workflow runs the notebook with Python and DuckDB on a GitHub-hosted 
 [03.6 — Completude condicional e identidade residual: caderno de testes e resultados](docs/quality_conditional/README.md) · [Notebook executado](notebooks/executed/03_6_quality_conditional.executed.ipynb)
 
 [03.7 — Quality Gate: políticas, evidências e elegibilidade por KPI](docs/quality_gate/README.md) · [Notebook executado](notebooks/executed/03_7_quality_gate.executed.ipynb)
+
+## Silver
+[04 — Construção e validação técnica](docs/silver/README.md) · [Notebook executado](notebooks/executed/04_silver.executed.ipynb) · [Parquet e manifest](data/silver/) · [Testes](docs/silver/SILVER_VALIDATION.csv)
