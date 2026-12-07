@@ -1,0 +1,1482 @@
+test,actual,expected,passed
+source hash,42d4124869885eb2cafee69b2ef0340d1de4a627b4ea90078da6a0130cb2cede,42d4124869885eb2cafee69b2ef0340d1de4a627b4ea90078da6a0130cb2cede,True
+gold.dim_account hash,d400dc9c4226107bc19b845ace436654d06481fcb517fb672ee4f460a41d1dce,d400dc9c4226107bc19b845ace436654d06481fcb517fb672ee4f460a41d1dce,True
+gold.dim_account rows,83,83,True
+gold.dim_category hash,426d210f503c3aa9c8fc84a8ed2878882934891ad8b5057ad84ff871d928a7cd,426d210f503c3aa9c8fc84a8ed2878882934891ad8b5057ad84ff871d928a7cd,True
+gold.dim_category rows,19,19,True
+gold.dim_channel hash,499bbf0f84adda5174a530c2ed826d987b87e12dd6648f2441ff5aef3a27da01,499bbf0f84adda5174a530c2ed826d987b87e12dd6648f2441ff5aef3a27da01,True
+gold.dim_channel rows,7,7,True
+gold.dim_date hash,e575715cc8badb8e1a99a02514cce5e5d5880d619672426a80395b2fb8e6086f,e575715cc8badb8e1a99a02514cce5e5d5880d619672426a80395b2fb8e6086f,True
+gold.dim_date rows,1095,1095,True
+gold.dim_owner hash,1a7318deba8386fdd4a80463b958c9ae5f3f859a5286a19d09a7d3e53cd6ffbe,1a7318deba8386fdd4a80463b958c9ae5f3f859a5286a19d09a7d3e53cd6ffbe,True
+gold.dim_owner rows,30,30,True
+gold.dim_quarter hash,a5395e480aff6f51a2b288e140f39c54c04f90ed0c06d768ec4f87af41ae45b3,a5395e480aff6f51a2b288e140f39c54c04f90ed0c06d768ec4f87af41ae45b3,True
+gold.dim_quarter rows,5,5,True
+gold.dim_status hash,300d9aca5ecf68b60c041f324afa998eb401cae89f691cd8a8cdca76b46ccfe6,300d9aca5ecf68b60c041f324afa998eb401cae89f691cd8a8cdca76b46ccfe6,True
+gold.dim_status rows,4,4,True
+gold.dim_team hash,3b873d328fd6f7dfe57afe083d771448ae119717313386334109a273f8a4719e,3b873d328fd6f7dfe57afe083d771448ae119717313386334109a273f8a4719e,True
+gold.dim_team rows,5,5,True
+gold.bridge_opportunity_category hash,2b866244afdb0908d5fc5f08f4bdf92a9711509d253455a3c90cfc1d98c4fa98,2b866244afdb0908d5fc5f08f4bdf92a9711509d253455a3c90cfc1d98c4fa98,True
+gold.bridge_opportunity_category rows,246,246,True
+gold.fact_call hash,bab65c6e45eba30a6f908ead24967e2ae0ff3c236ca36fd71d07b50c2b2297bc,bab65c6e45eba30a6f908ead24967e2ae0ff3c236ca36fd71d07b50c2b2297bc,True
+gold.fact_call rows,499,499,True
+gold.fact_channel_activity hash,9e1589f97068bf970f74b9a6dece70b4609a0977f4d89c74449e0980076f9d30,9e1589f97068bf970f74b9a6dece70b4609a0977f4d89c74449e0980076f9d30,True
+gold.fact_channel_activity rows,35,35,True
+gold.fact_opportunity hash,4afddcc51dd3bed612123dd73735fe2a1f1cfcf5e3a9745f9949d12781d92fcb,4afddcc51dd3bed612123dd73735fe2a1f1cfcf5e3a9745f9949d12781d92fcb,True
+gold.fact_opportunity rows,160,160,True
+call_data hash,eb67acce24bf4af8e9476113fd8357236b4b53cf1962deec028adaf349cb38f6,eb67acce24bf4af8e9476113fd8357236b4b53cf1962deec028adaf349cb38f6,True
+call_data rows,867,867,True
+call_exceptions hash,0496d398c3fb7bce6efa43cd73d6b290dbeb8dca2d78437c6d0205885b327287,0496d398c3fb7bce6efa43cd73d6b290dbeb8dca2d78437c6d0205885b327287,True
+call_exceptions rows,368,368,True
+channel_activity hash,c794e94968bead0844f992d4bdef0710a93f92d893a038ac7b6299078de203d7,c794e94968bead0844f992d4bdef0710a93f92d893a038ac7b6299078de203d7,True
+channel_activity rows,35,35,True
+opportunity hash,835e9ba368ccd8306ad5d0e99e1a742c116381b6637f70cff07c8c091502567c,835e9ba368ccd8306ad5d0e99e1a742c116381b6637f70cff07c8c091502567c,True
+opportunity rows,160,160,True
+opportunity_category hash,aaf819cce952dea72a21e3fba892594afc7aeb03fc8cf0b3531289975fe0410f,aaf819cce952dea72a21e3fba892594afc7aeb03fc8cf0b3531289975fe0410f,True
+opportunity_category rows,246,246,True
+opportunity_detail hash,fdc21e42bf5fbb810d97d7af4da0643ea91e6922e602a30b704cea8743467fc4,fdc21e42bf5fbb810d97d7af4da0643ea91e6922e602a30b704cea8743467fc4,True
+opportunity_detail rows,253,253,True
+account_tracker row count,83,83,True
+account_tracker unique labels,83,83,True
+account_tracker SplitPay Financial opportunities,2,2,True
+account_tracker SplitPay Financial won_opportunities,0,0,True
+account_tracker SplitPay Financial lost_opportunities,2,2,True
+account_tracker SplitPay Financial live_evaluations,0,0,True
+account_tracker SplitPay Financial ambiguous_opportunities,0,0,True
+account_tracker SplitPay Financial annual_deal_value,1380000.000000,1380000.000000,True
+account_tracker SplitPay Financial won_deal_value,0.000000,0,True
+account_tracker SplitPay Financial evaluation_pipeline,0.000000,0,True
+account_tracker SplitPay Financial ambiguous_value,0.000000,0,True
+account_tracker SplitPay Financial calls6,2,2,True
+account_tracker SplitPay Financial calls12,4,4,True
+account_tracker Measurelane Group opportunities,2,2,True
+account_tracker Measurelane Group won_opportunities,1,1,True
+account_tracker Measurelane Group lost_opportunities,1,1,True
+account_tracker Measurelane Group live_evaluations,0,0,True
+account_tracker Measurelane Group ambiguous_opportunities,0,0,True
+account_tracker Measurelane Group annual_deal_value,2090000.000000,2090000.000000,True
+account_tracker Measurelane Group won_deal_value,1045000.000000,1045000.000000,True
+account_tracker Measurelane Group evaluation_pipeline,0.000000,0,True
+account_tracker Measurelane Group ambiguous_value,0.000000,0,True
+account_tracker Measurelane Group calls6,2,2,True
+account_tracker Measurelane Group calls12,4,4,True
+account_tracker ShopStream Technologies opportunities,4,4,True
+account_tracker ShopStream Technologies won_opportunities,0,0,True
+account_tracker ShopStream Technologies lost_opportunities,4,4,True
+account_tracker ShopStream Technologies live_evaluations,0,0,True
+account_tracker ShopStream Technologies ambiguous_opportunities,0,0,True
+account_tracker ShopStream Technologies annual_deal_value,3100000.000000,3100000.000000,True
+account_tracker ShopStream Technologies won_deal_value,0.000000,0,True
+account_tracker ShopStream Technologies evaluation_pipeline,0.000000,0,True
+account_tracker ShopStream Technologies ambiguous_value,0.000000,0,True
+account_tracker ShopStream Technologies calls6,3,3,True
+account_tracker ShopStream Technologies calls12,4,4,True
+account_tracker CloudTally Labs opportunities,3,3,True
+account_tracker CloudTally Labs won_opportunities,0,0,True
+account_tracker CloudTally Labs lost_opportunities,3,3,True
+account_tracker CloudTally Labs live_evaluations,0,0,True
+account_tracker CloudTally Labs ambiguous_opportunities,0,0,True
+account_tracker CloudTally Labs annual_deal_value,2203635.000000,2203635.000000,True
+account_tracker CloudTally Labs won_deal_value,0.000000,0,True
+account_tracker CloudTally Labs evaluation_pipeline,0.000000,0,True
+account_tracker CloudTally Labs ambiguous_value,0.000000,0,True
+account_tracker CloudTally Labs calls6,3,3,True
+account_tracker CloudTally Labs calls12,6,6,True
+account_tracker Cartwheel Commerce opportunities,2,2,True
+account_tracker Cartwheel Commerce won_opportunities,0,0,True
+account_tracker Cartwheel Commerce lost_opportunities,2,2,True
+account_tracker Cartwheel Commerce live_evaluations,0,0,True
+account_tracker Cartwheel Commerce ambiguous_opportunities,0,0,True
+account_tracker Cartwheel Commerce annual_deal_value,400000.000000,400000.000000,True
+account_tracker Cartwheel Commerce won_deal_value,0.000000,0,True
+account_tracker Cartwheel Commerce evaluation_pipeline,0.000000,0,True
+account_tracker Cartwheel Commerce ambiguous_value,0.000000,0,True
+account_tracker Cartwheel Commerce calls6,5,5,True
+account_tracker Cartwheel Commerce calls12,8,8,True
+account_tracker BasketIQ Software opportunities,1,1,True
+account_tracker BasketIQ Software won_opportunities,0,0,True
+account_tracker BasketIQ Software lost_opportunities,1,1,True
+account_tracker BasketIQ Software live_evaluations,0,0,True
+account_tracker BasketIQ Software ambiguous_opportunities,0,0,True
+account_tracker BasketIQ Software annual_deal_value,446004.000000,446004.000000,True
+account_tracker BasketIQ Software won_deal_value,0.000000,0,True
+account_tracker BasketIQ Software evaluation_pipeline,0.000000,0,True
+account_tracker BasketIQ Software ambiguous_value,0.000000,0,True
+account_tracker BasketIQ Software calls6,3,3,True
+account_tracker BasketIQ Software calls12,5,5,True
+account_tracker PlatformPulse Labs opportunities,2,2,True
+account_tracker PlatformPulse Labs won_opportunities,0,0,True
+account_tracker PlatformPulse Labs lost_opportunities,2,2,True
+account_tracker PlatformPulse Labs live_evaluations,0,0,True
+account_tracker PlatformPulse Labs ambiguous_opportunities,0,0,True
+account_tracker PlatformPulse Labs annual_deal_value,1024000.000000,1024000.000000,True
+account_tracker PlatformPulse Labs won_deal_value,0.000000,0,True
+account_tracker PlatformPulse Labs evaluation_pipeline,0.000000,0,True
+account_tracker PlatformPulse Labs ambiguous_value,0.000000,0,True
+account_tracker PlatformPulse Labs calls6,3,3,True
+account_tracker PlatformPulse Labs calls12,7,7,True
+account_tracker DashKitchen Labs opportunities,2,2,True
+account_tracker DashKitchen Labs won_opportunities,0,0,True
+account_tracker DashKitchen Labs lost_opportunities,2,2,True
+account_tracker DashKitchen Labs live_evaluations,0,0,True
+account_tracker DashKitchen Labs ambiguous_opportunities,0,0,True
+account_tracker DashKitchen Labs annual_deal_value,910000.000000,910000.000000,True
+account_tracker DashKitchen Labs won_deal_value,0.000000,0,True
+account_tracker DashKitchen Labs evaluation_pipeline,0.000000,0,True
+account_tracker DashKitchen Labs ambiguous_value,0.000000,0,True
+account_tracker DashKitchen Labs calls6,4,4,True
+account_tracker DashKitchen Labs calls12,6,6,True
+account_tracker SpendGrid Software opportunities,2,2,True
+account_tracker SpendGrid Software won_opportunities,0,0,True
+account_tracker SpendGrid Software lost_opportunities,2,2,True
+account_tracker SpendGrid Software live_evaluations,0,0,True
+account_tracker SpendGrid Software ambiguous_opportunities,0,0,True
+account_tracker SpendGrid Software annual_deal_value,52334.000000,52334.000000,True
+account_tracker SpendGrid Software won_deal_value,0.000000,0,True
+account_tracker SpendGrid Software evaluation_pipeline,0.000000,0,True
+account_tracker SpendGrid Software ambiguous_value,0.000000,0,True
+account_tracker SpendGrid Software calls6,3,3,True
+account_tracker SpendGrid Software calls12,5,5,True
+account_tracker InstallMint Lending opportunities,2,2,True
+account_tracker InstallMint Lending won_opportunities,0,0,True
+account_tracker InstallMint Lending lost_opportunities,2,2,True
+account_tracker InstallMint Lending live_evaluations,0,0,True
+account_tracker InstallMint Lending ambiguous_opportunities,0,0,True
+account_tracker InstallMint Lending annual_deal_value,264342.000000,264342.000000,True
+account_tracker InstallMint Lending won_deal_value,0.000000,0,True
+account_tracker InstallMint Lending evaluation_pipeline,0.000000,0,True
+account_tracker InstallMint Lending ambiguous_value,0.000000,0,True
+account_tracker InstallMint Lending calls6,2,2,True
+account_tracker InstallMint Lending calls12,9,9,True
+account_tracker OpsLedger Technologies opportunities,1,1,True
+account_tracker OpsLedger Technologies won_opportunities,0,0,True
+account_tracker OpsLedger Technologies lost_opportunities,1,1,True
+account_tracker OpsLedger Technologies live_evaluations,0,0,True
+account_tracker OpsLedger Technologies ambiguous_opportunities,0,0,True
+account_tracker OpsLedger Technologies annual_deal_value,30000.000000,30000.000000,True
+account_tracker OpsLedger Technologies won_deal_value,0.000000,0,True
+account_tracker OpsLedger Technologies evaluation_pipeline,0.000000,0,True
+account_tracker OpsLedger Technologies ambiguous_value,0.000000,0,True
+account_tracker OpsLedger Technologies calls6,3,3,True
+account_tracker OpsLedger Technologies calls12,7,7,True
+account_tracker Pinefield Software opportunities,1,1,True
+account_tracker Pinefield Software won_opportunities,0,0,True
+account_tracker Pinefield Software lost_opportunities,1,1,True
+account_tracker Pinefield Software live_evaluations,0,0,True
+account_tracker Pinefield Software ambiguous_opportunities,0,0,True
+account_tracker Pinefield Software annual_deal_value,65000.000000,65000.000000,True
+account_tracker Pinefield Software won_deal_value,0.000000,0,True
+account_tracker Pinefield Software evaluation_pipeline,0.000000,0,True
+account_tracker Pinefield Software ambiguous_value,0.000000,0,True
+account_tracker Pinefield Software calls6,2,2,True
+account_tracker Pinefield Software calls12,7,7,True
+account_tracker TallyStack Systems opportunities,3,3,True
+account_tracker TallyStack Systems won_opportunities,1,1,True
+account_tracker TallyStack Systems lost_opportunities,1,1,True
+account_tracker TallyStack Systems live_evaluations,0,0,True
+account_tracker TallyStack Systems ambiguous_opportunities,1,1,True
+account_tracker TallyStack Systems annual_deal_value,465000.000000,465000.000000,True
+account_tracker TallyStack Systems won_deal_value,155000.000000,155000.000000,True
+account_tracker TallyStack Systems evaluation_pipeline,0.000000,0,True
+account_tracker TallyStack Systems ambiguous_value,155000.000000,155000.000000,True
+account_tracker TallyStack Systems calls6,2,2,True
+account_tracker TallyStack Systems calls12,5,5,True
+account_tracker InfraTrack Systems opportunities,1,1,True
+account_tracker InfraTrack Systems won_opportunities,0,0,True
+account_tracker InfraTrack Systems lost_opportunities,1,1,True
+account_tracker InfraTrack Systems live_evaluations,0,0,True
+account_tracker InfraTrack Systems ambiguous_opportunities,0,0,True
+account_tracker InfraTrack Systems annual_deal_value,83548.000000,83548.000000,True
+account_tracker InfraTrack Systems won_deal_value,0.000000,0,True
+account_tracker InfraTrack Systems evaluation_pipeline,0.000000,0,True
+account_tracker InfraTrack Systems ambiguous_value,0.000000,0,True
+account_tracker InfraTrack Systems calls6,3,3,True
+account_tracker InfraTrack Systems calls12,5,5,True
+account_tracker Insightly Commerce opportunities,1,1,True
+account_tracker Insightly Commerce won_opportunities,0,0,True
+account_tracker Insightly Commerce lost_opportunities,1,1,True
+account_tracker Insightly Commerce live_evaluations,0,0,True
+account_tracker Insightly Commerce ambiguous_opportunities,0,0,True
+account_tracker Insightly Commerce annual_deal_value,200000.000000,200000.000000,True
+account_tracker Insightly Commerce won_deal_value,0.000000,0,True
+account_tracker Insightly Commerce evaluation_pipeline,0.000000,0,True
+account_tracker Insightly Commerce ambiguous_value,0.000000,0,True
+account_tracker Insightly Commerce calls6,3,3,True
+account_tracker Insightly Commerce calls12,5,5,True
+account_tracker CloudLedger Technologies opportunities,2,2,True
+account_tracker CloudLedger Technologies won_opportunities,1,1,True
+account_tracker CloudLedger Technologies lost_opportunities,0,0,True
+account_tracker CloudLedger Technologies live_evaluations,1,1,True
+account_tracker CloudLedger Technologies ambiguous_opportunities,0,0,True
+account_tracker CloudLedger Technologies annual_deal_value,330000.000000,330000.000000,True
+account_tracker CloudLedger Technologies won_deal_value,305000.000000,305000.000000,True
+account_tracker CloudLedger Technologies evaluation_pipeline,25000.000000,25000.000000,True
+account_tracker CloudLedger Technologies ambiguous_value,0.000000,0,True
+account_tracker CloudLedger Technologies calls6,2,2,True
+account_tracker CloudLedger Technologies calls12,8,8,True
+account_tracker AisleWorks Retail Systems opportunities,1,1,True
+account_tracker AisleWorks Retail Systems won_opportunities,0,0,True
+account_tracker AisleWorks Retail Systems lost_opportunities,0,0,True
+account_tracker AisleWorks Retail Systems live_evaluations,1,1,True
+account_tracker AisleWorks Retail Systems ambiguous_opportunities,0,0,True
+account_tracker AisleWorks Retail Systems annual_deal_value,15000.000000,15000.000000,True
+account_tracker AisleWorks Retail Systems won_deal_value,0.000000,0,True
+account_tracker AisleWorks Retail Systems evaluation_pipeline,15000.000000,15000.000000,True
+account_tracker AisleWorks Retail Systems ambiguous_value,0.000000,0,True
+account_tracker AisleWorks Retail Systems calls6,1,1,True
+account_tracker AisleWorks Retail Systems calls12,8,8,True
+account_tracker Broadside Analytics opportunities,1,1,True
+account_tracker Broadside Analytics won_opportunities,0,0,True
+account_tracker Broadside Analytics lost_opportunities,0,0,True
+account_tracker Broadside Analytics live_evaluations,1,1,True
+account_tracker Broadside Analytics ambiguous_opportunities,0,0,True
+account_tracker Broadside Analytics annual_deal_value,100000.000000,100000.000000,True
+account_tracker Broadside Analytics won_deal_value,0.000000,0,True
+account_tracker Broadside Analytics evaluation_pipeline,100000.000000,100000.000000,True
+account_tracker Broadside Analytics ambiguous_value,0.000000,0,True
+account_tracker Broadside Analytics calls6,4,4,True
+account_tracker Broadside Analytics calls12,8,8,True
+account_tracker Fathomline Data opportunities,1,1,True
+account_tracker Fathomline Data won_opportunities,0,0,True
+account_tracker Fathomline Data lost_opportunities,0,0,True
+account_tracker Fathomline Data live_evaluations,1,1,True
+account_tracker Fathomline Data ambiguous_opportunities,0,0,True
+account_tracker Fathomline Data annual_deal_value,85000.000000,85000.000000,True
+account_tracker Fathomline Data won_deal_value,0.000000,0,True
+account_tracker Fathomline Data evaluation_pipeline,85000.000000,85000.000000,True
+account_tracker Fathomline Data ambiguous_value,0.000000,0,True
+account_tracker Fathomline Data calls6,4,4,True
+account_tracker Fathomline Data calls12,8,8,True
+account_tracker VoyageIQ Software opportunities,3,3,True
+account_tracker VoyageIQ Software won_opportunities,3,3,True
+account_tracker VoyageIQ Software lost_opportunities,0,0,True
+account_tracker VoyageIQ Software live_evaluations,0,0,True
+account_tracker VoyageIQ Software ambiguous_opportunities,0,0,True
+account_tracker VoyageIQ Software annual_deal_value,1245024.000000,1245024.000000,True
+account_tracker VoyageIQ Software won_deal_value,1245024.000000,1245024.000000,True
+account_tracker VoyageIQ Software evaluation_pipeline,0.000000,0,True
+account_tracker VoyageIQ Software ambiguous_value,0.000000,0,True
+account_tracker VoyageIQ Software calls6,4,4,True
+account_tracker VoyageIQ Software calls12,8,8,True
+account_tracker MakerStall Commerce opportunities,1,1,True
+account_tracker MakerStall Commerce won_opportunities,1,1,True
+account_tracker MakerStall Commerce lost_opportunities,0,0,True
+account_tracker MakerStall Commerce live_evaluations,0,0,True
+account_tracker MakerStall Commerce ambiguous_opportunities,0,0,True
+account_tracker MakerStall Commerce annual_deal_value,63000.000000,63000.000000,True
+account_tracker MakerStall Commerce won_deal_value,63000.000000,63000.000000,True
+account_tracker MakerStall Commerce evaluation_pipeline,0.000000,0,True
+account_tracker MakerStall Commerce ambiguous_value,0.000000,0,True
+account_tracker MakerStall Commerce calls6,4,4,True
+account_tracker MakerStall Commerce calls12,7,7,True
+account_tracker CloudQuanta Systems opportunities,1,1,True
+account_tracker CloudQuanta Systems won_opportunities,1,1,True
+account_tracker CloudQuanta Systems lost_opportunities,0,0,True
+account_tracker CloudQuanta Systems live_evaluations,0,0,True
+account_tracker CloudQuanta Systems ambiguous_opportunities,0,0,True
+account_tracker CloudQuanta Systems annual_deal_value,380000.000000,380000.000000,True
+account_tracker CloudQuanta Systems won_deal_value,380000.000000,380000.000000,True
+account_tracker CloudQuanta Systems evaluation_pipeline,0.000000,0,True
+account_tracker CloudQuanta Systems ambiguous_value,0.000000,0,True
+account_tracker CloudQuanta Systems calls6,2,2,True
+account_tracker CloudQuanta Systems calls12,5,5,True
+account_tracker Signalwood Data opportunities,1,1,True
+account_tracker Signalwood Data won_opportunities,1,1,True
+account_tracker Signalwood Data lost_opportunities,0,0,True
+account_tracker Signalwood Data live_evaluations,0,0,True
+account_tracker Signalwood Data ambiguous_opportunities,0,0,True
+account_tracker Signalwood Data annual_deal_value,253500.000000,253500.000000,True
+account_tracker Signalwood Data won_deal_value,253500.000000,253500.000000,True
+account_tracker Signalwood Data evaluation_pipeline,0.000000,0,True
+account_tracker Signalwood Data ambiguous_value,0.000000,0,True
+account_tracker Signalwood Data calls6,4,4,True
+account_tracker Signalwood Data calls12,6,6,True
+account_tracker Quantale Group opportunities,1,1,True
+account_tracker Quantale Group won_opportunities,1,1,True
+account_tracker Quantale Group lost_opportunities,0,0,True
+account_tracker Quantale Group live_evaluations,0,0,True
+account_tracker Quantale Group ambiguous_opportunities,0,0,True
+account_tracker Quantale Group annual_deal_value,510000.000000,510000.000000,True
+account_tracker Quantale Group won_deal_value,510000.000000,510000.000000,True
+account_tracker Quantale Group evaluation_pipeline,0.000000,0,True
+account_tracker Quantale Group ambiguous_value,0.000000,0,True
+account_tracker Quantale Group calls6,4,4,True
+account_tracker Quantale Group calls12,8,8,True
+account_tracker CloudHarbor Systems opportunities,1,1,True
+account_tracker CloudHarbor Systems won_opportunities,1,1,True
+account_tracker CloudHarbor Systems lost_opportunities,0,0,True
+account_tracker CloudHarbor Systems live_evaluations,0,0,True
+account_tracker CloudHarbor Systems ambiguous_opportunities,0,0,True
+account_tracker CloudHarbor Systems annual_deal_value,73500.000000,73500.000000,True
+account_tracker CloudHarbor Systems won_deal_value,73500.000000,73500.000000,True
+account_tracker CloudHarbor Systems evaluation_pipeline,0.000000,0,True
+account_tracker CloudHarbor Systems ambiguous_value,0.000000,0,True
+account_tracker CloudHarbor Systems calls6,3,3,True
+account_tracker CloudHarbor Systems calls12,6,6,True
+account_tracker Vantiv IT Systems opportunities,1,1,True
+account_tracker Vantiv IT Systems won_opportunities,1,1,True
+account_tracker Vantiv IT Systems lost_opportunities,0,0,True
+account_tracker Vantiv IT Systems live_evaluations,0,0,True
+account_tracker Vantiv IT Systems ambiguous_opportunities,0,0,True
+account_tracker Vantiv IT Systems annual_deal_value,190000.000000,190000.000000,True
+account_tracker Vantiv IT Systems won_deal_value,190000.000000,190000.000000,True
+account_tracker Vantiv IT Systems evaluation_pipeline,0.000000,0,True
+account_tracker Vantiv IT Systems ambiguous_value,0.000000,0,True
+account_tracker Vantiv IT Systems calls6,1,1,True
+account_tracker Vantiv IT Systems calls12,5,5,True
+account_tracker StaySignal Systems opportunities,4,4,True
+account_tracker StaySignal Systems won_opportunities,0,0,True
+account_tracker StaySignal Systems lost_opportunities,4,4,True
+account_tracker StaySignal Systems live_evaluations,0,0,True
+account_tracker StaySignal Systems ambiguous_opportunities,0,0,True
+account_tracker StaySignal Systems annual_deal_value,2298404.000000,2298404.000000,True
+account_tracker StaySignal Systems won_deal_value,0.000000,0,True
+account_tracker StaySignal Systems evaluation_pipeline,0.000000,0,True
+account_tracker StaySignal Systems ambiguous_value,0.000000,0,True
+account_tracker StaySignal Systems calls6,1,1,True
+account_tracker StaySignal Systems calls12,5,5,True
+account_tracker MeterPoint Software opportunities,2,2,True
+account_tracker MeterPoint Software won_opportunities,0,0,True
+account_tracker MeterPoint Software lost_opportunities,1,1,True
+account_tracker MeterPoint Software live_evaluations,1,1,True
+account_tracker MeterPoint Software ambiguous_opportunities,0,0,True
+account_tracker MeterPoint Software annual_deal_value,49996.000000,49996.000000,True
+account_tracker MeterPoint Software won_deal_value,0.000000,0,True
+account_tracker MeterPoint Software evaluation_pipeline,24996.000000,24996.000000,True
+account_tracker MeterPoint Software ambiguous_value,0.000000,0,True
+account_tracker MeterPoint Software calls6,4,4,True
+account_tracker MeterPoint Software calls12,9,9,True
+account_tracker Parcelmint Commerce opportunities,3,3,True
+account_tracker Parcelmint Commerce won_opportunities,0,0,True
+account_tracker Parcelmint Commerce lost_opportunities,3,3,True
+account_tracker Parcelmint Commerce live_evaluations,0,0,True
+account_tracker Parcelmint Commerce ambiguous_opportunities,0,0,True
+account_tracker Parcelmint Commerce annual_deal_value,1524000.000000,1524000.000000,True
+account_tracker Parcelmint Commerce won_deal_value,0.000000,0,True
+account_tracker Parcelmint Commerce evaluation_pipeline,0.000000,0,True
+account_tracker Parcelmint Commerce ambiguous_value,0.000000,0,True
+account_tracker Parcelmint Commerce calls6,3,3,True
+account_tracker Parcelmint Commerce calls12,6,6,True
+account_tracker OrderLoop Systems opportunities,2,2,True
+account_tracker OrderLoop Systems won_opportunities,0,0,True
+account_tracker OrderLoop Systems lost_opportunities,2,2,True
+account_tracker OrderLoop Systems live_evaluations,0,0,True
+account_tracker OrderLoop Systems ambiguous_opportunities,0,0,True
+account_tracker OrderLoop Systems annual_deal_value,390000.000000,390000.000000,True
+account_tracker OrderLoop Systems won_deal_value,0.000000,0,True
+account_tracker OrderLoop Systems evaluation_pipeline,0.000000,0,True
+account_tracker OrderLoop Systems ambiguous_value,0.000000,0,True
+account_tracker OrderLoop Systems calls6,1,1,True
+account_tracker OrderLoop Systems calls12,6,6,True
+account_tracker Signal Foundry opportunities,2,2,True
+account_tracker Signal Foundry won_opportunities,0,0,True
+account_tracker Signal Foundry lost_opportunities,1,1,True
+account_tracker Signal Foundry live_evaluations,1,1,True
+account_tracker Signal Foundry ambiguous_opportunities,0,0,True
+account_tracker Signal Foundry annual_deal_value,310000.000000,310000.000000,True
+account_tracker Signal Foundry won_deal_value,0.000000,0,True
+account_tracker Signal Foundry evaluation_pipeline,60000.000000,60000.000000,True
+account_tracker Signal Foundry ambiguous_value,0.000000,0,True
+account_tracker Signal Foundry calls6,3,3,True
+account_tracker Signal Foundry calls12,8,8,True
+account_tracker Panorama Data Group opportunities,3,3,True
+account_tracker Panorama Data Group won_opportunities,2,2,True
+account_tracker Panorama Data Group lost_opportunities,1,1,True
+account_tracker Panorama Data Group live_evaluations,0,0,True
+account_tracker Panorama Data Group ambiguous_opportunities,0,0,True
+account_tracker Panorama Data Group annual_deal_value,3566700.000000,3566700.000000,True
+account_tracker Panorama Data Group won_deal_value,2377800.000000,2377800.000000,True
+account_tracker Panorama Data Group evaluation_pipeline,0.000000,0,True
+account_tracker Panorama Data Group ambiguous_value,0.000000,0,True
+account_tracker Panorama Data Group calls6,2,2,True
+account_tracker Panorama Data Group calls12,6,6,True
+account_tracker InfraSpend Analytics opportunities,2,2,True
+account_tracker InfraSpend Analytics won_opportunities,1,1,True
+account_tracker InfraSpend Analytics lost_opportunities,1,1,True
+account_tracker InfraSpend Analytics live_evaluations,0,0,True
+account_tracker InfraSpend Analytics ambiguous_opportunities,0,0,True
+account_tracker InfraSpend Analytics annual_deal_value,434000.000000,434000.000000,True
+account_tracker InfraSpend Analytics won_deal_value,217000.000000,217000.000000,True
+account_tracker InfraSpend Analytics evaluation_pipeline,0.000000,0,True
+account_tracker InfraSpend Analytics ambiguous_value,0.000000,0,True
+account_tracker InfraSpend Analytics calls6,0,0,True
+account_tracker InfraSpend Analytics calls12,4,4,True
+account_tracker TableTap Systems opportunities,4,4,True
+account_tracker TableTap Systems won_opportunities,1,1,True
+account_tracker TableTap Systems lost_opportunities,3,3,True
+account_tracker TableTap Systems live_evaluations,0,0,True
+account_tracker TableTap Systems ambiguous_opportunities,0,0,True
+account_tracker TableTap Systems annual_deal_value,580800.000000,580800.000000,True
+account_tracker TableTap Systems won_deal_value,145200.000000,145200.000000,True
+account_tracker TableTap Systems evaluation_pipeline,0.000000,0,True
+account_tracker TableTap Systems ambiguous_value,0.000000,0,True
+account_tracker TableTap Systems calls6,2,2,True
+account_tracker TableTap Systems calls12,5,5,True
+account_tracker CapacityHub Software opportunities,2,2,True
+account_tracker CapacityHub Software won_opportunities,1,1,True
+account_tracker CapacityHub Software lost_opportunities,1,1,True
+account_tracker CapacityHub Software live_evaluations,0,0,True
+account_tracker CapacityHub Software ambiguous_opportunities,0,0,True
+account_tracker CapacityHub Software annual_deal_value,70000.000000,70000.000000,True
+account_tracker CapacityHub Software won_deal_value,35000.000000,35000.000000,True
+account_tracker CapacityHub Software evaluation_pipeline,0.000000,0,True
+account_tracker CapacityHub Software ambiguous_value,0.000000,0,True
+account_tracker CapacityHub Software calls6,3,3,True
+account_tracker CapacityHub Software calls12,5,5,True
+account_tracker ArchipelCommerce opportunities,1,1,True
+account_tracker ArchipelCommerce won_opportunities,0,0,True
+account_tracker ArchipelCommerce lost_opportunities,1,1,True
+account_tracker ArchipelCommerce live_evaluations,0,0,True
+account_tracker ArchipelCommerce ambiguous_opportunities,0,0,True
+account_tracker ArchipelCommerce annual_deal_value,171000.000000,171000.000000,True
+account_tracker ArchipelCommerce won_deal_value,0.000000,0,True
+account_tracker ArchipelCommerce evaluation_pipeline,0.000000,0,True
+account_tracker ArchipelCommerce ambiguous_value,0.000000,0,True
+account_tracker ArchipelCommerce calls6,3,3,True
+account_tracker ArchipelCommerce calls12,4,4,True
+account_tracker Seamline Data opportunities,1,1,True
+account_tracker Seamline Data won_opportunities,0,0,True
+account_tracker Seamline Data lost_opportunities,0,0,True
+account_tracker Seamline Data live_evaluations,1,1,True
+account_tracker Seamline Data ambiguous_opportunities,0,0,True
+account_tracker Seamline Data annual_deal_value,60000.000000,60000.000000,True
+account_tracker Seamline Data won_deal_value,0.000000,0,True
+account_tracker Seamline Data evaluation_pipeline,60000.000000,60000.000000,True
+account_tracker Seamline Data ambiguous_value,0.000000,0,True
+account_tracker Seamline Data calls6,2,2,True
+account_tracker Seamline Data calls12,5,5,True
+account_tracker Harborview Technologies opportunities,1,1,True
+account_tracker Harborview Technologies won_opportunities,0,0,True
+account_tracker Harborview Technologies lost_opportunities,0,0,True
+account_tracker Harborview Technologies live_evaluations,1,1,True
+account_tracker Harborview Technologies ambiguous_opportunities,0,0,True
+account_tracker Harborview Technologies annual_deal_value,56512.000000,56512.000000,True
+account_tracker Harborview Technologies won_deal_value,0.000000,0,True
+account_tracker Harborview Technologies evaluation_pipeline,56512.000000,56512.000000,True
+account_tracker Harborview Technologies ambiguous_value,0.000000,0,True
+account_tracker Harborview Technologies calls6,3,3,True
+account_tracker Harborview Technologies calls12,6,6,True
+account_tracker CoreSpend Technologies opportunities,4,4,True
+account_tracker CoreSpend Technologies won_opportunities,4,4,True
+account_tracker CoreSpend Technologies lost_opportunities,0,0,True
+account_tracker CoreSpend Technologies live_evaluations,0,0,True
+account_tracker CoreSpend Technologies ambiguous_opportunities,0,0,True
+account_tracker CoreSpend Technologies annual_deal_value,3124000.000000,3124000.000000,True
+account_tracker CoreSpend Technologies won_deal_value,3124000.000000,3124000.000000,True
+account_tracker CoreSpend Technologies evaluation_pipeline,0.000000,0,True
+account_tracker CoreSpend Technologies ambiguous_value,0.000000,0,True
+account_tracker CoreSpend Technologies calls6,2,2,True
+account_tracker CoreSpend Technologies calls12,4,4,True
+account_tracker StoreCraft Software opportunities,3,3,True
+account_tracker StoreCraft Software won_opportunities,3,3,True
+account_tracker StoreCraft Software lost_opportunities,0,0,True
+account_tracker StoreCraft Software live_evaluations,0,0,True
+account_tracker StoreCraft Software ambiguous_opportunities,0,0,True
+account_tracker StoreCraft Software annual_deal_value,1020648.000000,1020648.000000,True
+account_tracker StoreCraft Software won_deal_value,1020648.000000,1020648.000000,True
+account_tracker StoreCraft Software evaluation_pipeline,0.000000,0,True
+account_tracker StoreCraft Software ambiguous_value,0.000000,0,True
+account_tracker StoreCraft Software calls6,3,3,True
+account_tracker StoreCraft Software calls12,5,5,True
+account_tracker Lumenfield Analytics opportunities,1,1,True
+account_tracker Lumenfield Analytics won_opportunities,1,1,True
+account_tracker Lumenfield Analytics lost_opportunities,0,0,True
+account_tracker Lumenfield Analytics live_evaluations,0,0,True
+account_tracker Lumenfield Analytics ambiguous_opportunities,0,0,True
+account_tracker Lumenfield Analytics annual_deal_value,30000.000000,30000.000000,True
+account_tracker Lumenfield Analytics won_deal_value,30000.000000,30000.000000,True
+account_tracker Lumenfield Analytics evaluation_pipeline,0.000000,0,True
+account_tracker Lumenfield Analytics ambiguous_value,0.000000,0,True
+account_tracker Lumenfield Analytics calls6,4,4,True
+account_tracker Lumenfield Analytics calls12,5,5,True
+account_tracker NodeMeter Systems opportunities,1,1,True
+account_tracker NodeMeter Systems won_opportunities,1,1,True
+account_tracker NodeMeter Systems lost_opportunities,0,0,True
+account_tracker NodeMeter Systems live_evaluations,0,0,True
+account_tracker NodeMeter Systems ambiguous_opportunities,0,0,True
+account_tracker NodeMeter Systems annual_deal_value,262500.000000,262500.000000,True
+account_tracker NodeMeter Systems won_deal_value,262500.000000,262500.000000,True
+account_tracker NodeMeter Systems evaluation_pipeline,0.000000,0,True
+account_tracker NodeMeter Systems ambiguous_value,0.000000,0,True
+account_tracker NodeMeter Systems calls6,2,2,True
+account_tracker NodeMeter Systems calls12,5,5,True
+account_tracker Claritas Commerce Data opportunities,1,1,True
+account_tracker Claritas Commerce Data won_opportunities,0,0,True
+account_tracker Claritas Commerce Data lost_opportunities,1,1,True
+account_tracker Claritas Commerce Data live_evaluations,0,0,True
+account_tracker Claritas Commerce Data ambiguous_opportunities,0,0,True
+account_tracker Claritas Commerce Data annual_deal_value,345600.000000,345600.000000,True
+account_tracker Claritas Commerce Data won_deal_value,0.000000,0,True
+account_tracker Claritas Commerce Data evaluation_pipeline,0.000000,0,True
+account_tracker Claritas Commerce Data ambiguous_value,0.000000,0,True
+account_tracker Claritas Commerce Data calls6,0,0,True
+account_tracker Claritas Commerce Data calls12,4,4,True
+account_tracker PacificBasket Systems opportunities,1,1,True
+account_tracker PacificBasket Systems won_opportunities,0,0,True
+account_tracker PacificBasket Systems lost_opportunities,1,1,True
+account_tracker PacificBasket Systems live_evaluations,0,0,True
+account_tracker PacificBasket Systems ambiguous_opportunities,0,0,True
+account_tracker PacificBasket Systems annual_deal_value,144000.000000,144000.000000,True
+account_tracker PacificBasket Systems won_deal_value,0.000000,0,True
+account_tracker PacificBasket Systems evaluation_pipeline,0.000000,0,True
+account_tracker PacificBasket Systems ambiguous_value,0.000000,0,True
+account_tracker PacificBasket Systems calls6,3,3,True
+account_tracker PacificBasket Systems calls12,8,8,True
+account_tracker ServerSage Analytics opportunities,4,4,True
+account_tracker ServerSage Analytics won_opportunities,0,0,True
+account_tracker ServerSage Analytics lost_opportunities,3,3,True
+account_tracker ServerSage Analytics live_evaluations,0,0,True
+account_tracker ServerSage Analytics ambiguous_opportunities,1,1,True
+account_tracker ServerSage Analytics annual_deal_value,1586668.000000,1586668.000000,True
+account_tracker ServerSage Analytics won_deal_value,0.000000,0,True
+account_tracker ServerSage Analytics evaluation_pipeline,0.000000,0,True
+account_tracker ServerSage Analytics ambiguous_value,396667.000000,396667.000000,True
+account_tracker ServerSage Analytics calls6,2,2,True
+account_tracker ServerSage Analytics calls12,4,4,True
+account_tracker Vectorpath Group opportunities,3,3,True
+account_tracker Vectorpath Group won_opportunities,0,0,True
+account_tracker Vectorpath Group lost_opportunities,2,2,True
+account_tracker Vectorpath Group live_evaluations,1,1,True
+account_tracker Vectorpath Group ambiguous_opportunities,0,0,True
+account_tracker Vectorpath Group annual_deal_value,200000.000000,200000.000000,True
+account_tracker Vectorpath Group won_deal_value,0.000000,0,True
+account_tracker Vectorpath Group evaluation_pipeline,80000.000000,80000.000000,True
+account_tracker Vectorpath Group ambiguous_value,0.000000,0,True
+account_tracker Vectorpath Group calls6,5,5,True
+account_tracker Vectorpath Group calls12,8,8,True
+account_tracker Halcyon Commerce Tech opportunities,2,2,True
+account_tracker Halcyon Commerce Tech won_opportunities,1,1,True
+account_tracker Halcyon Commerce Tech lost_opportunities,1,1,True
+account_tracker Halcyon Commerce Tech live_evaluations,0,0,True
+account_tracker Halcyon Commerce Tech ambiguous_opportunities,0,0,True
+account_tracker Halcyon Commerce Tech annual_deal_value,282000.000000,282000.000000,True
+account_tracker Halcyon Commerce Tech won_deal_value,141000.000000,141000.000000,True
+account_tracker Halcyon Commerce Tech evaluation_pipeline,0.000000,0,True
+account_tracker Halcyon Commerce Tech ambiguous_value,0.000000,0,True
+account_tracker Halcyon Commerce Tech calls6,3,3,True
+account_tracker Halcyon Commerce Tech calls12,6,6,True
+account_tracker FareHarbor Analytics opportunities,2,2,True
+account_tracker FareHarbor Analytics won_opportunities,0,0,True
+account_tracker FareHarbor Analytics lost_opportunities,1,1,True
+account_tracker FareHarbor Analytics live_evaluations,0,0,True
+account_tracker FareHarbor Analytics ambiguous_opportunities,1,1,True
+account_tracker FareHarbor Analytics annual_deal_value,586000.000000,586000.000000,True
+account_tracker FareHarbor Analytics won_deal_value,0.000000,0,True
+account_tracker FareHarbor Analytics evaluation_pipeline,0.000000,0,True
+account_tracker FareHarbor Analytics ambiguous_value,293000.000000,293000.000000,True
+account_tracker FareHarbor Analytics calls6,5,5,True
+account_tracker FareHarbor Analytics calls12,9,9,True
+account_tracker CourierDish Systems opportunities,2,2,True
+account_tracker CourierDish Systems won_opportunities,0,0,True
+account_tracker CourierDish Systems lost_opportunities,2,2,True
+account_tracker CourierDish Systems live_evaluations,0,0,True
+account_tracker CourierDish Systems ambiguous_opportunities,0,0,True
+account_tracker CourierDish Systems annual_deal_value,970000.000000,970000.000000,True
+account_tracker CourierDish Systems won_deal_value,0.000000,0,True
+account_tracker CourierDish Systems evaluation_pipeline,0.000000,0,True
+account_tracker CourierDish Systems ambiguous_value,0.000000,0,True
+account_tracker CourierDish Systems calls6,4,4,True
+account_tracker CourierDish Systems calls12,7,7,True
+account_tracker BlueStack Software opportunities,3,3,True
+account_tracker BlueStack Software won_opportunities,0,0,True
+account_tracker BlueStack Software lost_opportunities,3,3,True
+account_tracker BlueStack Software live_evaluations,0,0,True
+account_tracker BlueStack Software ambiguous_opportunities,0,0,True
+account_tracker BlueStack Software annual_deal_value,1860000.000000,1860000.000000,True
+account_tracker BlueStack Software won_deal_value,0.000000,0,True
+account_tracker BlueStack Software evaluation_pipeline,0.000000,0,True
+account_tracker BlueStack Software ambiguous_value,0.000000,0,True
+account_tracker BlueStack Software calls6,6,6,True
+account_tracker BlueStack Software calls12,7,7,True
+account_tracker Redline Retail Systems opportunities,1,1,True
+account_tracker Redline Retail Systems won_opportunities,0,0,True
+account_tracker Redline Retail Systems lost_opportunities,1,1,True
+account_tracker Redline Retail Systems live_evaluations,0,0,True
+account_tracker Redline Retail Systems ambiguous_opportunities,0,0,True
+account_tracker Redline Retail Systems annual_deal_value,150000.000000,150000.000000,True
+account_tracker Redline Retail Systems won_deal_value,0.000000,0,True
+account_tracker Redline Retail Systems evaluation_pipeline,0.000000,0,True
+account_tracker Redline Retail Systems ambiguous_value,0.000000,0,True
+account_tracker Redline Retail Systems calls6,5,5,True
+account_tracker Redline Retail Systems calls12,9,9,True
+account_tracker SpendScope Technologies opportunities,3,3,True
+account_tracker SpendScope Technologies won_opportunities,1,1,True
+account_tracker SpendScope Technologies lost_opportunities,2,2,True
+account_tracker SpendScope Technologies live_evaluations,0,0,True
+account_tracker SpendScope Technologies ambiguous_opportunities,0,0,True
+account_tracker SpendScope Technologies annual_deal_value,964443.000000,964443.000000,True
+account_tracker SpendScope Technologies won_deal_value,321481.000000,321481.000000,True
+account_tracker SpendScope Technologies evaluation_pipeline,0.000000,0,True
+account_tracker SpendScope Technologies ambiguous_value,0.000000,0,True
+account_tracker SpendScope Technologies calls6,4,4,True
+account_tracker SpendScope Technologies calls12,7,7,True
+account_tracker OrderFleet Technologies opportunities,1,1,True
+account_tracker OrderFleet Technologies won_opportunities,0,0,True
+account_tracker OrderFleet Technologies lost_opportunities,1,1,True
+account_tracker OrderFleet Technologies live_evaluations,0,0,True
+account_tracker OrderFleet Technologies ambiguous_opportunities,0,0,True
+account_tracker OrderFleet Technologies annual_deal_value,345000.000000,345000.000000,True
+account_tracker OrderFleet Technologies won_deal_value,0.000000,0,True
+account_tracker OrderFleet Technologies evaluation_pipeline,0.000000,0,True
+account_tracker OrderFleet Technologies ambiguous_value,0.000000,0,True
+account_tracker OrderFleet Technologies calls6,3,3,True
+account_tracker OrderFleet Technologies calls12,4,4,True
+account_tracker AndesCart Technologies opportunities,2,2,True
+account_tracker AndesCart Technologies won_opportunities,0,0,True
+account_tracker AndesCart Technologies lost_opportunities,2,2,True
+account_tracker AndesCart Technologies live_evaluations,0,0,True
+account_tracker AndesCart Technologies ambiguous_opportunities,0,0,True
+account_tracker AndesCart Technologies annual_deal_value,160000.000000,160000.000000,True
+account_tracker AndesCart Technologies won_deal_value,0.000000,0,True
+account_tracker AndesCart Technologies evaluation_pipeline,0.000000,0,True
+account_tracker AndesCart Technologies ambiguous_value,0.000000,0,True
+account_tracker AndesCart Technologies calls6,2,2,True
+account_tracker AndesCart Technologies calls12,5,5,True
+account_tracker TrueNorth Signals opportunities,1,1,True
+account_tracker TrueNorth Signals won_opportunities,0,0,True
+account_tracker TrueNorth Signals lost_opportunities,0,0,True
+account_tracker TrueNorth Signals live_evaluations,1,1,True
+account_tracker TrueNorth Signals ambiguous_opportunities,0,0,True
+account_tracker TrueNorth Signals annual_deal_value,150000.000000,150000.000000,True
+account_tracker TrueNorth Signals won_deal_value,0.000000,0,True
+account_tracker TrueNorth Signals evaluation_pipeline,150000.000000,150000.000000,True
+account_tracker TrueNorth Signals ambiguous_value,0.000000,0,True
+account_tracker TrueNorth Signals calls6,6,6,True
+account_tracker TrueNorth Signals calls12,6,6,True
+account_tracker Crosspoint Signals opportunities,1,1,True
+account_tracker Crosspoint Signals won_opportunities,0,0,True
+account_tracker Crosspoint Signals lost_opportunities,0,0,True
+account_tracker Crosspoint Signals live_evaluations,1,1,True
+account_tracker Crosspoint Signals ambiguous_opportunities,0,0,True
+account_tracker Crosspoint Signals annual_deal_value,60000.000000,60000.000000,True
+account_tracker Crosspoint Signals won_deal_value,0.000000,0,True
+account_tracker Crosspoint Signals evaluation_pipeline,60000.000000,60000.000000,True
+account_tracker Crosspoint Signals ambiguous_value,0.000000,0,True
+account_tracker Crosspoint Signals calls6,3,3,True
+account_tracker Crosspoint Signals calls12,8,8,True
+account_tracker RoomRate Technologies opportunities,1,1,True
+account_tracker RoomRate Technologies won_opportunities,0,0,True
+account_tracker RoomRate Technologies lost_opportunities,0,0,True
+account_tracker RoomRate Technologies live_evaluations,1,1,True
+account_tracker RoomRate Technologies ambiguous_opportunities,0,0,True
+account_tracker RoomRate Technologies annual_deal_value,15000.000000,15000.000000,True
+account_tracker RoomRate Technologies won_deal_value,0.000000,0,True
+account_tracker RoomRate Technologies evaluation_pipeline,15000.000000,15000.000000,True
+account_tracker RoomRate Technologies ambiguous_value,0.000000,0,True
+account_tracker RoomRate Technologies calls6,5,5,True
+account_tracker RoomRate Technologies calls12,8,8,True
+account_tracker Brightmesh Data opportunities,1,1,True
+account_tracker Brightmesh Data won_opportunities,0,0,True
+account_tracker Brightmesh Data lost_opportunities,0,0,True
+account_tracker Brightmesh Data live_evaluations,1,1,True
+account_tracker Brightmesh Data ambiguous_opportunities,0,0,True
+account_tracker Brightmesh Data annual_deal_value,60000.000000,60000.000000,True
+account_tracker Brightmesh Data won_deal_value,0.000000,0,True
+account_tracker Brightmesh Data evaluation_pipeline,60000.000000,60000.000000,True
+account_tracker Brightmesh Data ambiguous_value,0.000000,0,True
+account_tracker Brightmesh Data calls6,4,4,True
+account_tracker Brightmesh Data calls12,8,8,True
+account_tracker UsageIQ Software opportunities,1,1,True
+account_tracker UsageIQ Software won_opportunities,1,1,True
+account_tracker UsageIQ Software lost_opportunities,0,0,True
+account_tracker UsageIQ Software live_evaluations,0,0,True
+account_tracker UsageIQ Software ambiguous_opportunities,0,0,True
+account_tracker UsageIQ Software annual_deal_value,102000.000000,102000.000000,True
+account_tracker UsageIQ Software won_deal_value,102000.000000,102000.000000,True
+account_tracker UsageIQ Software evaluation_pipeline,0.000000,0,True
+account_tracker UsageIQ Software ambiguous_value,0.000000,0,True
+account_tracker UsageIQ Software calls6,3,3,True
+account_tracker UsageIQ Software calls12,6,6,True
+account_tracker SwipeWorks Payments opportunities,4,4,True
+account_tracker SwipeWorks Payments won_opportunities,0,0,True
+account_tracker SwipeWorks Payments lost_opportunities,4,4,True
+account_tracker SwipeWorks Payments live_evaluations,0,0,True
+account_tracker SwipeWorks Payments ambiguous_opportunities,0,0,True
+account_tracker SwipeWorks Payments annual_deal_value,2852000.000000,2852000.000000,True
+account_tracker SwipeWorks Payments won_deal_value,0.000000,0,True
+account_tracker SwipeWorks Payments evaluation_pipeline,0.000000,0,True
+account_tracker SwipeWorks Payments ambiguous_value,0.000000,0,True
+account_tracker SwipeWorks Payments calls6,3,3,True
+account_tracker SwipeWorks Payments calls12,6,6,True
+account_tracker Checkout Harbor opportunities,2,2,True
+account_tracker Checkout Harbor won_opportunities,0,0,True
+account_tracker Checkout Harbor lost_opportunities,2,2,True
+account_tracker Checkout Harbor live_evaluations,0,0,True
+account_tracker Checkout Harbor ambiguous_opportunities,0,0,True
+account_tracker Checkout Harbor annual_deal_value,150000.000000,150000.000000,True
+account_tracker Checkout Harbor won_deal_value,0.000000,0,True
+account_tracker Checkout Harbor evaluation_pipeline,0.000000,0,True
+account_tracker Checkout Harbor ambiguous_value,0.000000,0,True
+account_tracker Checkout Harbor calls6,2,2,True
+account_tracker Checkout Harbor calls12,5,5,True
+account_tracker StackAudit Software opportunities,3,3,True
+account_tracker StackAudit Software won_opportunities,0,0,True
+account_tracker StackAudit Software lost_opportunities,3,3,True
+account_tracker StackAudit Software live_evaluations,0,0,True
+account_tracker StackAudit Software ambiguous_opportunities,0,0,True
+account_tracker StackAudit Software annual_deal_value,2094000.000000,2094000.000000,True
+account_tracker StackAudit Software won_deal_value,0.000000,0,True
+account_tracker StackAudit Software evaluation_pipeline,0.000000,0,True
+account_tracker StackAudit Software ambiguous_value,0.000000,0,True
+account_tracker StackAudit Software calls6,2,2,True
+account_tracker StackAudit Software calls12,2,2,True
+account_tracker WorkloadWise Technologies opportunities,2,2,True
+account_tracker WorkloadWise Technologies won_opportunities,0,0,True
+account_tracker WorkloadWise Technologies lost_opportunities,2,2,True
+account_tracker WorkloadWise Technologies live_evaluations,0,0,True
+account_tracker WorkloadWise Technologies ambiguous_opportunities,0,0,True
+account_tracker WorkloadWise Technologies annual_deal_value,460000.000000,460000.000000,True
+account_tracker WorkloadWise Technologies won_deal_value,0.000000,0,True
+account_tracker WorkloadWise Technologies evaluation_pipeline,0.000000,0,True
+account_tracker WorkloadWise Technologies ambiguous_value,0.000000,0,True
+account_tracker WorkloadWise Technologies calls6,0,0,True
+account_tracker WorkloadWise Technologies calls12,4,4,True
+account_tracker TripLedger Systems opportunities,3,3,True
+account_tracker TripLedger Systems won_opportunities,0,0,True
+account_tracker TripLedger Systems lost_opportunities,3,3,True
+account_tracker TripLedger Systems live_evaluations,0,0,True
+account_tracker TripLedger Systems ambiguous_opportunities,0,0,True
+account_tracker TripLedger Systems annual_deal_value,1800000.000000,1800000.000000,True
+account_tracker TripLedger Systems won_deal_value,0.000000,0,True
+account_tracker TripLedger Systems evaluation_pipeline,0.000000,0,True
+account_tracker TripLedger Systems ambiguous_value,0.000000,0,True
+account_tracker TripLedger Systems calls6,2,2,True
+account_tracker TripLedger Systems calls12,4,4,True
+account_tracker PayLater Labs opportunities,2,2,True
+account_tracker PayLater Labs won_opportunities,0,0,True
+account_tracker PayLater Labs lost_opportunities,2,2,True
+account_tracker PayLater Labs live_evaluations,0,0,True
+account_tracker PayLater Labs ambiguous_opportunities,0,0,True
+account_tracker PayLater Labs annual_deal_value,1300000.000000,1300000.000000,True
+account_tracker PayLater Labs won_deal_value,0.000000,0,True
+account_tracker PayLater Labs evaluation_pipeline,0.000000,0,True
+account_tracker PayLater Labs ambiguous_value,0.000000,0,True
+account_tracker PayLater Labs calls6,5,5,True
+account_tracker PayLater Labs calls12,8,8,True
+account_tracker Covalent Insights opportunities,5,5,True
+account_tracker Covalent Insights won_opportunities,0,0,True
+account_tracker Covalent Insights lost_opportunities,4,4,True
+account_tracker Covalent Insights live_evaluations,1,1,True
+account_tracker Covalent Insights ambiguous_opportunities,0,0,True
+account_tracker Covalent Insights annual_deal_value,1764000.000000,1764000.000000,True
+account_tracker Covalent Insights won_deal_value,0.000000,0,True
+account_tracker Covalent Insights evaluation_pipeline,60000.000000,60000.000000,True
+account_tracker Covalent Insights ambiguous_value,0.000000,0,True
+account_tracker Covalent Insights calls6,3,3,True
+account_tracker Covalent Insights calls12,8,8,True
+account_tracker MealRoute Software opportunities,2,2,True
+account_tracker MealRoute Software won_opportunities,0,0,True
+account_tracker MealRoute Software lost_opportunities,2,2,True
+account_tracker MealRoute Software live_evaluations,0,0,True
+account_tracker MealRoute Software ambiguous_opportunities,0,0,True
+account_tracker MealRoute Software annual_deal_value,92000.000000,92000.000000,True
+account_tracker MealRoute Software won_deal_value,0.000000,0,True
+account_tracker MealRoute Software evaluation_pipeline,0.000000,0,True
+account_tracker MealRoute Software ambiguous_value,0.000000,0,True
+account_tracker MealRoute Software calls6,1,1,True
+account_tracker MealRoute Software calls12,6,6,True
+account_tracker Datagrove Holdings opportunities,1,1,True
+account_tracker Datagrove Holdings won_opportunities,0,0,True
+account_tracker Datagrove Holdings lost_opportunities,1,1,True
+account_tracker Datagrove Holdings live_evaluations,0,0,True
+account_tracker Datagrove Holdings ambiguous_opportunities,0,0,True
+account_tracker Datagrove Holdings annual_deal_value,200000.000000,200000.000000,True
+account_tracker Datagrove Holdings won_deal_value,0.000000,0,True
+account_tracker Datagrove Holdings evaluation_pipeline,0.000000,0,True
+account_tracker Datagrove Holdings ambiguous_value,0.000000,0,True
+account_tracker Datagrove Holdings calls6,1,1,True
+account_tracker Datagrove Holdings calls12,6,6,True
+account_tracker ArtisanCart Systems opportunities,4,4,True
+account_tracker ArtisanCart Systems won_opportunities,0,0,True
+account_tracker ArtisanCart Systems lost_opportunities,4,4,True
+account_tracker ArtisanCart Systems live_evaluations,0,0,True
+account_tracker ArtisanCart Systems ambiguous_opportunities,0,0,True
+account_tracker ArtisanCart Systems annual_deal_value,400000.000000,400000.000000,True
+account_tracker ArtisanCart Systems won_deal_value,0.000000,0,True
+account_tracker ArtisanCart Systems evaluation_pipeline,0.000000,0,True
+account_tracker ArtisanCart Systems ambiguous_value,0.000000,0,True
+account_tracker ArtisanCart Systems calls6,3,3,True
+account_tracker ArtisanCart Systems calls12,6,6,True
+account_tracker RetailRiver Technologies opportunities,2,2,True
+account_tracker RetailRiver Technologies won_opportunities,0,0,True
+account_tracker RetailRiver Technologies lost_opportunities,2,2,True
+account_tracker RetailRiver Technologies live_evaluations,0,0,True
+account_tracker RetailRiver Technologies ambiguous_opportunities,0,0,True
+account_tracker RetailRiver Technologies annual_deal_value,1708000.000000,1708000.000000,True
+account_tracker RetailRiver Technologies won_deal_value,0.000000,0,True
+account_tracker RetailRiver Technologies evaluation_pipeline,0.000000,0,True
+account_tracker RetailRiver Technologies ambiguous_value,0.000000,0,True
+account_tracker RetailRiver Technologies calls6,4,4,True
+account_tracker RetailRiver Technologies calls12,5,5,True
+account_tracker OptiCloud Analytics opportunities,1,1,True
+account_tracker OptiCloud Analytics won_opportunities,0,0,True
+account_tracker OptiCloud Analytics lost_opportunities,1,1,True
+account_tracker OptiCloud Analytics live_evaluations,0,0,True
+account_tracker OptiCloud Analytics ambiguous_opportunities,0,0,True
+account_tracker OptiCloud Analytics annual_deal_value,107000.000000,107000.000000,True
+account_tracker OptiCloud Analytics won_deal_value,0.000000,0,True
+account_tracker OptiCloud Analytics evaluation_pipeline,0.000000,0,True
+account_tracker OptiCloud Analytics ambiguous_value,0.000000,0,True
+account_tracker OptiCloud Analytics calls6,3,3,True
+account_tracker OptiCloud Analytics calls12,5,5,True
+account_tracker PlateRunner Technologies opportunities,2,2,True
+account_tracker PlateRunner Technologies won_opportunities,0,0,True
+account_tracker PlateRunner Technologies lost_opportunities,2,2,True
+account_tracker PlateRunner Technologies live_evaluations,0,0,True
+account_tracker PlateRunner Technologies ambiguous_opportunities,0,0,True
+account_tracker PlateRunner Technologies annual_deal_value,240000.000000,240000.000000,True
+account_tracker PlateRunner Technologies won_deal_value,0.000000,0,True
+account_tracker PlateRunner Technologies evaluation_pipeline,0.000000,0,True
+account_tracker PlateRunner Technologies ambiguous_value,0.000000,0,True
+account_tracker PlateRunner Technologies calls6,5,5,True
+account_tracker PlateRunner Technologies calls12,6,6,True
+account_tracker NimbusOps Software opportunities,4,4,True
+account_tracker NimbusOps Software won_opportunities,0,0,True
+account_tracker NimbusOps Software lost_opportunities,2,2,True
+account_tracker NimbusOps Software live_evaluations,0,0,True
+account_tracker NimbusOps Software ambiguous_opportunities,2,2,True
+account_tracker NimbusOps Software annual_deal_value,260000.000000,260000.000000,True
+account_tracker NimbusOps Software won_deal_value,0.000000,0,True
+account_tracker NimbusOps Software evaluation_pipeline,0.000000,0,True
+account_tracker NimbusOps Software ambiguous_value,130000.000000,130000.000000,True
+account_tracker NimbusOps Software calls6,0,0,True
+account_tracker NimbusOps Software calls12,5,5,True
+account_tracker DataHarvest Group opportunities,4,4,True
+account_tracker DataHarvest Group won_opportunities,2,2,True
+account_tracker DataHarvest Group lost_opportunities,2,2,True
+account_tracker DataHarvest Group live_evaluations,0,0,True
+account_tracker DataHarvest Group ambiguous_opportunities,0,0,True
+account_tracker DataHarvest Group annual_deal_value,3400000.000000,3400000.000000,True
+account_tracker DataHarvest Group won_deal_value,1700000.000000,1700000.000000,True
+account_tracker DataHarvest Group evaluation_pipeline,0.000000,0,True
+account_tracker DataHarvest Group ambiguous_value,0.000000,0,True
+account_tracker DataHarvest Group calls6,3,3,True
+account_tracker DataHarvest Group calls12,6,6,True
+account_tracker MonsoonCart Technologies opportunities,1,1,True
+account_tracker MonsoonCart Technologies won_opportunities,0,0,True
+account_tracker MonsoonCart Technologies lost_opportunities,1,1,True
+account_tracker MonsoonCart Technologies live_evaluations,0,0,True
+account_tracker MonsoonCart Technologies ambiguous_opportunities,0,0,True
+account_tracker MonsoonCart Technologies annual_deal_value,290004.000000,290004.000000,True
+account_tracker MonsoonCart Technologies won_deal_value,0.000000,0,True
+account_tracker MonsoonCart Technologies evaluation_pipeline,0.000000,0,True
+account_tracker MonsoonCart Technologies ambiguous_value,0.000000,0,True
+account_tracker MonsoonCart Technologies calls6,3,3,True
+account_tracker MonsoonCart Technologies calls12,4,4,True
+account_tracker Keystone Data Collective opportunities,1,1,True
+account_tracker Keystone Data Collective won_opportunities,0,0,True
+account_tracker Keystone Data Collective lost_opportunities,0,0,True
+account_tracker Keystone Data Collective live_evaluations,1,1,True
+account_tracker Keystone Data Collective ambiguous_opportunities,0,0,True
+account_tracker Keystone Data Collective annual_deal_value,50000.000000,50000.000000,True
+account_tracker Keystone Data Collective won_deal_value,0.000000,0,True
+account_tracker Keystone Data Collective evaluation_pipeline,50000.000000,50000.000000,True
+account_tracker Keystone Data Collective ambiguous_value,0.000000,0,True
+account_tracker Keystone Data Collective calls6,2,2,True
+account_tracker Keystone Data Collective calls12,7,7,True
+account_tracker MerchantNest Systems opportunities,1,1,True
+account_tracker MerchantNest Systems won_opportunities,0,0,True
+account_tracker MerchantNest Systems lost_opportunities,0,0,True
+account_tracker MerchantNest Systems live_evaluations,1,1,True
+account_tracker MerchantNest Systems ambiguous_opportunities,0,0,True
+account_tracker MerchantNest Systems annual_deal_value,20000.000000,20000.000000,True
+account_tracker MerchantNest Systems won_deal_value,0.000000,0,True
+account_tracker MerchantNest Systems evaluation_pipeline,20000.000000,20000.000000,True
+account_tracker MerchantNest Systems ambiguous_value,0.000000,0,True
+account_tracker MerchantNest Systems calls6,4,4,True
+account_tracker MerchantNest Systems calls12,5,5,True
+account_tracker StackMeter Labs opportunities,1,1,True
+account_tracker StackMeter Labs won_opportunities,0,0,True
+account_tracker StackMeter Labs lost_opportunities,0,0,True
+account_tracker StackMeter Labs live_evaluations,1,1,True
+account_tracker StackMeter Labs ambiguous_opportunities,0,0,True
+account_tracker StackMeter Labs annual_deal_value,30000.000000,30000.000000,True
+account_tracker StackMeter Labs won_deal_value,0.000000,0,True
+account_tracker StackMeter Labs evaluation_pipeline,30000.000000,30000.000000,True
+account_tracker StackMeter Labs ambiguous_value,0.000000,0,True
+account_tracker StackMeter Labs calls6,2,2,True
+account_tracker StackMeter Labs calls12,6,6,True
+account_tracker SurMarket Data opportunities,1,1,True
+account_tracker SurMarket Data won_opportunities,0,0,True
+account_tracker SurMarket Data lost_opportunities,0,0,True
+account_tracker SurMarket Data live_evaluations,1,1,True
+account_tracker SurMarket Data ambiguous_opportunities,0,0,True
+account_tracker SurMarket Data annual_deal_value,25000.000000,25000.000000,True
+account_tracker SurMarket Data won_deal_value,0.000000,0,True
+account_tracker SurMarket Data evaluation_pipeline,25000.000000,25000.000000,True
+account_tracker SurMarket Data ambiguous_value,0.000000,0,True
+account_tracker SurMarket Data calls6,6,6,True
+account_tracker SurMarket Data calls12,8,8,True
+account_tracker Arclight Analytics opportunities,1,1,True
+account_tracker Arclight Analytics won_opportunities,1,1,True
+account_tracker Arclight Analytics lost_opportunities,0,0,True
+account_tracker Arclight Analytics live_evaluations,0,0,True
+account_tracker Arclight Analytics ambiguous_opportunities,0,0,True
+account_tracker Arclight Analytics annual_deal_value,116000.000000,116000.000000,True
+account_tracker Arclight Analytics won_deal_value,116000.000000,116000.000000,True
+account_tracker Arclight Analytics evaluation_pipeline,0.000000,0,True
+account_tracker Arclight Analytics ambiguous_value,0.000000,0,True
+account_tracker Arclight Analytics calls6,2,2,True
+account_tracker Arclight Analytics calls12,4,4,True
+account_tracker Northgate Data Systems opportunities,1,1,True
+account_tracker Northgate Data Systems won_opportunities,1,1,True
+account_tracker Northgate Data Systems lost_opportunities,0,0,True
+account_tracker Northgate Data Systems live_evaluations,0,0,True
+account_tracker Northgate Data Systems ambiguous_opportunities,0,0,True
+account_tracker Northgate Data Systems annual_deal_value,592000.000000,592000.000000,True
+account_tracker Northgate Data Systems won_deal_value,592000.000000,592000.000000,True
+account_tracker Northgate Data Systems evaluation_pipeline,0.000000,0,True
+account_tracker Northgate Data Systems ambiguous_value,0.000000,0,True
+account_tracker Northgate Data Systems calls6,3,3,True
+account_tracker Northgate Data Systems calls12,5,5,True
+account_tracker BillPrism Software opportunities,1,1,True
+account_tracker BillPrism Software won_opportunities,1,1,True
+account_tracker BillPrism Software lost_opportunities,0,0,True
+account_tracker BillPrism Software live_evaluations,0,0,True
+account_tracker BillPrism Software ambiguous_opportunities,0,0,True
+account_tracker BillPrism Software annual_deal_value,225000.000000,225000.000000,True
+account_tracker BillPrism Software won_deal_value,225000.000000,225000.000000,True
+account_tracker BillPrism Software evaluation_pipeline,0.000000,0,True
+account_tracker BillPrism Software ambiguous_value,0.000000,0,True
+account_tracker BillPrism Software calls6,3,3,True
+account_tracker BillPrism Software calls12,6,6,True
+account_tracker RateCard Technologies opportunities,2,2,True
+account_tracker RateCard Technologies won_opportunities,2,2,True
+account_tracker RateCard Technologies lost_opportunities,0,0,True
+account_tracker RateCard Technologies live_evaluations,0,0,True
+account_tracker RateCard Technologies ambiguous_opportunities,0,0,True
+account_tracker RateCard Technologies annual_deal_value,1360008.000000,1360008.000000,True
+account_tracker RateCard Technologies won_deal_value,1360008.000000,1360008.000000,True
+account_tracker RateCard Technologies evaluation_pipeline,0.000000,0,True
+account_tracker RateCard Technologies ambiguous_value,0.000000,0,True
+account_tracker RateCard Technologies calls6,3,3,True
+account_tracker RateCard Technologies calls12,6,6,True
+channel_performance row count,8,8,True
+channel_performance unique labels,8,8,True
+channel_performance Cold Outbound opportunities,60,60,True
+channel_performance Cold Outbound won_opportunities,5,5,True
+channel_performance Cold Outbound lost_opportunities,49,49,True
+channel_performance Cold Outbound live_evaluations,6,6,True
+channel_performance Cold Outbound ambiguous_opportunities,0,0,True
+channel_performance Cold Outbound annual_deal_value,19811537.000000,19811537.000000,True
+channel_performance Cold Outbound won_deal_value,2288400.000000,2288400.000000,True
+channel_performance Cold Outbound evaluation_pipeline,430000.000000,430000.000000,True
+channel_performance Cold Outbound ambiguous_value,0.000000,0,True
+channel_performance Cold Outbound win_rate,True,True,True
+channel_performance Cold Outbound win_rate_low,True,True,True
+channel_performance Cold Outbound win_rate_high,True,True,True
+channel_performance Cold Outbound outreach,2410,2410,True
+channel_performance Cold Outbound meetings,92,92,True
+channel_performance Cold Outbound value per meeting,True,True,True
+channel_performance Cold Outbound meetings per outreach,True,True,True
+channel_performance Cold Outbound high value per meeting,True,True,True
+channel_performance Referral Partner opportunities,18,18,True
+channel_performance Referral Partner won_opportunities,4,4,True
+channel_performance Referral Partner lost_opportunities,11,11,True
+channel_performance Referral Partner live_evaluations,2,2,True
+channel_performance Referral Partner ambiguous_opportunities,1,1,True
+channel_performance Referral Partner annual_deal_value,6448021.000000,6448021.000000,True
+channel_performance Referral Partner won_deal_value,1802216.000000,1802216.000000,True
+channel_performance Referral Partner evaluation_pipeline,85000.000000,85000.000000,True
+channel_performance Referral Partner ambiguous_value,155000.000000,155000.000000,True
+channel_performance Referral Partner win_rate,True,True,True
+channel_performance Referral Partner win_rate_low,True,True,True
+channel_performance Referral Partner win_rate_high,True,True,True
+channel_performance Referral Partner outreach,64,64,True
+channel_performance Referral Partner meetings,39,39,True
+channel_performance Referral Partner value per meeting,True,True,True
+channel_performance Referral Partner meetings per outreach,True,True,True
+channel_performance Referral Partner high value per meeting,True,True,True
+channel_performance Warm Intro (Investor Network) opportunities,10,10,True
+channel_performance Warm Intro (Investor Network) won_opportunities,7,7,True
+channel_performance Warm Intro (Investor Network) lost_opportunities,2,2,True
+channel_performance Warm Intro (Investor Network) live_evaluations,1,1,True
+channel_performance Warm Intro (Investor Network) ambiguous_opportunities,0,0,True
+channel_performance Warm Intro (Investor Network) annual_deal_value,4755612.000000,4755612.000000,True
+channel_performance Warm Intro (Investor Network) won_deal_value,4189100.000000,4189100.000000,True
+channel_performance Warm Intro (Investor Network) evaluation_pipeline,56512.000000,56512.000000,True
+channel_performance Warm Intro (Investor Network) ambiguous_value,0.000000,0,True
+channel_performance Warm Intro (Investor Network) win_rate,True,True,True
+channel_performance Warm Intro (Investor Network) win_rate_low,True,True,True
+channel_performance Warm Intro (Investor Network) win_rate_high,True,True,True
+channel_performance Warm Intro (Investor Network) outreach,41,41,True
+channel_performance Warm Intro (Investor Network) meetings,22,22,True
+channel_performance Warm Intro (Investor Network) value per meeting,True,True,True
+channel_performance Warm Intro (Investor Network) meetings per outreach,True,True,True
+channel_performance Warm Intro (Investor Network) high value per meeting,True,True,True
+channel_performance Expert Network opportunities,7,7,True
+channel_performance Expert Network won_opportunities,4,4,True
+channel_performance Expert Network lost_opportunities,2,2,True
+channel_performance Expert Network live_evaluations,1,1,True
+channel_performance Expert Network ambiguous_opportunities,0,0,True
+channel_performance Expert Network annual_deal_value,2258708.000000,2258708.000000,True
+channel_performance Expert Network won_deal_value,1008508.000000,1008508.000000,True
+channel_performance Expert Network evaluation_pipeline,60000.000000,60000.000000,True
+channel_performance Expert Network ambiguous_value,0.000000,0,True
+channel_performance Expert Network win_rate,True,True,True
+channel_performance Expert Network win_rate_low,True,True,True
+channel_performance Expert Network win_rate_high,True,True,True
+channel_performance Expert Network outreach,26,26,True
+channel_performance Expert Network meetings,14,14,True
+channel_performance Expert Network value per meeting,True,True,True
+channel_performance Expert Network meetings per outreach,True,True,True
+channel_performance Expert Network high value per meeting,True,True,True
+channel_performance Warm Intro (Internal) opportunities,20,20,True
+channel_performance Warm Intro (Internal) won_opportunities,8,8,True
+channel_performance Warm Intro (Internal) lost_opportunities,7,7,True
+channel_performance Warm Intro (Internal) live_evaluations,3,3,True
+channel_performance Warm Intro (Internal) ambiguous_opportunities,2,2,True
+channel_performance Warm Intro (Internal) annual_deal_value,6894709.000000,6894709.000000,True
+channel_performance Warm Intro (Internal) won_deal_value,3107001.000000,3107001.000000,True
+channel_performance Warm Intro (Internal) evaluation_pipeline,164996.000000,164996.000000,True
+channel_performance Warm Intro (Internal) ambiguous_value,358000.000000,358000.000000,True
+channel_performance Warm Intro (Internal) win_rate,True,True,True
+channel_performance Warm Intro (Internal) win_rate_low,True,True,True
+channel_performance Warm Intro (Internal) win_rate_high,True,True,True
+channel_performance Warm Intro (Internal) outreach,118,118,True
+channel_performance Warm Intro (Internal) meetings,46,46,True
+channel_performance Warm Intro (Internal) value per meeting,True,True,True
+channel_performance Warm Intro (Internal) meetings per outreach,True,True,True
+channel_performance Warm Intro (Internal) high value per meeting,True,True,True
+channel_performance Advisor opportunities,11,11,True
+channel_performance Advisor won_opportunities,3,3,True
+channel_performance Advisor lost_opportunities,7,7,True
+channel_performance Advisor live_evaluations,1,1,True
+channel_performance Advisor ambiguous_opportunities,0,0,True
+channel_performance Advisor annual_deal_value,4493883.000000,4493883.000000,True
+channel_performance Advisor won_deal_value,1157216.000000,1157216.000000,True
+channel_performance Advisor evaluation_pipeline,50000.000000,50000.000000,True
+channel_performance Advisor ambiguous_value,0.000000,0,True
+channel_performance Advisor win_rate,True,True,True
+channel_performance Advisor win_rate_low,True,True,True
+channel_performance Advisor win_rate_high,True,True,True
+channel_performance Advisor outreach,52,52,True
+channel_performance Advisor meetings,26,26,True
+channel_performance Advisor value per meeting,True,True,True
+channel_performance Advisor meetings per outreach,True,True,True
+channel_performance Advisor high value per meeting,True,True,True
+channel_performance Conference opportunities,34,34,True
+channel_performance Conference won_opportunities,5,5,True
+channel_performance Conference lost_opportunities,23,23,True
+channel_performance Conference live_evaluations,4,4,True
+channel_performance Conference ambiguous_opportunities,2,2,True
+channel_performance Conference annual_deal_value,12760700.000000,12760700.000000,True
+channel_performance Conference won_deal_value,2437220.000000,2437220.000000,True
+channel_performance Conference evaluation_pipeline,130000.000000,130000.000000,True
+channel_performance Conference ambiguous_value,461667.000000,461667.000000,True
+channel_performance Conference win_rate,True,True,True
+channel_performance Conference win_rate_low,True,True,True
+channel_performance Conference win_rate_high,True,True,True
+channel_performance Conference outreach,305,305,True
+channel_performance Conference meetings,71,71,True
+channel_performance Conference value per meeting,True,True,True
+channel_performance Conference meetings per outreach,True,True,True
+channel_performance Conference high value per meeting,True,True,True
+channel_performance Total opportunities,160,160,True
+channel_performance Total won_opportunities,36,36,True
+channel_performance Total lost_opportunities,101,101,True
+channel_performance Total live_evaluations,18,18,True
+channel_performance Total ambiguous_opportunities,5,5,True
+channel_performance Total annual_deal_value,57423170.000000,57423170.000000,True
+channel_performance Total won_deal_value,15989661.000000,15989661.000000,True
+channel_performance Total evaluation_pipeline,976508.000000,976508.000000,True
+channel_performance Total ambiguous_value,974667.000000,974667.000000,True
+channel_performance Total win_rate,True,True,True
+channel_performance Total win_rate_low,True,True,True
+channel_performance Total win_rate_high,True,True,True
+channel_performance Total outreach,3016,3016,True
+channel_performance Total meetings,310,310,True
+channel_performance Total value per meeting,True,True,True
+channel_performance Total meetings per outreach,True,True,True
+channel_performance Total high value per meeting,True,True,True
+team_performance row count,6,6,True
+team_performance unique labels,6,6,True
+team_performance Up Only opportunities,16,16,True
+team_performance Up Only won_opportunities,1,1,True
+team_performance Up Only lost_opportunities,10,10,True
+team_performance Up Only live_evaluations,4,4,True
+team_performance Up Only ambiguous_opportunities,1,1,True
+team_performance Up Only annual_deal_value,4051404.000000,4051404.000000,True
+team_performance Up Only won_deal_value,190000.000000,190000.000000,True
+team_performance Up Only evaluation_pipeline,195000.000000,195000.000000,True
+team_performance Up Only ambiguous_value,293000.000000,293000.000000,True
+team_performance Up Only calls6,28,28,True
+team_performance Up Only calls12,70,70,True
+team_performance Up Only win_rate,True,True,True
+team_performance Up Only win_rate_low,True,True,True
+team_performance Up Only win_rate_high,True,True,True
+team_performance Market Makers opportunities,10,10,True
+team_performance Market Makers won_opportunities,4,4,True
+team_performance Market Makers lost_opportunities,6,6,True
+team_performance Market Makers live_evaluations,0,0,True
+team_performance Market Makers ambiguous_opportunities,0,0,True
+team_performance Market Makers annual_deal_value,3412652.000000,3412652.000000,True
+team_performance Market Makers won_deal_value,1237648.000000,1237648.000000,True
+team_performance Market Makers evaluation_pipeline,0.000000,0,True
+team_performance Market Makers ambiguous_value,0.000000,0,True
+team_performance Market Makers calls6,12,12,True
+team_performance Market Makers calls12,27,27,True
+team_performance Market Makers win_rate,True,True,True
+team_performance Market Makers win_rate_low,True,True,True
+team_performance Market Makers win_rate_high,True,True,True
+team_performance Deal Dollars opportunities,1,1,True
+team_performance Deal Dollars won_opportunities,0,0,True
+team_performance Deal Dollars lost_opportunities,1,1,True
+team_performance Deal Dollars live_evaluations,0,0,True
+team_performance Deal Dollars ambiguous_opportunities,0,0,True
+team_performance Deal Dollars annual_deal_value,200000.000000,200000.000000,True
+team_performance Deal Dollars won_deal_value,0.000000,0,True
+team_performance Deal Dollars evaluation_pipeline,0.000000,0,True
+team_performance Deal Dollars ambiguous_value,0.000000,0,True
+team_performance Deal Dollars calls6,3,3,True
+team_performance Deal Dollars calls12,5,5,True
+team_performance Deal Dollars win_rate,True,True,True
+team_performance Deal Dollars win_rate_low,True,True,True
+team_performance Deal Dollars win_rate_high,True,True,True
+team_performance Gold Golems opportunities,112,112,True
+team_performance Gold Golems won_opportunities,26,26,True
+team_performance Gold Golems lost_opportunities,74,74,True
+team_performance Gold Golems live_evaluations,11,11,True
+team_performance Gold Golems ambiguous_opportunities,1,1,True
+team_performance Gold Golems annual_deal_value,46022552.000000,46022552.000000,True
+team_performance Gold Golems won_deal_value,13354513.000000,13354513.000000,True
+team_performance Gold Golems evaluation_pipeline,614996.000000,614996.000000,True
+team_performance Gold Golems ambiguous_value,155000.000000,155000.000000,True
+team_performance Gold Golems calls6,169,169,True
+team_performance Gold Golems calls12,331,331,True
+team_performance Gold Golems win_rate,True,True,True
+team_performance Gold Golems win_rate_low,True,True,True
+team_performance Gold Golems win_rate_high,True,True,True
+team_performance The Mavs opportunities,21,21,True
+team_performance The Mavs won_opportunities,5,5,True
+team_performance The Mavs lost_opportunities,10,10,True
+team_performance The Mavs live_evaluations,3,3,True
+team_performance The Mavs ambiguous_opportunities,3,3,True
+team_performance The Mavs annual_deal_value,3736562.000000,3736562.000000,True
+team_performance The Mavs won_deal_value,1207500.000000,1207500.000000,True
+team_performance The Mavs evaluation_pipeline,166512.000000,166512.000000,True
+team_performance The Mavs ambiguous_value,526667.000000,526667.000000,True
+team_performance The Mavs calls6,30,30,True
+team_performance The Mavs calls12,66,66,True
+team_performance The Mavs win_rate,True,True,True
+team_performance The Mavs win_rate_low,True,True,True
+team_performance The Mavs win_rate_high,True,True,True
+team_performance Total opportunities,160,160,True
+team_performance Total won_opportunities,36,36,True
+team_performance Total lost_opportunities,101,101,True
+team_performance Total live_evaluations,18,18,True
+team_performance Total ambiguous_opportunities,5,5,True
+team_performance Total annual_deal_value,57423170.000000,57423170.000000,True
+team_performance Total won_deal_value,15989661.000000,15989661.000000,True
+team_performance Total evaluation_pipeline,976508.000000,976508.000000,True
+team_performance Total ambiguous_value,974667.000000,974667.000000,True
+team_performance Total calls6,242,242,True
+team_performance Total calls12,499,499,True
+team_performance Total win_rate,True,True,True
+team_performance Total win_rate_low,True,True,True
+team_performance Total win_rate_high,True,True,True
+category_performance row count,20,20,True
+category_performance unique labels,20,20,True
+category_performance BNPL Loan Origination Data opportunities,17,17,True
+category_performance BNPL Loan Origination Data won_opportunities,0,0,True
+category_performance BNPL Loan Origination Data lost_opportunities,17,17,True
+category_performance BNPL Loan Origination Data live_evaluations,0,0,True
+category_performance BNPL Loan Origination Data ambiguous_opportunities,0,0,True
+category_performance BNPL Loan Origination Data annual_deal_value,8121517.000000,8121517.000000,True
+category_performance BNPL Loan Origination Data won_deal_value,0.000000,0,True
+category_performance BNPL Loan Origination Data evaluation_pipeline,0.000000,0,True
+category_performance BNPL Loan Origination Data ambiguous_value,0.000000,0,True
+category_performance BNPL Loan Origination Data calls6,54,54,True
+category_performance BNPL Loan Origination Data calls12,107,107,True
+category_performance BNPL Loan Origination Data win_rate,True,True,True
+category_performance BNPL Loan Origination Data win_rate_low,True,True,True
+category_performance BNPL Loan Origination Data win_rate_high,True,True,True
+category_performance Enterprise Cloud Spend Data opportunities,47,47,True
+category_performance Enterprise Cloud Spend Data won_opportunities,14,14,True
+category_performance Enterprise Cloud Spend Data lost_opportunities,27,27,True
+category_performance Enterprise Cloud Spend Data live_evaluations,3,3,True
+category_performance Enterprise Cloud Spend Data ambiguous_opportunities,3,3,True
+category_performance Enterprise Cloud Spend Data annual_deal_value,13269014.000000,13269014.000000,True
+category_performance Enterprise Cloud Spend Data won_deal_value,4577485.000000,4577485.000000,True
+category_performance Enterprise Cloud Spend Data evaluation_pipeline,79996.000000,79996.000000,True
+category_performance Enterprise Cloud Spend Data ambiguous_value,526667.000000,526667.000000,True
+category_performance Enterprise Cloud Spend Data calls6,99,99,True
+category_performance Enterprise Cloud Spend Data calls12,221,221,True
+category_performance Enterprise Cloud Spend Data win_rate,True,True,True
+category_performance Enterprise Cloud Spend Data win_rate_low,True,True,True
+category_performance Enterprise Cloud Spend Data win_rate_high,True,True,True
+category_performance Payments Processing Data opportunities,23,23,True
+category_performance Payments Processing Data won_opportunities,0,0,True
+category_performance Payments Processing Data lost_opportunities,23,23,True
+category_performance Payments Processing Data live_evaluations,0,0,True
+category_performance Payments Processing Data ambiguous_opportunities,0,0,True
+category_performance Payments Processing Data annual_deal_value,10791184.000000,10791184.000000,True
+category_performance Payments Processing Data won_deal_value,0.000000,0,True
+category_performance Payments Processing Data evaluation_pipeline,0.000000,0,True
+category_performance Payments Processing Data ambiguous_value,0.000000,0,True
+category_performance Payments Processing Data calls6,63,63,True
+category_performance Payments Processing Data calls12,128,128,True
+category_performance Payments Processing Data win_rate,True,True,True
+category_performance Payments Processing Data win_rate_low,True,True,True
+category_performance Payments Processing Data win_rate_high,True,True,True
+category_performance China E-commerce Data opportunities,3,3,True
+category_performance China E-commerce Data won_opportunities,0,0,True
+category_performance China E-commerce Data lost_opportunities,3,3,True
+category_performance China E-commerce Data live_evaluations,0,0,True
+category_performance China E-commerce Data ambiguous_opportunities,0,0,True
+category_performance China E-commerce Data annual_deal_value,1100601.000000,1100601.000000,True
+category_performance China E-commerce Data won_deal_value,0.000000,0,True
+category_performance China E-commerce Data evaluation_pipeline,0.000000,0,True
+category_performance China E-commerce Data ambiguous_value,0.000000,0,True
+category_performance China E-commerce Data calls6,7,7,True
+category_performance China E-commerce Data calls12,19,19,True
+category_performance China E-commerce Data win_rate,True,True,True
+category_performance China E-commerce Data win_rate_low,True,True,True
+category_performance China E-commerce Data win_rate_high,True,True,True
+category_performance Pet Retail Purchase Data opportunities,4,4,True
+category_performance Pet Retail Purchase Data won_opportunities,0,0,True
+category_performance Pet Retail Purchase Data lost_opportunities,4,4,True
+category_performance Pet Retail Purchase Data live_evaluations,0,0,True
+category_performance Pet Retail Purchase Data ambiguous_opportunities,0,0,True
+category_performance Pet Retail Purchase Data annual_deal_value,1218000.000000,1218000.000000,True
+category_performance Pet Retail Purchase Data won_deal_value,0.000000,0,True
+category_performance Pet Retail Purchase Data evaluation_pipeline,0.000000,0,True
+category_performance Pet Retail Purchase Data ambiguous_value,0.000000,0,True
+category_performance Pet Retail Purchase Data calls6,11,11,True
+category_performance Pet Retail Purchase Data calls12,25,25,True
+category_performance Pet Retail Purchase Data win_rate,True,True,True
+category_performance Pet Retail Purchase Data win_rate_low,True,True,True
+category_performance Pet Retail Purchase Data win_rate_high,True,True,True
+category_performance E-commerce Transaction Data opportunities,32,32,True
+category_performance E-commerce Transaction Data won_opportunities,3,3,True
+category_performance E-commerce Transaction Data lost_opportunities,28,28,True
+category_performance E-commerce Transaction Data live_evaluations,0,0,True
+category_performance E-commerce Transaction Data ambiguous_opportunities,1,1,True
+category_performance E-commerce Transaction Data annual_deal_value,14227212.000000,14227212.000000,True
+category_performance E-commerce Transaction Data won_deal_value,1536224.000000,1536224.000000,True
+category_performance E-commerce Transaction Data evaluation_pipeline,0.000000,0,True
+category_performance E-commerce Transaction Data ambiguous_value,155000.000000,155000.000000,True
+category_performance E-commerce Transaction Data calls6,91,91,True
+category_performance E-commerce Transaction Data calls12,187,187,True
+category_performance E-commerce Transaction Data win_rate,True,True,True
+category_performance E-commerce Transaction Data win_rate_low,True,True,True
+category_performance E-commerce Transaction Data win_rate_high,True,True,True
+category_performance Food Delivery Order Data opportunities,27,27,True
+category_performance Food Delivery Order Data won_opportunities,2,2,True
+category_performance Food Delivery Order Data lost_opportunities,23,23,True
+category_performance Food Delivery Order Data live_evaluations,0,0,True
+category_performance Food Delivery Order Data ambiguous_opportunities,2,2,True
+category_performance Food Delivery Order Data annual_deal_value,13367892.000000,13367892.000000,True
+category_performance Food Delivery Order Data won_deal_value,1196008.000000,1196008.000000,True
+category_performance Food Delivery Order Data evaluation_pipeline,0.000000,0,True
+category_performance Food Delivery Order Data ambiguous_value,689667.000000,689667.000000,True
+category_performance Food Delivery Order Data calls6,83,83,True
+category_performance Food Delivery Order Data calls12,161,161,True
+category_performance Food Delivery Order Data win_rate,True,True,True
+category_performance Food Delivery Order Data win_rate_low,True,True,True
+category_performance Food Delivery Order Data win_rate_high,True,True,True
+category_performance Multi-Dataset Package opportunities,32,32,True
+category_performance Multi-Dataset Package won_opportunities,10,10,True
+category_performance Multi-Dataset Package lost_opportunities,11,11,True
+category_performance Multi-Dataset Package live_evaluations,11,11,True
+category_performance Multi-Dataset Package ambiguous_opportunities,0,0,True
+category_performance Multi-Dataset Package annual_deal_value,12609442.000000,12609442.000000,True
+category_performance Multi-Dataset Package won_deal_value,6643304.000000,6643304.000000,True
+category_performance Multi-Dataset Package evaluation_pipeline,821512.000000,821512.000000,True
+category_performance Multi-Dataset Package ambiguous_value,0.000000,0,True
+category_performance Multi-Dataset Package calls6,87,87,True
+category_performance Multi-Dataset Package calls12,180,180,True
+category_performance Multi-Dataset Package win_rate,True,True,True
+category_performance Multi-Dataset Package win_rate_low,True,True,True
+category_performance Multi-Dataset Package win_rate_high,True,True,True
+category_performance General Merchandise Retail Data opportunities,1,1,True
+category_performance General Merchandise Retail Data won_opportunities,0,0,True
+category_performance General Merchandise Retail Data lost_opportunities,0,0,True
+category_performance General Merchandise Retail Data live_evaluations,1,1,True
+category_performance General Merchandise Retail Data ambiguous_opportunities,0,0,True
+category_performance General Merchandise Retail Data annual_deal_value,15000.000000,15000.000000,True
+category_performance General Merchandise Retail Data won_deal_value,0.000000,0,True
+category_performance General Merchandise Retail Data evaluation_pipeline,15000.000000,15000.000000,True
+category_performance General Merchandise Retail Data ambiguous_value,0.000000,0,True
+category_performance General Merchandise Retail Data calls6,1,1,True
+category_performance General Merchandise Retail Data calls12,8,8,True
+category_performance General Merchandise Retail Data win_rate,True,True,True
+category_performance General Merchandise Retail Data win_rate_low,True,True,True
+category_performance General Merchandise Retail Data win_rate_high,True,True,True
+category_performance SMB Merchant Sales Data opportunities,3,3,True
+category_performance SMB Merchant Sales Data won_opportunities,1,1,True
+category_performance SMB Merchant Sales Data lost_opportunities,1,1,True
+category_performance SMB Merchant Sales Data live_evaluations,1,1,True
+category_performance SMB Merchant Sales Data ambiguous_opportunities,0,0,True
+category_performance SMB Merchant Sales Data annual_deal_value,505416.000000,505416.000000,True
+category_performance SMB Merchant Sales Data won_deal_value,340216.000000,340216.000000,True
+category_performance SMB Merchant Sales Data evaluation_pipeline,20000.000000,20000.000000,True
+category_performance SMB Merchant Sales Data ambiguous_value,0.000000,0,True
+category_performance SMB Merchant Sales Data calls6,9,9,True
+category_performance SMB Merchant Sales Data calls12,15,15,True
+category_performance SMB Merchant Sales Data win_rate,True,True,True
+category_performance SMB Merchant Sales Data win_rate_low,True,True,True
+category_performance SMB Merchant Sales Data win_rate_high,True,True,True
+category_performance China Retail Logistics Data opportunities,2,2,True
+category_performance China Retail Logistics Data won_opportunities,0,0,True
+category_performance China Retail Logistics Data lost_opportunities,2,2,True
+category_performance China Retail Logistics Data live_evaluations,0,0,True
+category_performance China Retail Logistics Data ambiguous_opportunities,0,0,True
+category_performance China Retail Logistics Data annual_deal_value,526000.000000,526000.000000,True
+category_performance China Retail Logistics Data won_deal_value,0.000000,0,True
+category_performance China Retail Logistics Data evaluation_pipeline,0.000000,0,True
+category_performance China Retail Logistics Data ambiguous_value,0.000000,0,True
+category_performance China Retail Logistics Data calls6,6,6,True
+category_performance China Retail Logistics Data calls12,14,14,True
+category_performance China Retail Logistics Data win_rate,True,True,True
+category_performance China Retail Logistics Data win_rate_low,True,True,True
+category_performance China Retail Logistics Data win_rate_high,True,True,True
+category_performance Livestream Commerce Data opportunities,2,2,True
+category_performance Livestream Commerce Data won_opportunities,0,0,True
+category_performance Livestream Commerce Data lost_opportunities,2,2,True
+category_performance Livestream Commerce Data live_evaluations,0,0,True
+category_performance Livestream Commerce Data ambiguous_opportunities,0,0,True
+category_performance Livestream Commerce Data annual_deal_value,526000.000000,526000.000000,True
+category_performance Livestream Commerce Data won_deal_value,0.000000,0,True
+category_performance Livestream Commerce Data evaluation_pipeline,0.000000,0,True
+category_performance Livestream Commerce Data ambiguous_value,0.000000,0,True
+category_performance Livestream Commerce Data calls6,6,6,True
+category_performance Livestream Commerce Data calls12,14,14,True
+category_performance Livestream Commerce Data win_rate,True,True,True
+category_performance Livestream Commerce Data win_rate_low,True,True,True
+category_performance Livestream Commerce Data win_rate_high,True,True,True
+category_performance Marketplace Seller Data opportunities,6,6,True
+category_performance Marketplace Seller Data won_opportunities,1,1,True
+category_performance Marketplace Seller Data lost_opportunities,4,4,True
+category_performance Marketplace Seller Data live_evaluations,0,0,True
+category_performance Marketplace Seller Data ambiguous_opportunities,1,1,True
+category_performance Marketplace Seller Data annual_deal_value,2349000.000000,2349000.000000,True
+category_performance Marketplace Seller Data won_deal_value,63000.000000,63000.000000,True
+category_performance Marketplace Seller Data evaluation_pipeline,0.000000,0,True
+category_performance Marketplace Seller Data ambiguous_value,155000.000000,155000.000000,True
+category_performance Marketplace Seller Data calls6,20,20,True
+category_performance Marketplace Seller Data calls12,33,33,True
+category_performance Marketplace Seller Data win_rate,True,True,True
+category_performance Marketplace Seller Data win_rate_low,True,True,True
+category_performance Marketplace Seller Data win_rate_high,True,True,True
+category_performance Short Video Commerce Data opportunities,2,2,True
+category_performance Short Video Commerce Data won_opportunities,0,0,True
+category_performance Short Video Commerce Data lost_opportunities,2,2,True
+category_performance Short Video Commerce Data live_evaluations,0,0,True
+category_performance Short Video Commerce Data ambiguous_opportunities,0,0,True
+category_performance Short Video Commerce Data annual_deal_value,526000.000000,526000.000000,True
+category_performance Short Video Commerce Data won_deal_value,0.000000,0,True
+category_performance Short Video Commerce Data evaluation_pipeline,0.000000,0,True
+category_performance Short Video Commerce Data ambiguous_value,0.000000,0,True
+category_performance Short Video Commerce Data calls6,6,6,True
+category_performance Short Video Commerce Data calls12,14,14,True
+category_performance Short Video Commerce Data win_rate,True,True,True
+category_performance Short Video Commerce Data win_rate_low,True,True,True
+category_performance Short Video Commerce Data win_rate_high,True,True,True
+category_performance Latin America Marketplace Data opportunities,2,2,True
+category_performance Latin America Marketplace Data won_opportunities,0,0,True
+category_performance Latin America Marketplace Data lost_opportunities,1,1,True
+category_performance Latin America Marketplace Data live_evaluations,1,1,True
+category_performance Latin America Marketplace Data ambiguous_opportunities,0,0,True
+category_performance Latin America Marketplace Data annual_deal_value,105000.000000,105000.000000,True
+category_performance Latin America Marketplace Data won_deal_value,0.000000,0,True
+category_performance Latin America Marketplace Data evaluation_pipeline,25000.000000,25000.000000,True
+category_performance Latin America Marketplace Data ambiguous_value,0.000000,0,True
+category_performance Latin America Marketplace Data calls6,8,8,True
+category_performance Latin America Marketplace Data calls12,13,13,True
+category_performance Latin America Marketplace Data win_rate,True,True,True
+category_performance Latin America Marketplace Data win_rate_low,True,True,True
+category_performance Latin America Marketplace Data win_rate_high,True,True,True
+category_performance Travel Booking Data opportunities,27,27,True
+category_performance Travel Booking Data won_opportunities,3,3,True
+category_performance Travel Booking Data lost_opportunities,22,22,True
+category_performance Travel Booking Data live_evaluations,1,1,True
+category_performance Travel Booking Data ambiguous_opportunities,1,1,True
+category_performance Travel Booking Data annual_deal_value,12895977.000000,12895977.000000,True
+category_performance Travel Booking Data won_deal_value,1611016.000000,1611016.000000,True
+category_performance Travel Booking Data evaluation_pipeline,15000.000000,15000.000000,True
+category_performance Travel Booking Data ambiguous_value,293000.000000,293000.000000,True
+category_performance Travel Booking Data calls6,81,81,True
+category_performance Travel Booking Data calls12,145,145,True
+category_performance Travel Booking Data win_rate,True,True,True
+category_performance Travel Booking Data win_rate_low,True,True,True
+category_performance Travel Booking Data win_rate_high,True,True,True
+category_performance Ridesharing Trip Data opportunities,3,3,True
+category_performance Ridesharing Trip Data won_opportunities,0,0,True
+category_performance Ridesharing Trip Data lost_opportunities,3,3,True
+category_performance Ridesharing Trip Data live_evaluations,0,0,True
+category_performance Ridesharing Trip Data ambiguous_opportunities,0,0,True
+category_performance Ridesharing Trip Data annual_deal_value,1511000.000000,1511000.000000,True
+category_performance Ridesharing Trip Data won_deal_value,0.000000,0,True
+category_performance Ridesharing Trip Data evaluation_pipeline,0.000000,0,True
+category_performance Ridesharing Trip Data ambiguous_value,0.000000,0,True
+category_performance Ridesharing Trip Data calls6,8,8,True
+category_performance Ridesharing Trip Data calls12,14,14,True
+category_performance Ridesharing Trip Data win_rate,True,True,True
+category_performance Ridesharing Trip Data win_rate_low,True,True,True
+category_performance Ridesharing Trip Data win_rate_high,True,True,True
+category_performance Southeast Asia E-commerce Data opportunities,9,9,True
+category_performance Southeast Asia E-commerce Data won_opportunities,3,3,True
+category_performance Southeast Asia E-commerce Data lost_opportunities,6,6,True
+category_performance Southeast Asia E-commerce Data live_evaluations,0,0,True
+category_performance Southeast Asia E-commerce Data ambiguous_opportunities,0,0,True
+category_performance Southeast Asia E-commerce Data annual_deal_value,2641220.000000,2641220.000000,True
+category_performance Southeast Asia E-commerce Data won_deal_value,1073216.000000,1073216.000000,True
+category_performance Southeast Asia E-commerce Data evaluation_pipeline,0.000000,0,True
+category_performance Southeast Asia E-commerce Data ambiguous_value,0.000000,0,True
+category_performance Southeast Asia E-commerce Data calls6,29,29,True
+category_performance Southeast Asia E-commerce Data calls12,53,53,True
+category_performance Southeast Asia E-commerce Data win_rate,True,True,True
+category_performance Southeast Asia E-commerce Data win_rate_low,True,True,True
+category_performance Southeast Asia E-commerce Data win_rate_high,True,True,True
+category_performance Restaurant POS Data opportunities,4,4,True
+category_performance Restaurant POS Data won_opportunities,1,1,True
+category_performance Restaurant POS Data lost_opportunities,3,3,True
+category_performance Restaurant POS Data live_evaluations,0,0,True
+category_performance Restaurant POS Data ambiguous_opportunities,0,0,True
+category_performance Restaurant POS Data annual_deal_value,1099200.000000,1099200.000000,True
+category_performance Restaurant POS Data won_deal_value,145200.000000,145200.000000,True
+category_performance Restaurant POS Data evaluation_pipeline,0.000000,0,True
+category_performance Restaurant POS Data ambiguous_value,0.000000,0,True
+category_performance Restaurant POS Data calls6,11,11,True
+category_performance Restaurant POS Data calls12,23,23,True
+category_performance Restaurant POS Data win_rate,True,True,True
+category_performance Restaurant POS Data win_rate_low,True,True,True
+category_performance Restaurant POS Data win_rate_high,True,True,True
+category_performance Total opportunities,160,160,True
+category_performance Total won_opportunities,36,36,True
+category_performance Total lost_opportunities,101,101,True
+category_performance Total live_evaluations,18,18,True
+category_performance Total ambiguous_opportunities,5,5,True
+category_performance Total annual_deal_value,57423170.000000,57423170.000000,True
+category_performance Total won_deal_value,15989661.000000,15989661.000000,True
+category_performance Total evaluation_pipeline,976508.000000,976508.000000,True
+category_performance Total ambiguous_value,974667.000000,974667.000000,True
+category_performance Total calls6,242,242,True
+category_performance Total calls12,499,499,True
+category_performance Total win_rate,True,True,True
+category_performance Total win_rate_low,True,True,True
+category_performance Total win_rate_high,True,True,True
+detail rows,160,160,True
+detail unique IDs,160,160,True
+tracker multiple statuses,17,17,True
+category nonadditive opportunities,246,246,True
+category nonadditive annual value,97404675.000000,97404675,True
+category nonadditive calls,1374,1374,True
+tracker total calls,499,499,True
+tracker total value,57423170.000000,57423170,True
+weighted equals pooled,True,True,True
+opportunity_detail parquet roundtrip,0,0,True
+account_tracker parquet roundtrip,0,0,True
+channel_performance parquet roundtrip,0,0,True
+team_performance parquet roundtrip,0,0,True
+category_performance parquet roundtrip,0,0,True
+opportunity_detail parquet roundtrip,0,0,True
+account_tracker parquet roundtrip,0,0,True
+channel_performance parquet roundtrip,0,0,True
+team_performance parquet roundtrip,0,0,True
+category_performance parquet roundtrip,0,0,True
+repeat manifest hash,d753d1f3f3cf0e2b4b07c402ec46357ea7219fa9a58dec2aa7e45bf5d1fe1318,d753d1f3f3cf0e2b4b07c402ec46357ea7219fa9a58dec2aa7e45bf5d1fe1318,True
+repeat parquet hashes,"['e61898f00eb1843def7adedb0e4c3ea304fdf779239b403cbf0c1f088d3eaae0', '5cb4e0b81e72a6cf44aad4efb86a8dbf03bb4e7644d41d4bd11e80dce3d85627', '8bdbe3f6fd678dcebf754893443c734049bb8b3a6b2eda56ebefd1200cf26995', 'b3b72fbd860206e2a8ae968c0dd7801b48929e1ca79a58a63a3bd0129132a010', '0e48ff8d3f1db75b3a9caada3364dc32d3d3e44289903c469d02d1ed46bff173']","['e61898f00eb1843def7adedb0e4c3ea304fdf779239b403cbf0c1f088d3eaae0', '5cb4e0b81e72a6cf44aad4efb86a8dbf03bb4e7644d41d4bd11e80dce3d85627', '8bdbe3f6fd678dcebf754893443c734049bb8b3a6b2eda56ebefd1200cf26995', 'b3b72fbd860206e2a8ae968c0dd7801b48929e1ca79a58a63a3bd0129132a010', '0e48ff8d3f1db75b3a9caada3364dc32d3d3e44289903c469d02d1ed46bff173']",True
+repeat csv hashes,"['6600457a3a2aac363badccc76558704343ddb869cf8fa57ff3b59f6ec02ccb55', '94eef6daeb84666693bbb293dff91e4a4e96ea4157a157df83da3626a0aa3619', 'fcdb8015ffa31c914e17b5e54fb48addec11e7cfdd92b3cba0dc5dc421acb7d6', '5af3c09b6a07f9c2d4ef1f7edb4e67ebf1e01d89cdd86104798eec84f71b53b6', '2f4b911c66b9a7e57a6d2455b596d611bf47f5cb664a7344d6bd5fcad7635517']","['6600457a3a2aac363badccc76558704343ddb869cf8fa57ff3b59f6ec02ccb55', '94eef6daeb84666693bbb293dff91e4a4e96ea4157a157df83da3626a0aa3619', 'fcdb8015ffa31c914e17b5e54fb48addec11e7cfdd92b3cba0dc5dc421acb7d6', '5af3c09b6a07f9c2d4ef1f7edb4e67ebf1e01d89cdd86104798eec84f71b53b6', '2f4b911c66b9a7e57a6d2455b596d611bf47f5cb664a7344d6bd5fcad7635517']",True
+input bytes unchanged,True,True,True
