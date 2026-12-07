@@ -1,0 +1,61 @@
+name: Silver - Exit Quality Gate
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/silver_exit_gate.yml'
+      - 'notebooks/05_silver_exit_gate.ipynb'
+      - 'scripts/render_silver_exit_gate.py'
+permissions:
+  contents: read
+jobs:
+  exit-gate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install engine
+        run: |
+          python -m pip install -r requirements.txt
+          python -m ipykernel install --user --name python3
+      - name: Audit published Silver without rebuilding
+        run: |
+          mkdir -p outputs
+          jupyter nbconvert --to notebook --execute notebooks/05_silver_exit_gate.ipynb --output 05_silver_exit_gate.executed.ipynb --output-dir "$PWD/outputs" --ExecutePreprocessor.timeout=300
+      - name: Render evidence
+        run: |
+          python scripts/render_silver_exit_gate.py outputs/05_silver_exit_gate.executed.ipynb docs/silver_exit_gate
+          cat outputs/EXIT_GATE_FINDINGS.md
+          cat outputs/EXIT_GATE_FINDINGS.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: silver-exit-gate
+          retention-days: 14
+          path: |
+            outputs/05_silver_exit_gate.executed.ipynb
+            outputs/EXIT_*.csv
+            outputs/EXIT_GATE_FINDINGS.md
+            outputs/SILVER_HANDOFF.md
+            docs/silver_exit_gate/
+          if-no-files-found: error
+      - name: Publish verified evidence
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "$GITHUB_SHA"
+          mkdir -p notebooks/executed
+          cp outputs/05_silver_exit_gate.executed.ipynb notebooks/executed/
+          cp outputs/EXIT_*.csv outputs/EXIT_GATE_FINDINGS.md outputs/SILVER_HANDOFF.md docs/silver_exit_gate/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add notebooks/executed/05_silver_exit_gate.executed.ipynb docs/silver_exit_gate
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish verified Silver exit gate and handoff [skip ci]"
+            git push origin HEAD:main
+          fi

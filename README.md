@@ -60,3 +60,6 @@ The Bronze workflow runs the notebook with Python and DuckDB on a GitHub-hosted 
 
 ## Silver
 [04 — Construção e validação técnica](docs/silver/README.md) · [Notebook executado](notebooks/executed/04_silver.executed.ipynb) · [Parquet e manifest](data/silver/) · [Testes](docs/silver/SILVER_VALIDATION.csv)
+
+## Quality Gate de saída
+[05 — Auditoria independente da Silver](docs/silver_exit_gate/README.md) · [Notebook executado](notebooks/executed/05_silver_exit_gate.executed.ipynb) · [Handoff](docs/silver_exit_gate/SILVER_HANDOFF.md)
