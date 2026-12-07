@@ -204,3 +204,9 @@ IA recuperou o enunciado, explicou o case, ajudou a planejar e estruturar os arq
 
 ## Modelagem dimensional 06.3 — auditoria integrada iniciada
 - Auditar 12 Parquet sem reconstrução, PK/FK, fidelidade, partições exclusivas, testes metamórficos de categorias e matriz KPI. Sem marts ou planilha. Execução pendente.
+
+## Modelagem dimensional 06.3 — validação integrada concluída
+- Run 47887485835: sucesso na primeira tentativa; código 0b67b162fd22a49692c64bd88aeb34c81345f7b3; publicação 30c3ed35d7ed48af85607b87cda690ab0d704e73. Caderno docs/dimensional_model/validation/README.md (23 saídas), notebook notebooks/executed/06_3_model_validation.executed.ipynb, MODEL_VALIDATION.csv, MODEL_FK_AUDIT.csv, MODEL_KPI_HANDOFF.csv e MODEL_FINDINGS.md.
+- 693/693 novas verificações aprovadas, 217 testes históricos conferidos (não reexecutados); 12 Parquet Gold e 6 Silver verificados por hash, schema e contagem; 12 PKs e 16 relações FK auditadas, zero órfãos, sem fan-out. Fatos e bridge revertidos para conteúdo Silver com EXCEPT ALL bidirecional. Silver, Gold e XLSX intactos.
+- 191 conjuntos de categorias testados contra Silver (19 individuais, 171 pares, conjunto completo), 171 pares com invariância de ordem/repetição e limites da união. Exemplo de sobreposição real: E-commerce Transaction Data 32 IDs, Food Delivery Order Data 27 IDs, interseção 14, união 45. Valores integrais por categoria 14227212 e 13367892, união 22004925. Não somar segmentos sobrepostos. Conceito complementar Teacher: metamorphic testing.
+- Modelo aprovado com restrições para Data Marts, 2 usos elegíveis, 15 condicionais, 4 bloqueados. Sem certificação externa, marts, KPI final, planilha ou recomendação comercial. Próximo bloco: construir camada de consumo/Data Marts (tracker por conta e detalhe por ID, resumos channel/team/category; medidas e sensibilidade), depois planilha formula-driven e Business Analytics. Main preservada no baseline, Drive não sincronizado/verificado.
