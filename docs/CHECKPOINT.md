@@ -102,3 +102,6 @@ IA recuperou o enunciado, explicou o case, ajudou a planejar e estruturar os arq
 - 5 conflitos de estágio: 2 IDs mesma categoria e modelos diferentes, 3 IDs categorias diferentes e mesmo modelo. 0 conflitos na tripla. Todos em Signed Partner, todos Won com Term End e sem Loss Reason; todos Lost com Loss Reason, 2 com Term End. Evidência apoia hipótese de alternativas de entrega/categoria, não prova estado final nem história; não atribuir automaticamente Won.
 - Sensibilidade por ID (premissa valor anual único): 36 Won, 101 Lost, 18 Evaluation, 5 Ambiguous; valor associado aos 5 = 974667. Win rate diagnóstico 36/137 = 26,28% entre fechados sem conflito; extremos 36/142 = 25,35% e 41/142 = 28,87%; valor anual Won varia 15989661 a 16964328. Não são KPIs certificados nem receita realizada.
 - Decisões candidatas: preservar grão triplo e linhagem, bridge distinta ID+categoria para associação, valor no grão ID com premissa documentada; status Ambiguous com flag e cenários até regra final. Revisar no gate, não aplicar Silver agora. Próxima investigação Teacher: Call Data. O gate ainda não foi concluído.
+
+## Data Quality 03.3 — Call Data iniciado
+- Testar identidade, padrões conjuntos de ausência, duplicatas, atribuição, datas e elegibilidade por janela. Corte diagnóstico pela maior data válida e cenário de prazo de entrega. Nenhuma Silver; validação pendente.
