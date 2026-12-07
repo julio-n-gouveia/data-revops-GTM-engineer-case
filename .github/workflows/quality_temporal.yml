@@ -1,0 +1,64 @@
+name: Data Quality - Opportunity Temporal
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/quality_temporal.yml'
+      - 'notebooks/03_4_quality_temporal.ipynb'
+      - 'scripts/render_quality_temporal.py'
+permissions:
+  contents: read
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install engine
+        run: |
+          python -m pip install -r requirements.txt
+          python -m ipykernel install --user --name python3
+      - name: Reproduce Bronze
+        run: |
+          mkdir -p outputs
+          jupyter nbconvert --to notebook --execute notebooks/EDA.ipynb --output EDA.executed.ipynb --output-dir "$PWD/outputs" --ExecutePreprocessor.timeout=300
+      - name: Execute temporal quality tests
+        run: |
+          jupyter nbconvert --to notebook --execute notebooks/03_4_quality_temporal.ipynb --output 03_4_quality_temporal.executed.ipynb --output-dir "$PWD/outputs" --ExecutePreprocessor.timeout=300
+      - name: Render evidence
+        run: |
+          python scripts/render_quality_temporal.py outputs/03_4_quality_temporal.executed.ipynb docs/quality_temporal
+          cat outputs/DQ_TEMPORAL_FINDINGS.md
+          cat outputs/DQ_TEMPORAL_FINDINGS.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: quality-temporal-execution
+          retention-days: 14
+          path: |
+            outputs/03_4_quality_temporal.executed.ipynb
+            outputs/DQ_TEMPORAL_FINDINGS.md
+            outputs/DQ_TEMPORAL_FLAGS.csv
+            outputs/DQ_TEMPORAL_EXCEPTIONS.csv
+            docs/quality_temporal/
+          if-no-files-found: error
+      - name: Publish verified evidence
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "$GITHUB_SHA"
+          mkdir -p notebooks/executed
+          cp outputs/03_4_quality_temporal.executed.ipynb notebooks/executed/
+          cp outputs/DQ_TEMPORAL_FINDINGS.md outputs/DQ_TEMPORAL_FLAGS.csv outputs/DQ_TEMPORAL_EXCEPTIONS.csv docs/quality_temporal/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add notebooks/executed/03_4_quality_temporal.executed.ipynb docs/quality_temporal
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish opportunity temporal quality evidence [skip ci]"
+            git push origin HEAD:main
+          fi
