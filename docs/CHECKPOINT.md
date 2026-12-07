@@ -159,3 +159,5 @@ IA recuperou o enunciado, explicou o case, ajudou a planejar e estruturar os arq
 
 ## Silver 04 — implementação iniciada
 - Julio autorizou construir Silver após gate de entrada. Notebook 04 e workflow materializam seis tabelas, flags e linhagem, Decimal/DATE, Parquet e DuckDB; reconciliação e repetição completa. Gate de saída separado. Execução pendente de validação.
+
+- Primeira execução 47809349828 interrompida na persistência: catálogo silver e schema silver ambíguos no DuckDB. Correção: referência totalmente qualificada silver.silver.<tabela> e CREATE SCHEMA silver.silver. Nenhum artefato publicado nesta primeira execução.
