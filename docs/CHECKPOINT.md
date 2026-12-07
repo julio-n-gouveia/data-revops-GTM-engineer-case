@@ -181,3 +181,6 @@ IA recuperou o enunciado, explicou o case, ajudou a planejar e estruturar os arq
 
 ## Modelagem dimensional 06 — desenho lógico proposto
 - Branch modelagem-dimensional criada a partir de c4accfe37756bf56ff53bdc937823761b1b31b3b; main preservada. Leitura do handoff, manifest Silver e templates; proposta Kimball de três fatos, bridge de categoria, oito dimensões, Bus Matrix, contratos de medidas e testes de aceitação em docs/dimensional_model/README.md. Degenerate dimension como conceito complementar Teacher. Sem DDL materializado, execução ou Gold; revisão de Julio e implementação pendentes.
+
+## Modelagem dimensional 06.1 — dimensões iniciadas
+- Criar oito dimensões em Gold parcial, validar cobertura FK, chaves, schemas e idempotência. Role-playing dimension como conceito complementar. Sem fatos, bridge materializada, marts ou KPIs finais. Execução pendente.
