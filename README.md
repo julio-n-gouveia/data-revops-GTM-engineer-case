@@ -1,5 +1,9 @@
 # YipitData | Revenue Operations & GTM Engineering Case
 
+## [Interactive case study · PT-BR](https://yipitdata-julio-gouveia.vercel.app/)
+
+Compare acquisition channels and test sensitivity to the largest deals. [Completed analysis and technical guide](https://github.com/julio-n-gouveia/data-revops-GTM-engineer-case/tree/english).
+
 ## ⭐ Estude o notebook com código e resultados
 
 **[Data Profiling — caderno completo: perguntas, código Python, SQL, outputs, gráficos e interpretação](docs/profiling/README.md)**
