@@ -75,7 +75,7 @@ SELECT COUNT(*) FROM bronze.bronze."call_data"
 SELECT COUNT(*) FROM bronze.bronze."channel_activity"
   Resultado: 36 linhas brutas; 35 sem cabeçalho
 Pandas/DuckDB: 3.1.2 1.5.6
-Commit de execução: c9eca08d4f3ab8b9f36ef80dd04bdaa9a435b751
+Commit de execução: ed024241e00a227426dfb99b0f68fa0a8055509f
 SHA256 da fonte: 42d4124869885eb2cafee69b2ef0340d1de4a627b4ea90078da6a0130cb2cede
 ````
 
