@@ -1,0 +1,60 @@
+name: Gold - Integrated dimensional validation
+on:
+  workflow_dispatch:
+  push:
+    branches: [modelagem-dimensional]
+    paths:
+      - '.github/workflows/model_validation.yml'
+      - 'notebooks/06_3_model_validation.ipynb'
+      - 'scripts/render_model_validation.py'
+permissions:
+  contents: read
+jobs:
+  dimensions:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install engine
+        run: |
+          python -m pip install -r requirements.txt
+          python -m ipykernel install --user --name python3
+      - name: Audit published model
+        run: |
+          mkdir -p outputs
+          jupyter nbconvert --to notebook --execute notebooks/06_3_model_validation.ipynb --output 06_3_model_validation.executed.ipynb --output-dir "$PWD/outputs" --ExecutePreprocessor.timeout=300
+      - name: Render evidence
+        run: |
+          python scripts/render_model_validation.py outputs/06_3_model_validation.executed.ipynb docs/dimensional_model/validation
+          cat outputs/MODEL_FINDINGS.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gold-model-validation
+          retention-days: 14
+          path: |
+            outputs/06_3_model_validation.executed.ipynb
+            outputs/MODEL_*.csv
+            outputs/MODEL_FINDINGS.md
+            docs/dimensional_model/validation/
+          if-no-files-found: error
+      - name: Publish model audit
+        if: github.ref == 'refs/heads/modelagem-dimensional'
+        run: |
+          git fetch origin modelagem-dimensional
+          test "$(git rev-parse origin/modelagem-dimensional)" = "$GITHUB_SHA"
+          mkdir -p notebooks/executed
+          cp outputs/06_3_model_validation.executed.ipynb notebooks/executed/
+          cp outputs/MODEL_*.csv outputs/MODEL_FINDINGS.md docs/dimensional_model/validation/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add notebooks/executed/06_3_model_validation.executed.ipynb docs/dimensional_model/validation
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish dimensional model audit [skip ci]"
+            git push origin HEAD:modelagem-dimensional
+          fi

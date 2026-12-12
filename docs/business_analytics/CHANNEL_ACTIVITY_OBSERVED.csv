@@ -1,0 +1,36 @@
+source_channel,quarter,outreach_volume,meetings_held
+Advisor,2025 Q4,8,4
+Advisor,2026 Q1,10,5
+Advisor,2026 Q2,12,6
+Advisor,2026 Q3,11,6
+Advisor,2026 Q4,11,5
+Cold Outbound,2025 Q4,420,14
+Cold Outbound,2026 Q1,520,19
+Cold Outbound,2026 Q2,560,22
+Cold Outbound,2026 Q3,480,20
+Cold Outbound,2026 Q4,430,17
+Conference,2025 Q4,24,5
+Conference,2026 Q1,85,20
+Conference,2026 Q2,52,12
+Conference,2026 Q3,96,23
+Conference,2026 Q4,48,11
+Expert Network,2025 Q4,0,0
+Expert Network,2026 Q1,5,3
+Expert Network,2026 Q2,7,4
+Expert Network,2026 Q3,8,4
+Expert Network,2026 Q4,6,3
+Referral Partner,2025 Q4,9,5
+Referral Partner,2026 Q1,13,8
+Referral Partner,2026 Q2,15,9
+Referral Partner,2026 Q3,14,9
+Referral Partner,2026 Q4,13,8
+Warm Intro (Internal),2025 Q4,18,7
+Warm Intro (Internal),2026 Q1,22,9
+Warm Intro (Internal),2026 Q2,26,10
+Warm Intro (Internal),2026 Q3,27,11
+Warm Intro (Internal),2026 Q4,25,9
+Warm Intro (Investor Network),2025 Q4,6,3
+Warm Intro (Investor Network),2026 Q1,8,4
+Warm Intro (Investor Network),2026 Q2,9,5
+Warm Intro (Investor Network),2026 Q3,9,5
+Warm Intro (Investor Network),2026 Q4,9,5

@@ -1,0 +1,9 @@
+table,rows,parquet_sha256,schema_json
+dim_account,83,d400dc9c4226107bc19b845ace436654d06481fcb517fb672ee4f460a41d1dce,"{""account_key"": ""INTEGER"", ""account_name"": ""VARCHAR""}"
+dim_category,19,426d210f503c3aa9c8fc84a8ed2878882934891ad8b5057ad84ff871d928a7cd,"{""category_key"": ""INTEGER"", ""category_name"": ""VARCHAR""}"
+dim_channel,7,499bbf0f84adda5174a530c2ed826d987b87e12dd6648f2441ff5aef3a27da01,"{""channel_key"": ""INTEGER"", ""channel_name"": ""VARCHAR""}"
+dim_date,1095,e575715cc8badb8e1a99a02514cce5e5d5880d619672426a80395b2fb8e6086f,"{""calendar_date"": ""DATE"", ""calendar_quarter"": ""INTEGER"", ""calendar_year"": ""INTEGER"", ""date_key"": ""INTEGER"", ""day_of_month"": ""INTEGER"", ""iso_week"": ""INTEGER"", ""iso_week_year"": ""INTEGER"", ""iso_weekday"": ""INTEGER"", ""month_number"": ""INTEGER""}"
+dim_owner,30,1a7318deba8386fdd4a80463b958c9ae5f3f859a5286a19d09a7d3e53cd6ffbe,"{""is_unknown"": ""BOOLEAN"", ""owner_key"": ""INTEGER"", ""owner_label"": ""VARCHAR""}"
+dim_quarter,5,a5395e480aff6f51a2b288e140f39c54c04f90ed0c06d768ec4f87af41ae45b3,"{""calendar_year"": ""INTEGER"", ""coverage_certified"": ""BOOLEAN"", ""quarter_end"": ""DATE"", ""quarter_key"": ""INTEGER"", ""quarter_label"": ""VARCHAR"", ""quarter_number"": ""INTEGER"", ""quarter_start"": ""DATE""}"
+dim_status,4,300d9aca5ecf68b60c041f324afa998eb401cae89f691cd8a8cdca76b46ccfe6,"{""status_key"": ""INTEGER"", ""status_name"": ""VARCHAR""}"
+dim_team,5,3b873d328fd6f7dfe57afe083d771448ae119717313386334109a273f8a4719e,"{""team_key"": ""INTEGER"", ""team_name"": ""VARCHAR""}"

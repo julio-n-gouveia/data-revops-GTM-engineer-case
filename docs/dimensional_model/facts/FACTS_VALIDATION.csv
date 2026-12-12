@@ -1,0 +1,103 @@
+test,actual,expected,passed
+six silver tables,6,6,True
+eight dimensions,8,8,True
+call_data silver hash,eb67acce24bf4af8e9476113fd8357236b4b53cf1962deec028adaf349cb38f6,eb67acce24bf4af8e9476113fd8357236b4b53cf1962deec028adaf349cb38f6,True
+call_data silver count,867,867,True
+call_exceptions silver hash,0496d398c3fb7bce6efa43cd73d6b290dbeb8dca2d78437c6d0205885b327287,0496d398c3fb7bce6efa43cd73d6b290dbeb8dca2d78437c6d0205885b327287,True
+call_exceptions silver count,368,368,True
+channel_activity silver hash,c794e94968bead0844f992d4bdef0710a93f92d893a038ac7b6299078de203d7,c794e94968bead0844f992d4bdef0710a93f92d893a038ac7b6299078de203d7,True
+channel_activity silver count,35,35,True
+opportunity silver hash,835e9ba368ccd8306ad5d0e99e1a742c116381b6637f70cff07c8c091502567c,835e9ba368ccd8306ad5d0e99e1a742c116381b6637f70cff07c8c091502567c,True
+opportunity silver count,160,160,True
+opportunity_category silver hash,aaf819cce952dea72a21e3fba892594afc7aeb03fc8cf0b3531289975fe0410f,aaf819cce952dea72a21e3fba892594afc7aeb03fc8cf0b3531289975fe0410f,True
+opportunity_category silver count,246,246,True
+opportunity_detail silver hash,fdc21e42bf5fbb810d97d7af4da0643ea91e6922e602a30b704cea8743467fc4,fdc21e42bf5fbb810d97d7af4da0643ea91e6922e602a30b704cea8743467fc4,True
+opportunity_detail silver count,253,253,True
+dim_account dimension hash,d400dc9c4226107bc19b845ace436654d06481fcb517fb672ee4f460a41d1dce,d400dc9c4226107bc19b845ace436654d06481fcb517fb672ee4f460a41d1dce,True
+dim_account dimension count,83,83,True
+dim_category dimension hash,426d210f503c3aa9c8fc84a8ed2878882934891ad8b5057ad84ff871d928a7cd,426d210f503c3aa9c8fc84a8ed2878882934891ad8b5057ad84ff871d928a7cd,True
+dim_category dimension count,19,19,True
+dim_channel dimension hash,499bbf0f84adda5174a530c2ed826d987b87e12dd6648f2441ff5aef3a27da01,499bbf0f84adda5174a530c2ed826d987b87e12dd6648f2441ff5aef3a27da01,True
+dim_channel dimension count,7,7,True
+dim_date dimension hash,e575715cc8badb8e1a99a02514cce5e5d5880d619672426a80395b2fb8e6086f,e575715cc8badb8e1a99a02514cce5e5d5880d619672426a80395b2fb8e6086f,True
+dim_date dimension count,1095,1095,True
+dim_owner dimension hash,1a7318deba8386fdd4a80463b958c9ae5f3f859a5286a19d09a7d3e53cd6ffbe,1a7318deba8386fdd4a80463b958c9ae5f3f859a5286a19d09a7d3e53cd6ffbe,True
+dim_owner dimension count,30,30,True
+dim_quarter dimension hash,a5395e480aff6f51a2b288e140f39c54c04f90ed0c06d768ec4f87af41ae45b3,a5395e480aff6f51a2b288e140f39c54c04f90ed0c06d768ec4f87af41ae45b3,True
+dim_quarter dimension count,5,5,True
+dim_status dimension hash,300d9aca5ecf68b60c041f324afa998eb401cae89f691cd8a8cdca76b46ccfe6,300d9aca5ecf68b60c041f324afa998eb401cae89f691cd8a8cdca76b46ccfe6,True
+dim_status dimension count,4,4,True
+dim_team dimension hash,3b873d328fd6f7dfe57afe083d771448ae119717313386334109a273f8a4719e,3b873d328fd6f7dfe57afe083d771448ae119717313386334109a273f8a4719e,True
+dim_team dimension count,5,5,True
+fact_opportunity count,160,160,True
+fact_call count,499,499,True
+fact_channel_activity count,35,35,True
+bridge_opportunity_category count,246,246,True
+four PK constraints,4,4,True
+sixteen FK constraints,16,16,True
+one opportunity each,160,160,True
+one call each,499,499,True
+unique channel quarter,35,35,True
+unique bridge pairs,246,246,True
+opportunity total,57423170.000000,57423170,True
+opportunity count measure,160,160,True
+call count measure,499,499,True
+call 6m,242,242,True
+call 12m,499,499,True
+outreach total,3016,3016,True
+meetings total,310,310,True
+unknown partnerships owners,17,17,True
+unknown strategy owners,4,4,True
+unknown reporting owner,0,0,True
+optional contract starts,124,124,True
+optional contract ends,124,124,True
+zero outreach denominator,1,1,True
+extreme outreach retained,7,7,True
+ambiguous value,974667.000000,974667,True
+status reconciliation,"{'Ambiguous': 5.0, 'Closed Lost': 101.0, 'Closed Won': 36.0, 'Data Evaluation': 18.0}","{'Ambiguous': 5, 'Closed Lost': 101, 'Closed Won': 36, 'Data Evaluation': 18}",True
+opportunity reverse mapping,0,0,True
+opportunity contract_duration_days preserved,0,0,True
+opportunity opportunity_type preserved,0,0,True
+opportunity partner_status preserved,0,0,True
+opportunity loss_reason preserved,0,0,True
+opportunity observed_stages_json preserved,0,0,True
+opportunity categories_json preserved,0,0,True
+opportunity integration_models_json preserved,0,0,True
+opportunity loss_reasons_observed_json preserved,0,0,True
+opportunity term_start_raw_values_json preserved,0,0,True
+opportunity term_end_raw_values_json preserved,0,0,True
+opportunity evaluation_end_raw_values_json preserved,0,0,True
+opportunity detail_rows preserved,0,0,True
+opportunity source_rows_json preserved,0,0,True
+opportunity source_sha256 preserved,0,0,True
+opportunity dq_stage_conflict preserved,0,0,True
+opportunity dq_id_format_alert preserved,0,0,True
+opportunity dq_owner_missing preserved,0,0,True
+call reverse mapping,0,0,True
+call windows recalculated,0,0,True
+channel reverse mapping,0,0,True
+bridge exact mapping,0,0,True
+all opportunities have category,0,0,True
+bridge lineage rows,253,253,True
+drill-across channels,7,7,True
+drill-across ids,160,160,True
+drill-across annual_value,57423170,57423170,True
+drill-across outreach,3016,3016,True
+drill-across meetings,310,310,True
+nonadditive category_ids,246,246,True
+nonadditive direct_ids,160,160,True
+nonadditive category_value,97404675,97404675,True
+nonadditive direct_value,57423170,57423170,True
+nonadditive category_calls,1374,1374,True
+nonadditive direct_calls,499,499,True
+fact_opportunity Parquet roundtrip,0,0,True
+fact_call Parquet roundtrip,0,0,True
+fact_channel_activity Parquet roundtrip,0,0,True
+bridge_opportunity_category Parquet roundtrip,0,0,True
+fact_opportunity Parquet roundtrip,0,0,True
+fact_call Parquet roundtrip,0,0,True
+fact_channel_activity Parquet roundtrip,0,0,True
+bridge_opportunity_category Parquet roundtrip,0,0,True
+facts hashes repeat,"['2b866244afdb0908d5fc5f08f4bdf92a9711509d253455a3c90cfc1d98c4fa98', 'bab65c6e45eba30a6f908ead24967e2ae0ff3c236ca36fd71d07b50c2b2297bc', '9e1589f97068bf970f74b9a6dece70b4609a0977f4d89c74449e0980076f9d30', '4afddcc51dd3bed612123dd73735fe2a1f1cfcf5e3a9745f9949d12781d92fcb']","['2b866244afdb0908d5fc5f08f4bdf92a9711509d253455a3c90cfc1d98c4fa98', 'bab65c6e45eba30a6f908ead24967e2ae0ff3c236ca36fd71d07b50c2b2297bc', '9e1589f97068bf970f74b9a6dece70b4609a0977f4d89c74449e0980076f9d30', '4afddcc51dd3bed612123dd73735fe2a1f1cfcf5e3a9745f9949d12781d92fcb']",True
+manifest repeats,f16d56869b2d647aaf5308ee8cb736e7bf5bb9a59abe307fbf08ad8fcbdee50d,f16d56869b2d647aaf5308ee8cb736e7bf5bb9a59abe307fbf08ad8fcbdee50d,True
+inputs unchanged,True,True,True

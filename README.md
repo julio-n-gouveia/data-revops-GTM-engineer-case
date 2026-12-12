@@ -63,3 +63,18 @@ The Bronze workflow runs the notebook with Python and DuckDB on a GitHub-hosted 
 
 ## Quality Gate de saída
 [05 — Auditoria independente da Silver](docs/silver_exit_gate/README.md) · [Notebook executado](notebooks/executed/05_silver_exit_gate.executed.ipynb) · [Handoff](docs/silver_exit_gate/SILVER_HANDOFF.md)
+
+## Modelagem dimensional
+[06 — Desenho lógico e Bus Matrix](docs/dimensional_model/README.md) (proposta; sem Gold materializada).
+
+[06.1 — Dimensões e chaves](docs/dimensional_model/dimensions/README.md) · [Notebook executado](notebooks/executed/06_1_dimensions.executed.ipynb)
+
+[06.2 — Fatos e bridge](docs/dimensional_model/facts/README.md) · [Notebook executado](notebooks/executed/06_2_facts.executed.ipynb)
+
+[06.3 — Validação integrada](docs/dimensional_model/validation/README.md) · [Notebook executado](notebooks/executed/06_3_model_validation.executed.ipynb)
+
+## Gold / Data Marts
+[07 — Construção e reconciliação](docs/marts/README.md) · [Notebook executado](notebooks/executed/07_data_marts.executed.ipynb) · [Parquet](data/marts/)
+
+## Business Analytics
+[09 — Channel decision evidence](docs/business_analytics/README.md)

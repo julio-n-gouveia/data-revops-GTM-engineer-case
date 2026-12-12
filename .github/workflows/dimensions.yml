@@ -1,0 +1,63 @@
+name: Gold - Dimensional foundations
+on:
+  workflow_dispatch:
+  push:
+    branches: [modelagem-dimensional]
+    paths:
+      - '.github/workflows/dimensions.yml'
+      - 'notebooks/06_1_dimensions.ipynb'
+      - 'scripts/render_dimensions.py'
+permissions:
+  contents: read
+jobs:
+  dimensions:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install engine
+        run: |
+          python -m pip install -r requirements.txt
+          python -m ipykernel install --user --name python3
+      - name: Build and verify dimensions
+        run: |
+          mkdir -p outputs
+          jupyter nbconvert --to notebook --execute notebooks/06_1_dimensions.ipynb --output 06_1_dimensions.executed.ipynb --output-dir "$PWD/outputs" --ExecutePreprocessor.timeout=300
+      - name: Render evidence
+        run: |
+          python scripts/render_dimensions.py outputs/06_1_dimensions.executed.ipynb docs/dimensional_model/dimensions
+          cat outputs/DIMENSION_FINDINGS.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gold-dimensions
+          retention-days: 14
+          path: |
+            outputs/06_1_dimensions.executed.ipynb
+            outputs/DIMENSION_*.csv
+            outputs/DIMENSION_FINDINGS.md
+            data/gold/dim_*.parquet
+            data/gold/dimensions_manifest.csv
+            docs/dimensional_model/dimensions/
+          if-no-files-found: error
+      - name: Publish verified dimensions
+        if: github.ref == 'refs/heads/modelagem-dimensional'
+        run: |
+          git fetch origin modelagem-dimensional
+          test "$(git rev-parse origin/modelagem-dimensional)" = "$GITHUB_SHA"
+          mkdir -p notebooks/executed
+          cp outputs/06_1_dimensions.executed.ipynb notebooks/executed/
+          cp outputs/DIMENSION_*.csv outputs/DIMENSION_FINDINGS.md docs/dimensional_model/dimensions/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add notebooks/executed/06_1_dimensions.executed.ipynb docs/dimensional_model/dimensions
+          git add -f data/gold/dim_*.parquet data/gold/dimensions_manifest.csv
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish validated dimensional foundations [skip ci]"
+            git push origin HEAD:modelagem-dimensional
+          fi

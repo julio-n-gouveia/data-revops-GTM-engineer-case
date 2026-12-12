@@ -1,0 +1,116 @@
+test,actual,expected,passed
+call_data silver hash,eb67acce24bf4af8e9476113fd8357236b4b53cf1962deec028adaf349cb38f6,eb67acce24bf4af8e9476113fd8357236b4b53cf1962deec028adaf349cb38f6,True
+call_data silver rows,867,867,True
+call_exceptions silver hash,0496d398c3fb7bce6efa43cd73d6b290dbeb8dca2d78437c6d0205885b327287,0496d398c3fb7bce6efa43cd73d6b290dbeb8dca2d78437c6d0205885b327287,True
+call_exceptions silver rows,368,368,True
+channel_activity silver hash,c794e94968bead0844f992d4bdef0710a93f92d893a038ac7b6299078de203d7,c794e94968bead0844f992d4bdef0710a93f92d893a038ac7b6299078de203d7,True
+channel_activity silver rows,35,35,True
+opportunity silver hash,835e9ba368ccd8306ad5d0e99e1a742c116381b6637f70cff07c8c091502567c,835e9ba368ccd8306ad5d0e99e1a742c116381b6637f70cff07c8c091502567c,True
+opportunity silver rows,160,160,True
+opportunity_category silver hash,aaf819cce952dea72a21e3fba892594afc7aeb03fc8cf0b3531289975fe0410f,aaf819cce952dea72a21e3fba892594afc7aeb03fc8cf0b3531289975fe0410f,True
+opportunity_category silver rows,246,246,True
+opportunity_detail silver hash,fdc21e42bf5fbb810d97d7af4da0643ea91e6922e602a30b704cea8743467fc4,fdc21e42bf5fbb810d97d7af4da0643ea91e6922e602a30b704cea8743467fc4,True
+opportunity_detail silver rows,253,253,True
+dim_account size,83,83,True
+dim_channel size,7,7,True
+dim_team size,5,5,True
+dim_category size,19,19,True
+dim_status size,4,4,True
+opportunity.account rows,160,160,True
+opportunity.account unresolved FK,0,0,True
+opportunity.source_channel rows,160,160,True
+opportunity.source_channel unresolved FK,0,0,True
+opportunity.team_name rows,160,160,True
+opportunity.team_name unresolved FK,0,0,True
+opportunity.analytic_status rows,160,160,True
+opportunity.analytic_status unresolved FK,0,0,True
+category bridge rows,246,246,True
+category bridge unresolved FK,0,0,True
+eligible call account rows,499,499,True
+eligible call account unresolved FK,0,0,True
+eligible call date rows,499,499,True
+eligible call date unresolved FK,0,0,True
+activity channel rows,35,35,True
+activity channel unresolved FK,0,0,True
+activity quarter rows,35,35,True
+activity quarter unresolved FK,0,0,True
+opportunity.consolidated_owner rows,160,160,True
+opportunity.consolidated_owner unresolved FK,0,0,True
+opportunity.consolidated_owner missing/unknown,0,0,True
+opportunity.partnerships_owner rows,160,160,True
+opportunity.partnerships_owner unresolved FK,0,0,True
+opportunity.partnerships_owner missing/unknown,17,17,True
+opportunity.data_strategy_owner rows,160,160,True
+opportunity.data_strategy_owner unresolved FK,0,0,True
+opportunity.data_strategy_owner missing/unknown,4,4,True
+call.owner rows,499,499,True
+call.owner unresolved FK,0,0,True
+call.owner missing/unknown,0,0,True
+opportunity.contract_start rows,160,160,True
+opportunity.contract_start unresolved FK,0,0,True
+opportunity.contract_start missing/unknown,124,124,True
+opportunity.contract_end rows,160,160,True
+opportunity.contract_end unresolved FK,0,0,True
+opportunity.contract_end missing/unknown,124,124,True
+owner unknown member exact,1,1,True
+owner known members nonnull,0,0,True
+owner labels distinct,0,0,True
+date calendar gap free,0,0,True
+quarter domain count,5,5,True
+dim_account PK,0,0,True
+dim_account null keys,0,0,True
+dim_account parquet roundtrip,0,0,True
+dim_channel PK,0,0,True
+dim_channel null keys,0,0,True
+dim_channel parquet roundtrip,0,0,True
+dim_team PK,0,0,True
+dim_team null keys,0,0,True
+dim_team parquet roundtrip,0,0,True
+dim_category PK,0,0,True
+dim_category null keys,0,0,True
+dim_category parquet roundtrip,0,0,True
+dim_status PK,0,0,True
+dim_status null keys,0,0,True
+dim_status parquet roundtrip,0,0,True
+dim_owner PK,0,0,True
+dim_owner null keys,0,0,True
+dim_owner parquet roundtrip,0,0,True
+dim_date PK,0,0,True
+dim_date null keys,0,0,True
+dim_date parquet roundtrip,0,0,True
+dim_quarter PK,0,0,True
+dim_quarter null keys,0,0,True
+dim_quarter parquet roundtrip,0,0,True
+dim_account size,83,83,True
+dim_channel size,7,7,True
+dim_team size,5,5,True
+dim_category size,19,19,True
+dim_status size,4,4,True
+dim_account PK,0,0,True
+dim_account null keys,0,0,True
+dim_account parquet roundtrip,0,0,True
+dim_channel PK,0,0,True
+dim_channel null keys,0,0,True
+dim_channel parquet roundtrip,0,0,True
+dim_team PK,0,0,True
+dim_team null keys,0,0,True
+dim_team parquet roundtrip,0,0,True
+dim_category PK,0,0,True
+dim_category null keys,0,0,True
+dim_category parquet roundtrip,0,0,True
+dim_status PK,0,0,True
+dim_status null keys,0,0,True
+dim_status parquet roundtrip,0,0,True
+dim_owner PK,0,0,True
+dim_owner null keys,0,0,True
+dim_owner parquet roundtrip,0,0,True
+dim_date PK,0,0,True
+dim_date null keys,0,0,True
+dim_date parquet roundtrip,0,0,True
+dim_quarter PK,0,0,True
+dim_quarter null keys,0,0,True
+dim_quarter parquet roundtrip,0,0,True
+rebuild Parquet hashes,"['d400dc9c4226107bc19b845ace436654d06481fcb517fb672ee4f460a41d1dce', '426d210f503c3aa9c8fc84a8ed2878882934891ad8b5057ad84ff871d928a7cd', '499bbf0f84adda5174a530c2ed826d987b87e12dd6648f2441ff5aef3a27da01', 'e575715cc8badb8e1a99a02514cce5e5d5880d619672426a80395b2fb8e6086f', '1a7318deba8386fdd4a80463b958c9ae5f3f859a5286a19d09a7d3e53cd6ffbe', 'a5395e480aff6f51a2b288e140f39c54c04f90ed0c06d768ec4f87af41ae45b3', '300d9aca5ecf68b60c041f324afa998eb401cae89f691cd8a8cdca76b46ccfe6', '3b873d328fd6f7dfe57afe083d771448ae119717313386334109a273f8a4719e']","['d400dc9c4226107bc19b845ace436654d06481fcb517fb672ee4f460a41d1dce', '426d210f503c3aa9c8fc84a8ed2878882934891ad8b5057ad84ff871d928a7cd', '499bbf0f84adda5174a530c2ed826d987b87e12dd6648f2441ff5aef3a27da01', 'e575715cc8badb8e1a99a02514cce5e5d5880d619672426a80395b2fb8e6086f', '1a7318deba8386fdd4a80463b958c9ae5f3f859a5286a19d09a7d3e53cd6ffbe', 'a5395e480aff6f51a2b288e140f39c54c04f90ed0c06d768ec4f87af41ae45b3', '300d9aca5ecf68b60c041f324afa998eb401cae89f691cd8a8cdca76b46ccfe6', '3b873d328fd6f7dfe57afe083d771448ae119717313386334109a273f8a4719e']",True
+rebuild manifest hash,2aa8e8109dfbf9973e6585459c6085a7719243363066db4eca437fb05a5e4842,2aa8e8109dfbf9973e6585459c6085a7719243363066db4eca437fb05a5e4842,True
+Silver and XLSX unchanged,True,True,True
+only dimensions materialized,"{'dim_quarter', 'dim_channel', 'dim_team', 'dim_category', 'dim_account', 'dim_status', 'dim_date', 'dim_owner'}","{'dim_quarter', 'dim_team', 'dim_channel', 'dim_category', 'dim_account', 'dim_status', 'dim_date', 'dim_owner'}",True

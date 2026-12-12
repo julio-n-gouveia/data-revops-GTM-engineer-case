@@ -1,0 +1,64 @@
+name: Gold - Data Marts
+on:
+  workflow_dispatch:
+  push:
+    branches: [modelagem-dimensional]
+    paths:
+      - '.github/workflows/marts.yml'
+      - 'notebooks/07_data_marts.ipynb'
+      - 'scripts/render_marts.py'
+permissions:
+  contents: read
+jobs:
+  dimensions:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install engine
+        run: |
+          python -m pip install -r requirements.txt
+          python -m ipykernel install --user --name python3
+      - name: Build and reconcile marts
+        run: |
+          mkdir -p outputs
+          jupyter nbconvert --to notebook --execute notebooks/07_data_marts.ipynb --output 07_data_marts.executed.ipynb --output-dir "$PWD/outputs" --ExecutePreprocessor.timeout=300
+      - name: Render evidence
+        run: |
+          python scripts/render_marts.py outputs/07_data_marts.executed.ipynb docs/marts
+          cat outputs/MARTS_FINDINGS.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gold-data-marts
+          retention-days: 14
+          path: |
+            outputs/07_data_marts.executed.ipynb
+            outputs/*.csv
+            outputs/MARTS_BUILD.sql
+            data/marts/*.parquet
+            data/marts/marts_manifest.csv
+            outputs/MARTS_FINDINGS.md
+            docs/marts/
+          if-no-files-found: error
+      - name: Publish validated marts
+        if: github.ref == 'refs/heads/modelagem-dimensional'
+        run: |
+          git fetch origin modelagem-dimensional
+          test "$(git rev-parse origin/modelagem-dimensional)" = "$GITHUB_SHA"
+          mkdir -p notebooks/executed
+          cp outputs/07_data_marts.executed.ipynb notebooks/executed/
+          cp outputs/*.csv outputs/MARTS_BUILD.sql outputs/MARTS_FINDINGS.md docs/marts/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add notebooks/executed/07_data_marts.executed.ipynb docs/marts
+          git add -f data/marts/*.parquet data/marts/marts_manifest.csv
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish validated Gold data marts [skip ci]"
+            git push origin HEAD:modelagem-dimensional
+          fi

@@ -1,0 +1,65 @@
+name: Gold - Facts and bridge
+on:
+  workflow_dispatch:
+  push:
+    branches: [modelagem-dimensional]
+    paths:
+      - '.github/workflows/facts.yml'
+      - 'notebooks/06_2_facts.ipynb'
+      - 'scripts/render_facts.py'
+permissions:
+  contents: read
+jobs:
+  dimensions:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install engine
+        run: |
+          python -m pip install -r requirements.txt
+          python -m ipykernel install --user --name python3
+      - name: Build and verify facts
+        run: |
+          mkdir -p outputs
+          jupyter nbconvert --to notebook --execute notebooks/06_2_facts.ipynb --output 06_2_facts.executed.ipynb --output-dir "$PWD/outputs" --ExecutePreprocessor.timeout=300
+      - name: Render evidence
+        run: |
+          python scripts/render_facts.py outputs/06_2_facts.executed.ipynb docs/dimensional_model/facts
+          cat outputs/FACTS_FINDINGS.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gold-facts
+          retention-days: 14
+          path: |
+            outputs/06_2_facts.executed.ipynb
+            outputs/FACTS_*.csv
+            outputs/FACTS_*.sql
+            outputs/FACTS_FINDINGS.md
+            data/gold/fact_*.parquet
+            data/gold/bridge_*.parquet
+            data/gold/facts_manifest.csv
+            docs/dimensional_model/facts/
+          if-no-files-found: error
+      - name: Publish verified facts
+        if: github.ref == 'refs/heads/modelagem-dimensional'
+        run: |
+          git fetch origin modelagem-dimensional
+          test "$(git rev-parse origin/modelagem-dimensional)" = "$GITHUB_SHA"
+          mkdir -p notebooks/executed
+          cp outputs/06_2_facts.executed.ipynb notebooks/executed/
+          cp outputs/FACTS_*.csv outputs/FACTS_*.sql outputs/FACTS_FINDINGS.md docs/dimensional_model/facts/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add notebooks/executed/06_2_facts.executed.ipynb docs/dimensional_model/facts
+          git add -f data/gold/fact_*.parquet data/gold/bridge_*.parquet data/gold/facts_manifest.csv
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish validated facts and category bridge [skip ci]"
+            git push origin HEAD:modelagem-dimensional
+          fi

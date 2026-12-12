@@ -1,0 +1,16 @@
+relationship,rows,unresolved,unknown_or_not_applicable
+opportunity.account,160,0,0
+opportunity.source_channel,160,0,0
+opportunity.team_name,160,0,0
+opportunity.analytic_status,160,0,0
+category bridge,246,0,0
+eligible call account,499,0,0
+eligible call date,499,0,0
+activity channel,35,0,0
+activity quarter,35,0,0
+opportunity.consolidated_owner,160,0,0
+opportunity.partnerships_owner,160,0,17
+opportunity.data_strategy_owner,160,0,4
+call.owner,499,0,0
+opportunity.contract_start,160,0,124
+opportunity.contract_end,160,0,124

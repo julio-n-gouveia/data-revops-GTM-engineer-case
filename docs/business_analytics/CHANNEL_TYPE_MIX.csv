@@ -1,0 +1,15 @@
+source_channel,opportunity_type,ids,won,lost,win_rate
+Advisor,Expansion,5,1,4,0.2
+Advisor,New Partnership,6,2,3,0.4
+Cold Outbound,Expansion,27,2,25,0.07407407407407407
+Cold Outbound,New Partnership,33,3,24,0.1111111111111111
+Conference,Expansion,18,2,13,0.13333333333333333
+Conference,New Partnership,16,3,10,0.23076923076923078
+Expert Network,Expansion,2,2,0,1.0
+Expert Network,New Partnership,5,2,2,0.5
+Referral Partner,Expansion,11,1,8,0.1111111111111111
+Referral Partner,New Partnership,7,3,3,0.5
+Warm Intro (Internal),Expansion,9,3,3,0.5
+Warm Intro (Internal),New Partnership,11,5,4,0.5555555555555556
+Warm Intro (Investor Network),Expansion,5,4,1,0.8
+Warm Intro (Investor Network),New Partnership,5,3,1,0.75
